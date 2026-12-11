@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!213 &21300000
+Sprite:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: pink mask 2Sprite
+  m_Rect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 0
+    height: 0
+  m_Offset: {x: NaN, y: NaN}
+  m_Border: {x: 0, y: 0, z: 0, w: 0}
+  m_PixelsToUnits: 100
+  m_Pivot: {x: Infinity, y: Infinity}
+  m_Extrude: 0
+  m_IsPolygon: 0
+  m_AtlasName:
+  m_PackingTag:
+  m_RenderDataKey:
+    0367049b6cf48d747a4b9b420b273181: 3286163911610860551
+  m_AtlasTags: []
+  m_SpriteAtlas: {fileID: 0}
+  m_RD:
+    serializedVersion: 3
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes:
+    - serializedVersion: 2
+      firstByte: 0
+      indexCount: 327
+      topology: 0
+      baseVertex: 0
+      firstVertex: 0
+      vertexCount: 111
+      localAABB:
+        m_Center: {x: 0, y: 0, z: 0}
+        m_Extent: {x: 0, y: 0, z: 0}
+    m_IndexBuffer: 000002000100030000000100030001000400050003000400050004000600070005000600070006000800090007000800090008000a000b0009000a000b000a000c000d000b000c000d000c000e000f000d000e000f000e00100011000f001000110010001200130011001200130012001400150013001400150014001600170015001600170016001800190017001800190018001a001b0019001a001b001a001c001d001b001c001d001c001e001f001d001e001f001e00200021001f002000210020002200230021002200230022002400250023002400250024002600270025002600270026002800290027002800290028002a002b0029002a002b002a002c002d002b002c002d002c002e002f002d002e002f002e00300031002f003000310030003200330031003200330032003400350033003400350034003600370035003600370036003800390037003800390038003a003b0039003a003b003a003c003d003b003c003d003c003e003f003d003e003f003e00400041003f004000410040004200430041004200430042004400450043004400450044004600470045004600470046004800490047004800490048004a004b0049004a004b004a004c004d004b004c004d004c004e004f004d004e004f004e00500051004f005000510050005200530051005200530052005400550053005400550054005600570055005600570056005800590057005800590058005a005b0059005a005b005a005c005d005b005c005d005c005e005f005d005e0060005f005e0060005e0061006200600061006200610063006400620063006400630065006600640065006600650067006800660067006800670069006a00680069006a0069006b006c006a006b006c006b006d006d006e006c00
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 111
+      m_Channels:
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 3
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 1
+        offset: 0
+        format: 2
+        dimension: 4
+      - stream: 1
+        offset: 4
+        format: 0
+        dimension: 2
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      - stream: 0
+        offset: 0
+        format: 0
+        dimension: 0
+      m_DataSize: 2676
+      _typelessdata: 9e65ba3e146ea5be0000000019c0a23e00c2bcbe00000000bd20b03ecd20b0be000000003833c33e703b9bbe00000000dc01983e29c2c5be00000000a95acb3e70b990be00000000dcf78c3ed709cebe0000000019dcd23e52e885be0000000019a2813e5c99d5be0000000075b7d93eae8f75be0000000000016c3e6670dcbe00000000a9ecdf3e52b05ebe000000004726543e338fe2be00000000c77be53e143247be000000000ab43b3e99f5e7be000000002385eb3ec2f528be000000001eaa223ec2a3ecbe000000002eaaef3e142a0fbe00000000d708093e8599f0be00000000e616f33e29cce9bd00000000709fdd3de1d6f3be00000000fbcaf53eeb51b4bd000000007bfea73d295cf6be0000000080c6f73e85cb7bbd00000000ae5b623de128f8be000000007509f93e47110dbd00000000ebb9e43c703df9be000000009e99f93e00000000000000000ad723349999f9be00000000613df93e144ee53c0000000070f912bd1e01f9be00000000e628f83e5cef623d00000000294a81bd00b8f7be00000000195cf63e7b6ca83d000000008fe8b7bd7bb6f5be00000000e6d6f33e3d32de3d00000000eb57edbdccfcf2be000000007599f03e7b64093e00000000cdcb10bea38aefbe00000000c7a3ec3e2918233e000000005c542abe2960ebbe000000009ef5e73e52343c3e00000000664543be707de6be00000000388fe23ef5b8543e00000000999e5bbe52e2e0be000000006b70dc3e14a66c3e00000000706073bee18edabe000000004c99d53ec2fd813e000000004d4585be1e83d3be00000000f009ce3ecd5c8d3e00000000a98e90be0abfcbbe000000002ec2c53eeb6f983e000000002e8c9bbe8f42c3be0000000019c2bc3e5c37a33e00000000f03da6bec20dbabe00000000bd20b03ed7a3b03e00000000e6a3b0becd20b0be0000000005c4a53e337fba3e00000000942ebdbe14c0a2be00000000611b9b3e99a3c33e00000000941ec6beeb0198be000000000f27903ecd10cc3e000000009457cebeebf78cbe00000000e6e6843e1ec7d33e0000000080d9d5be29a281be00000000f5b5723e52c6da3e0000000075a4dcbef5006cbe0000000099065b3e660ee13e000000004cb8e2be3d2654be00000000b8bf423e859fe63e000000002415e8be00b43bbe0000000029e1293e9979eb3e00000000e6baecbe14aa22be00000000eb6a103ea39cef3e000000009ea9f0bea40809be0000000052baec3da308f33e0000000057e1f3be5c9fddbd000000001470b73d85bdf53e00000000f061f6be66fea7bd0000000029f6803d85bbf73e000000008a2bf8be295c62bd000000000a9b123d5202f93e00000000233ef9bee1bae4bc000000000ad723349999f93e000000009e99f9be0000000000000000b8d6e5bc293ef93e00000000a9bcf8be7b24333d00000000476d63bd852bf83e000000005745f7be7075913d0000000070c3a8bd0062f63e000000005717f5bed703c83d00000000149cdebd47e1f33e00000000bd32f2be0a3ffd3d000000001fa009be99a9f03e000000009e97eebe8593183e00000000475823bef5baec3e000000000a763cbe0a15e83e00000000248be6be5228443e00000000ccf954be3db8e23e00000000fb30e1becc645b3e0000000052e36cbe66a4dc3e00000000bd2edbbe291c723e000000006b1982be85d9d53e000000005784d4be1f27843e000000000f748dbe9957ce3e00000000dc31cdbe99fd8e3e000000009e8198be8f1ec63e000000004275c4be52849a3e000000001942a3be8f2ebd3e0000000094f0babeaebba53e00000000dca3b0bed7a3b03e00000000000000000000000000000000f196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcdf196c5ffcdcdcdcdcdcdcdcd
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: -1, y: -1}
+    settingsRaw: 320
+    uvTransform: {x: 100, y: 527.7, z: 100, w: 447.34998}
+    downscaleMultiplier: 1
+  m_AtlasRD:
+    serializedVersion: 3
+    texture: {fileID: 0}
+    alphaTexture: {fileID: 0}
+    secondaryTextures: []
+    m_SubMeshes: []
+    m_IndexBuffer:
+    m_VertexData:
+      serializedVersion: 3
+      m_VertexCount: 0
+      m_Channels: []
+      m_DataSize: 0
+      _typelessdata:
+    m_Bindpose: []
+    textureRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    textureRectOffset: {x: 0, y: 0}
+    atlasRectOffset: {x: 0, y: 0}
+    settingsRaw: 0
+    uvTransform: {x: 0, y: 0, z: 0, w: 0}
+    downscaleMultiplier: 0
+  m_PhysicsShape: []
+  m_Bones: []
+  m_SpriteID:

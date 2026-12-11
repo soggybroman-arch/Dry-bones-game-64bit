@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - msgbttn
+  - Enemy
+  - checkpoint
+  - powerup
+  - Attack
+  - face
+  - textBubble
+  - GrandMasterObject
+  - StartingValues
+  - ModLoader
+  - Coin Communicator
+  - Stat Communicator
+  - Gift Communicator
+  - Platformer Objects
+  - Break Communicator
+  - DifficultyManager
+  - PovPoseObject
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Terrain
+  - Water
+  - UI
+  - OneWay
+  - 
+  - Locked
+  - powerup
+  - player
+  - noclip
+  - fireBall
+  - render texture
+  - cock
+  - NonLit
+  - Kiss
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: cock
+    uniqueID: 1376602593
+    locked: 0

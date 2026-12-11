@@ -1,0 +1,28 @@
+fileFormatVersion: 2
+guid: a416d44ad6e52c94385a9f75b518a8a9
+timeCreated: 1797018529
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  externalObjects: {}
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Sweet Creamy
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: ce618c2356cdc4547b6f7a831c834fd9, type: 3}
+  - {fileID: 12800000, guid: 81e60036d9827c84882761d63aec8539, type: 3}
+  - {fileID: 12800000, guid: 034d41174aaa6c547ab8dba6debabb09, type: 3}
+  customCharacters:
+  fontRenderingMode: 0
+  output:
+    hasEmptyFontData: 0
+  ascentCalculationMode: 1
+  useLegacyBoundsCalculation: 0
+  shouldRoundAdvanceValue: 1
+  userData:
+  assetBundleName:
+  assetBundleVariant:
