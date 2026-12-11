@@ -23,4 +23,14 @@ public static class Build64Bit
         EditorUserBuildSettings.buildAppBundle = false;
         Debug.Log("64-bit Android settings applied");
     }
+
+    [MenuItem("Build/Build 64-bit APK")]
+    public static void BuildApk()
+    {
+        PreExport();
+        var scenes = System.Array.ConvertAll(EditorBuildSettings.scenes, x => x.path);
+        var report = BuildPipeline.BuildPlayer(scenes, "Build/game-64bit.apk", BuildTarget.Android, BuildOptions.None);
+        Debug.Log("Build result: " + report.summary.result);
+        if (Application.isBatchMode) EditorApplication.Exit(report.summary.result == UnityEditor.Build.Reporting.BuildResult.Succeeded ? 0 : 1);
+    }
 }
