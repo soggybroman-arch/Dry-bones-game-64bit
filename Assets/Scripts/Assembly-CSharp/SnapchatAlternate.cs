@@ -6226,12 +6226,12 @@ public class SnapchatAlternate : MonoBehaviour
 				a7.Play();
 			}
 			NotifButton();
-			if (SendPreview && (StoryPath != 0 || nextmsg > 12) && BowserContact.active)
+			if (SendPreview && (StoryPath != 0 || nextmsg > 12) && BowserContact.activeInHierarchy)
 			{
 				MessagePreview();
 			}
 		}
-		if (senderInbox == senderInboxOptions.Lakitu && Mathf.Abs(scrollerLakitu.transform.localPosition.x) > 10f && LakituContact.active)
+		if (senderInbox == senderInboxOptions.Lakitu && Mathf.Abs(scrollerLakitu.transform.localPosition.x) > 10f && LakituContact.activeInHierarchy)
 		{
 			a7.clip = phoneBuzz;
 			if (nextmsg > 11)
