@@ -1,59 +1,104 @@
-Shader "Unlit/VectorGradient" {
-	Properties {
-		_MainTex ("Texture", 2D) = "white" {}
-		_Color ("Tint", Vector) = (1,1,1,1)
-		[HideInInspector] _RendererColor ("RendererColor", Vector) = (1,1,1,1)
-	}
-	//DummyShaderTextExporter
-	SubShader{
-		Tags { "RenderType"="Opaque" }
-		LOD 200
+﻿Shader "Unlit/VectorGradient"
+{
+    Properties
+    {
+        _MainTex ("Texture", 2D) = "white" {}
+        _Color ("Tint", Color) = (1,1,1,1)
+        [HideInInspector] _RendererColor ("RendererColor", Color) = (1,1,1,1)
+    }
+    SubShader
+    {
+        Tags
+        {
+            "RenderType" = "Transparent"
+            "Queue" = "Transparent"
+            "IgnoreProjector" = "True"
+            "PreviewType" = "Plane"
+        }
+        LOD 100
 
-		Pass
-		{
-			HLSLPROGRAM
-			#pragma vertex vert
-			#pragma fragment frag
+        Cull Off
+        Lighting Off
+        ZWrite Off
+        Blend One OneMinusSrcAlpha
 
-			float4x4 unity_ObjectToWorld;
-			float4x4 unity_MatrixVP;
-			float4 _MainTex_ST;
+        Pass
+        {
+            CGPROGRAM
+            #pragma vertex GradientVert
+            #pragma fragment GradientFrag
+            #pragma multi_compile_instancing
 
-			struct Vertex_Stage_Input
-			{
-				float4 pos : POSITION;
-				float2 uv : TEXCOORD0;
-			};
+            #include "UnityCG.cginc"
+            #include "VectorGradient.cginc"
 
-			struct Vertex_Stage_Output
-			{
-				float2 uv : TEXCOORD0;
-				float4 pos : SV_POSITION;
-			};
+            #ifdef UNITY_INSTANCING_ENABLED
+            UNITY_INSTANCING_BUFFER_START(PerDrawSprite)
+                UNITY_DEFINE_INSTANCED_PROP(fixed4, unity_SpriteRendererColorArray)
+            UNITY_INSTANCING_BUFFER_END(PerDrawSprite)
+            #define _RendererColor  UNITY_ACCESS_INSTANCED_PROP(PerDrawSprite, unity_SpriteRendererColorArray)
+            #endif
 
-			Vertex_Stage_Output vert(Vertex_Stage_Input input)
-			{
-				Vertex_Stage_Output output;
-				output.uv = (input.uv.xy * _MainTex_ST.xy) + _MainTex_ST.zw;
-				output.pos = mul(unity_MatrixVP, mul(unity_ObjectToWorld, input.pos));
-				return output;
-			}
+            #ifndef UNITY_INSTANCING_ENABLED
+            fixed4 _RendererColor;
+            #endif
 
-			Texture2D<float4> _MainTex;
-			SamplerState sampler_MainTex;
-			float4 _Color;
+            struct appdata
+            {
+                float4 vertex : POSITION;
+                fixed4 color : COLOR;
+                float2 uv : TEXCOORD0;
+                float2 settingIndex : TEXCOORD2;
+                UNITY_VERTEX_INPUT_INSTANCE_ID
+            };
 
-			struct Fragment_Stage_Input
-			{
-				float2 uv : TEXCOORD0;
-			};
+            struct v2f
+            {
+                fixed4 color : COLOR;
+                float2 uv : TEXCOORD0; // uv.z is used for setting index
+                float2 settingIndex : TEXCOORD2;
+                float4 vertex : SV_POSITION;
+                UNITY_VERTEX_OUTPUT_STEREO
+            };
 
-			float4 frag(Fragment_Stage_Input input) : SV_TARGET
-			{
-				return _MainTex.Sample(sampler_MainTex, input.uv.xy) * _Color;
-			}
+            sampler2D _MainTex;
+            float4 _MainTex_ST;
+            float4 _MainTex_TexelSize;
+            fixed4 _Color;
+            
+            v2f GradientVert (appdata IN)
+            {
+                v2f OUT;
 
-			ENDHLSL
-		}
-	}
+                UNITY_SETUP_INSTANCE_ID (IN);
+                UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(OUT);
+
+                OUT.vertex = UnityObjectToClipPos(IN.vertex);
+                #ifdef UNITY_COLORSPACE_GAMMA
+                OUT.color = IN.color;
+                #else
+                OUT.color = fixed4(GammaToLinearSpace(IN.color.rgb), IN.color.a);
+                #endif
+                OUT.color *= _Color * _RendererColor;
+                OUT.uv = TRANSFORM_TEX(IN.uv, _MainTex);
+                OUT.settingIndex = IN.settingIndex;
+                return OUT;
+            }
+
+            fixed4 GradientFrag (v2f i) : SV_Target
+            {
+                fixed4 gradColor = EvaluateGradient(i.settingIndex.x, i.uv, _MainTex, _MainTex_TexelSize.xy);
+                
+                #ifndef UNITY_COLORSPACE_GAMMA
+                gradColor = fixed4(GammaToLinearSpace(gradColor.rgb), gradColor.a);
+                #endif
+
+                fixed4 finalColor = gradColor * i.color;
+                finalColor.rgb *= finalColor.a;
+
+                return finalColor;
+            }
+            ENDCG
+        }
+    }
 }
