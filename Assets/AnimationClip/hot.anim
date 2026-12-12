@@ -63,7 +63,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -88,7 +88,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x60E5FCE0_jVtLmlL
+    path: Neck Profile/Head Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -689,7 +689,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -2159,7 +2159,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x2F84FE10_qTHKiTJ
+    path: Neck Profile/Head Profile/mouth profile/tongue profile
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -2178,7 +2178,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
     classID: 1
     script: {fileID: 0}
   - curve:

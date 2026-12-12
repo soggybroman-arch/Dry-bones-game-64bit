@@ -63,7 +63,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x124F6004_jmULhsL
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -88,7 +88,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xFAD24FFC_ULpmHwH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L/Hand Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -113,7 +113,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x3CE4E8A6_sposTMH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -138,7 +138,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xB7ACA9E5_rjWuuSL
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -163,7 +163,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xC6EBD5C5_lPwUsLH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -188,7 +188,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x465DD35E_uKrituN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -213,7 +213,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x61FEFA45_TNKNuTN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R
   m_PositionCurves:
   - curve:
       serializedVersion: 2
@@ -239,7 +239,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x3CE4E8A6_sposTMH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -264,7 +264,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xB7ACA9E5_rjWuuSL
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -289,7 +289,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x32088BE0_OwNVqnH
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -314,7 +314,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x2079D6F7_kjqqrpH
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -339,7 +339,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x124F6004_jmULhsL
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -364,7 +364,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xFAD24FFC_ULpmHwH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L/Hand Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -389,7 +389,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xC9F69463_wuHsqwJ
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L/elbow R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -414,7 +414,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xEC227860_luPjnSJ
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder left mug/eyelash mid 1/eyelid mid
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -439,7 +439,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xCC71194C_vpqlhjL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1/eyelid mid
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -464,7 +464,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x1BD9CD78_PTPqlkN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -489,7 +489,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x89A88A38_sSRNUSL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder left mug/eyelash mid 1
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -514,7 +514,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xF616FA69_JhRNuVN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -539,7 +539,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x285C1919_tQMNoiN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug/tongue mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -564,7 +564,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x465DD35E_uKrituN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
   m_ScaleCurves:
   - curve:
       serializedVersion: 2
@@ -590,7 +590,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x465DD35E_uKrituN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -615,7 +615,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xF616FA69_JhRNuVN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -640,7 +640,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x285C1919_tQMNoiN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug/tongue mug
   m_FloatCurves:
   - curve:
       serializedVersion: 2
@@ -658,7 +658,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Enabled
-    path: path_0xEC227860_luPjnSJ
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder left mug/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -677,7 +677,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xCC71194C_vpqlhjL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1/eyelid mid
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -696,7 +696,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Enabled
-    path: path_0xCC71194C_vpqlhjL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -724,7 +724,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Size.x
-    path: path_0x285C1919_tQMNoiN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug/tongue mug
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -752,7 +752,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Size.y
-    path: path_0x285C1919_tQMNoiN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug/tongue mug
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -780,7 +780,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Color.r
-    path: path_0xCC71194C_vpqlhjL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -808,7 +808,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Color.g
-    path: path_0xCC71194C_vpqlhjL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -836,7 +836,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Color.b
-    path: path_0xCC71194C_vpqlhjL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   m_PPtrCurves:
@@ -844,56 +844,56 @@ AnimationClip:
     - time: 0
       value: {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
     attribute: m_Sprite
-    path: path_0x3CE4E8A6_sposTMH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 6677bab61524a9b40b435135f39a17ff, type: 2}
     attribute: m_Sprite
-    path: path_0xFAD24FFC_ULpmHwH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L/Hand Mug R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
     attribute: m_Sprite
-    path: path_0xC6EBD5C5_lPwUsLH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: b326b5be5105c6348aa5ce2b470c8de2, type: 2}
     attribute: m_Sprite
-    path: path_0x465DD35E_uKrituN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 309d0d007fabcf8479b40c807d4d2033, type: 2}
     attribute: m_Sprite
-    path: path_0x1BD9CD78_PTPqlkN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/eyelash mid 1
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 309d0d007fabcf8479b40c807d4d2033, type: 2}
     attribute: m_Sprite
-    path: path_0x89A88A38_sSRNUSL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder left mug/eyelash mid 1
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: e761725f21489524d8e541a7da06e0fe, type: 2}
     attribute: m_Sprite
-    path: path_0xF616FA69_JhRNuVN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 11956cabed46d004ea7b97ac0dad4ae6, type: 2}
     attribute: m_Sprite
-    path: path_0x285C1919_tQMNoiN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug/tongue mug
     classID: 212
     script: {fileID: 0}
   m_SampleRate: 60

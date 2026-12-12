@@ -392,6 +392,7 @@ public class GalleryScript : MonoBehaviour
 			ClipOpen = false;
 			MonoBehaviour.print("Return");
 			Anim.Play("Gallery");
+			StopSceneAudio();
 			if (OpenMenu == 0)
 			{
 				MainSceneHolder.SetActive(value: true);
@@ -431,6 +432,43 @@ public class GalleryScript : MonoBehaviour
 			else if (OpenMenu == 9)
 			{
 				MarioSceneHolder.SetActive(value: true);
+			}
+		}
+	}
+
+	// Silence everything the video started, the same way the phone's own back button does.
+	private void StopSceneAudio()
+	{
+		SnapchatAlternate snap = Object.FindObjectOfType<SnapchatAlternate>();
+		if (snap != null)
+		{
+			AudioSource[] sources = new AudioSource[6] { snap.a1, snap.a2, snap.a3, snap.a4, snap.a5, snap.a6 };
+			foreach (AudioSource src in sources)
+			{
+				if (src != null)
+				{
+					src.Stop();
+				}
+			}
+			if (snap.audiopick != null && snap.audiopick.dildoin != null && snap.audiopick.dildoout != null)
+			{
+				snap.audiopick.DildoOff();
+			}
+		}
+		AudioPicker picker = (Anim != null) ? Anim.GetComponent<AudioPicker>() : null;
+		if (picker != null)
+		{
+			if (picker.audio1 != null) picker.audio1.Stop();
+			if (picker.bwow != null) picker.bwow.Stop();
+			if (picker.SFX != null) picker.SFX.Stop();
+			if (picker.SFX2 != null) picker.SFX2.Stop();
+			if (picker.audioPeach != null && picker.audioPeach.GetComponent<AudioSource>() != null)
+			{
+				picker.audioPeach.GetComponent<AudioSource>().Stop();
+			}
+			if (picker.dildoin != null && picker.dildoout != null)
+			{
+				picker.DildoOff();
 			}
 		}
 	}

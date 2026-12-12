@@ -413,7 +413,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -463,7 +463,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x60E5FCE0_jVtLmlL
+    path: Neck Profile/Head Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -488,7 +488,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7444CD57_hiOrqpN
+    path: Neck Profile/Head Profile/Eye Holder Profile/iris png profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1314,7 +1314,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1339,7 +1339,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x60E5FCE0_jVtLmlL
+    path: Neck Profile/Head Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1464,7 +1464,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7444CD57_hiOrqpN
+    path: Neck Profile/Head Profile/Eye Holder Profile/iris png profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -2065,7 +2065,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -2140,7 +2140,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7444CD57_hiOrqpN
+    path: Neck Profile/Head Profile/Eye Holder Profile/iris png profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -2261,7 +2261,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -2401,7 +2401,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xFEB09FB9_IPLipSH
+    path: Neck Profile/Head Profile/mouth profile/mask
     classID: 1
     script: {fileID: 0}
   - curve:

@@ -7765,7 +7765,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7F92207_mTLoTUN
+    path: restart
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -10283,7 +10283,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_AnchoredPosition.x
-    path: path_0xE7F92207_mTLoTUN
+    path: restart
     classID: 224
     script: {fileID: 0}
   - curve:
@@ -10311,7 +10311,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_AnchoredPosition.y
-    path: path_0xE7F92207_mTLoTUN
+    path: restart
     classID: 224
     script: {fileID: 0}
   - curve:

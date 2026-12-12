@@ -358,7 +358,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xD9F0517B_uOjQTVJ
+    path: eye holder right mug (1)
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -377,7 +377,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xE2CD0C7B_kSkQSWL
+    path: eye holder left mug (1)
     classID: 1
     script: {fileID: 0}
   - curve:

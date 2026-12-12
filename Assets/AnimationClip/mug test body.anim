@@ -47,7 +47,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xD30AFB71_hUKPqmN
+    path: Hips Mug/Thigh Mug R/Calf Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -81,7 +81,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x139AB4C3_vIqMrmJ
+    path: Hips Mug/Thigh Mug R/Calf Mug R/Foot Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -115,7 +115,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xCC2CF8F0_vRkJQtN
+    path: Hips Mug/Thigh Mug L/Calf Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -149,7 +149,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE0BD0052_oKSiUsN
+    path: Hips Mug/Thigh Mug L/Calf Mug L/Foot Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -183,7 +183,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x84EBAA9E_TInIRVN
+    path: Hips Mug/Thigh Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -217,7 +217,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7EE497FD_RHpTsWN
+    path: Hips Mug/Thigh Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -251,7 +251,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xB7ACA9E5_rjWuuSL
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -285,7 +285,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xC6EBD5C5_lPwUsLH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -319,7 +319,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x3CE4E8A6_sposTMH
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -396,7 +396,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x465DD35E_uKrituN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -473,7 +473,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x61FEFA45_TNKNuTN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -507,7 +507,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x124F6004_jmULhsL
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L
   m_PositionCurves:
   - curve:
       serializedVersion: 2
@@ -542,7 +542,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x6DCA503C_sTthsQJ
+    path: Hips Mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -644,7 +644,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x465DD35E_uKrituN
+    path: Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -678,7 +678,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xA4F8F619_lNqKMQL
+    path: Hips Mug/Waist Mug/Chest Mug
   - curve:
       serializedVersion: 2
       m_Curve:

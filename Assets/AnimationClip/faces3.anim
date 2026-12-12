@@ -115,7 +115,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x241B711B_IKVIhKH
+    path: Neck Profile/Head Profile/mouth profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -149,7 +149,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -183,7 +183,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -217,7 +217,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x60E5FCE0_jVtLmlL
+    path: Neck Profile/Head Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -251,7 +251,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xB4B3FBED_hnVpURJ
+    path: Neck Profile/Head Profile/bang profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -285,7 +285,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xAA452BFD_JLIkohN
+    path: Neck Profile/Head Profile/jaw profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -319,7 +319,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE02A5005_whKVIHH
+    path: Neck Profile/Head Profile/scrunchie profile/ponytail profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -353,7 +353,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xF4078092_uOnkuTL
+    path: Neck Profile/Head Profile/Eye Holder Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -668,7 +668,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7444CD57_hiOrqpN
+    path: Neck Profile/Head Profile/Eye Holder Profile/iris png profile
   m_PositionCurves:
   - curve:
       serializedVersion: 2
@@ -771,7 +771,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x241B711B_IKVIhKH
+    path: Neck Profile/Head Profile/mouth profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -823,7 +823,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -857,7 +857,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x60E5FCE0_jVtLmlL
+    path: Neck Profile/Head Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -891,7 +891,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x13F5057B_lKqHohN
+    path: Neck Profile/Head Profile/neck bulge
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -925,7 +925,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7444CD57_hiOrqpN
+    path: Neck Profile/Head Profile/Eye Holder Profile/iris png profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1319,7 +1319,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4D12164A_jIktuOL
+    path: Neck Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1344,7 +1344,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xEB4D9102_onHPksL
+    path: Neck Profile/Head Profile/scrunchie profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1369,7 +1369,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7ACE0788_IkTKVRH
+    path: Neck Profile/Head Profile/fringe profile (1)
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1394,7 +1394,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xB4B3FBED_hnVpURJ
+    path: Neck Profile/Head Profile/bang profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1419,7 +1419,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x96296DA7_uirnHmJ
+    path: Neck Profile/Head Profile/blush profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1444,7 +1444,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x8D1A4129_RWNsuHN
+    path: Neck Profile/Head Profile/eyebrow profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1469,7 +1469,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xBB3181C0_IorStQJ
+    path: Neck Profile/Head Profile/Face Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1665,7 +1665,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x241B711B_IKVIhKH
+    path: Neck Profile/Head Profile/mouth profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1699,7 +1699,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1733,7 +1733,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE02A5005_whKVIHH
+    path: Neck Profile/Head Profile/scrunchie profile/ponytail profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1767,7 +1767,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x7444CD57_hiOrqpN
+    path: Neck Profile/Head Profile/Eye Holder Profile/iris png profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1801,7 +1801,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xF4078092_uOnkuTL
+    path: Neck Profile/Head Profile/Eye Holder Profile
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -2138,7 +2138,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -2157,7 +2157,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x13F5057B_lKqHohN
+    path: Neck Profile/Head Profile/neck bulge
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -2195,7 +2195,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xFEB09FB9_IPLipSH
+    path: Neck Profile/Head Profile/mouth profile/mask
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -2252,21 +2252,21 @@ AnimationClip:
     - time: 0
       value: {fileID: 21300000, guid: a3dbf06c41544da4c8b03fe28b7d38f5, type: 2}
     attribute: m_Sprite
-    path: path_0x241B711B_IKVIhKH
+    path: Neck Profile/Head Profile/mouth profile
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 96a17488aa049fe448c8c94cee4f07ad, type: 2}
     attribute: m_Sprite
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: b836bb0442fcacf44b6829f5d660b522, type: 2}
     attribute: m_Sprite
-    path: path_0x13F5057B_lKqHohN
+    path: Neck Profile/Head Profile/neck bulge
     classID: 212
     script: {fileID: 0}
   - curve:

@@ -12205,7 +12205,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x48ACB3B7_HiSuHuN
+    path: enemy holder
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -26542,7 +26542,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x48ACB3B7_HiSuHuN
+    path: enemy holder
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -40783,7 +40783,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x48ACB3B7_HiSuHuN
+    path: enemy holder
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -57024,7 +57024,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x48ACB3B7_HiSuHuN
+    path: enemy holder
     classID: 1
     script: {fileID: 0}
   - curve:

@@ -38,7 +38,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xFEA903BF_wKiitIN
+    path: eye holder left mug (1)/eyelash mid 1
   m_PositionCurves:
   - curve:
       serializedVersion: 2
@@ -64,7 +64,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xFEA903BF_wKiitIN
+    path: eye holder left mug (1)/eyelash mid 1
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -140,7 +140,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xFEA903BF_wKiitIN
+    path: eye holder left mug (1)/eyelash mid 1
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -165,7 +165,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x31C2AF02_NiPIhUJ
+    path: eye holder right mug (1)/eyelash mid 1
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -233,7 +233,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Enabled
-    path: path_0x43CD6544_WWHipOH
+    path: eye holder right mug (1)/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -252,7 +252,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Enabled
-    path: path_0x1906F67D_qkRwnwN
+    path: eye holder left mug (1)/eyelash mid 1/eyelid mid
     classID: 212
     script: {fileID: 0}
   m_PPtrCurves:
@@ -267,14 +267,14 @@ AnimationClip:
     - time: 0
       value: {fileID: 21300000, guid: 2ecdfae88c4cf36458600eeed33b4475, type: 2}
     attribute: m_Sprite
-    path: path_0xFEA903BF_wKiitIN
+    path: eye holder left mug (1)/eyelash mid 1
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 2ecdfae88c4cf36458600eeed33b4475, type: 2}
     attribute: m_Sprite
-    path: path_0x31C2AF02_NiPIhUJ
+    path: eye holder right mug (1)/eyelash mid 1
     classID: 212
     script: {fileID: 0}
   m_SampleRate: 60

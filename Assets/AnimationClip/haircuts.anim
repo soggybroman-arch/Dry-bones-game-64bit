@@ -38,7 +38,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -89,7 +89,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x9828E846_nmroOJN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/ponytail 1 (1)
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -114,7 +114,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -139,7 +139,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x6D734F62_rRSuROL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -240,7 +240,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE93F92AD_RWLrhIN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/scalp mug
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -265,7 +265,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x9828E846_nmroOJN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/ponytail 1 (1)
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -290,7 +290,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -358,7 +358,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x5F471DD0_qSKRRrN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/Fringe Mug mug left
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -377,7 +377,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x71556E50_kRuTowJ
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/Fringe Mug mug right
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -414,7 +414,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -451,7 +451,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x9828E846_nmroOJN
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/ponytail 1 (1)
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -470,7 +470,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x3E1F0903_LMUKQLH
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/bang right mug
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -489,7 +489,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0xF346279A_TQuUJrJ
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/bang left mug
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -517,7 +517,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Size.x
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -545,7 +545,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_Size.y
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
     classID: 212
     script: {fileID: 0}
   - curve:
@@ -613,21 +613,21 @@ AnimationClip:
     - time: 0.16666667
       value: {fileID: 21300000, guid: f67e88d7892c91642acd041364fabc61, type: 2}
     attribute: m_Sprite
-    path: path_0x6D734F62_rRSuROL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 21300000, guid: 6920e3f8fcecb7243918182332c64dbf, type: 2}
     attribute: m_Sprite
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
       value: {fileID: 2100000, guid: 13f9956d6e7b2044a8a7d0c8642e4654, type: 2}
     attribute: m_Materials.Array.data[0]
-    path: path_0x4594952F_OKiQHiL
+    path: Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/Fringe Mug/haircut back
     classID: 212
     script: {fileID: 0}
   - curve:

@@ -541,7 +541,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -878,7 +878,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
   - curve:
       serializedVersion: 2
       m_Curve:
@@ -1154,7 +1154,7 @@ AnimationClip:
       m_PreInfinity: 2
       m_PostInfinity: 2
       m_RotationOrder: 4
-    path: path_0xE7E10720_uMISSWL
+    path: bowser back
   - curve:
       serializedVersion: 2
       m_Curve:

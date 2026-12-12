@@ -227,7 +227,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: path_0x2A972B3C_PKqnJmL
+    path: Story
     classID: 1
     script: {fileID: 0}
   - curve:
@@ -246,7 +246,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_PresetInfoIsWorld
-    path: path_0x2A972B3C_PKqnJmL
+    path: Story
     classID: 114
     script: {fileID: 1980459831, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
