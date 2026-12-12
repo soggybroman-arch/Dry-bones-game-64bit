@@ -40,17 +40,19 @@ public class SceneManage : MonoBehaviour
 
 	private void Update()
 	{
-		if (Input.GetKeyDown(KeyCode.Escape))
+		// On phones the back button first closes an open video or the extras menu.
+		bool escape = Input.GetKeyDown(KeyCode.Escape) && (quitting || !PhoneExtras.ConsumeBack());
+		if (escape)
 		{
 			MonoBehaviour.print(quitting);
 		}
-		if (Input.GetKeyDown(KeyCode.Escape) && quitting)
+		if (escape && quitting)
 		{
 			quitPage.SetActive(value: false);
 			quitting = false;
 			JustChanged = true;
 		}
-		if (Input.GetKeyDown(KeyCode.Escape) && !quitting && !JustChanged)
+		if (escape && !quitting && !JustChanged)
 		{
 			quitting = true;
 			quitPage.SetActive(value: true);
