@@ -52,8 +52,21 @@ public static class Build64Bit
             {
                 var path = AssetDatabase.GUIDToAssetPath(guid);
                 var ti = AssetImporter.GetAtPath(path) as TextureImporter;
-                if (ti == null || ti.textureCompression == TextureImporterCompression.Uncompressed) continue;
-                ti.textureCompression = TextureImporterCompression.Uncompressed;
+                if (ti == null) continue;
+                bool dirty = false;
+                if (ti.textureCompression != TextureImporterCompression.Uncompressed)
+                {
+                    ti.textureCompression = TextureImporterCompression.Uncompressed;
+                    dirty = true;
+                }
+                // Gradient atlases (linear textures) keep settings in fully transparent pixels.
+                // "Alpha is transparency" overwrites those pixels, which turns gradient fills black.
+                if (!ti.sRGBTexture && ti.alphaIsTransparency)
+                {
+                    ti.alphaIsTransparency = false;
+                    dirty = true;
+                }
+                if (!dirty) continue;
                 ti.SaveAndReimport();
                 changed++;
             }
