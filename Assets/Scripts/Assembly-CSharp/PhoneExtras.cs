@@ -33,6 +33,10 @@ public class PhoneExtras : MonoBehaviour
 
 	private float playTime;
 
+	private bool vibrate = true;
+
+	private bool wasBuzzing;
+
 	private const float ShopBarHeight = 52f;
 
 	private static bool backResult;
@@ -53,6 +57,8 @@ public class PhoneExtras : MonoBehaviour
 	{
 		volume = PlayerPrefs.GetFloat("pe_volume", 1f);
 		muted = PlayerPrefs.GetInt("pe_mute", 0) == 1;
+		vibrate = PlayerPrefs.GetInt("pe_vibrate", 1) == 1;
+		Screen.sleepTimeout = SleepTimeout.NeverSleep;
 		ApplyVolume();
 		CoinBank.CheckTopUp();
 		CoinBank.CheckDailyBonus();
@@ -178,6 +184,17 @@ public class PhoneExtras : MonoBehaviour
 		{
 			shopBarTopPx = 0f;
 		}
+		// Real buzz in the hand whenever the in-game phone buzzes for a new message.
+		bool buzzing = false;
+		if (snap != null && snap.phoneBuzz != null)
+		{
+			buzzing = (snap.a7 != null && snap.a7.isPlaying && snap.a7.clip == snap.phoneBuzz) || (snap.a2 != null && snap.a2.isPlaying && snap.a2.clip == snap.phoneBuzz);
+		}
+		if (buzzing && !wasBuzzing && vibrate)
+		{
+			Handheld.Vibrate();
+		}
+		wasBuzzing = buzzing;
 		if (Input.GetKeyDown(KeyCode.Escape))
 		{
 			ConsumeBack();
@@ -293,7 +310,7 @@ public class PhoneExtras : MonoBehaviour
 			return;
 		}
 		float pw = 300f;
-		float ph = (VideoOpen() ? 400f : 330f) + (lastError != "" ? 60f : 0f);
+		float ph = (VideoOpen() ? 448f : 378f) + (lastError != "" ? 60f : 0f);
 		Rect panel = new Rect((w - pw) * 0.5f, (h - ph) * 0.5f, pw, ph);
 		GUI.Box(panel, "Menu");
 		float x = panel.x + 20f;
@@ -314,6 +331,16 @@ public class PhoneExtras : MonoBehaviour
 			muted = !muted;
 			PlayerPrefs.SetInt("pe_mute", muted ? 1 : 0);
 			ApplyVolume();
+		}
+		y += 48f;
+		if (GUI.Button(new Rect(x, y, bw, 40f), vibrate ? "Vibration: ON (tap to turn off)" : "Vibration: OFF (tap to turn on)"))
+		{
+			vibrate = !vibrate;
+			PlayerPrefs.SetInt("pe_vibrate", vibrate ? 1 : 0);
+			if (vibrate)
+			{
+				Handheld.Vibrate();
+			}
 		}
 		y += 48f;
 		if (VideoOpen())
