@@ -311,7 +311,7 @@ public class Twitter : MonoBehaviour
 				{
 					dtbs.body = "Bowser just genuinely tricked her into come to the castle willingly LMAO";
 				}
-				if (dtbs.scenario == "blowjob")
+				if (dtbs.scenario == "blowjob" && snpcht.StoryPath == 2)
 				{
 					dtbs.body = "Holy... shit...";
 					dtbs.pic = dtbs.pics[12];
@@ -345,7 +345,7 @@ public class Twitter : MonoBehaviour
 				{
 					dtbs.body = "HE ACTUALLY GOT HER IN HIS CASTLE";
 				}
-				if (dtbs.scenario == "blowjob")
+				if (dtbs.scenario == "blowjob" && snpcht.StoryPath == 2)
 				{
 					dtbs.body = "SHES SUCKING HIS DICK! I JUST CAME SO HARD OH MY GOD";
 					dtbs.pic = dtbs.pics[12];

@@ -718,14 +718,14 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ff2a96bac5693a842bac784741a03c12, type: 2}
+      value: {fileID: 21300000, guid: e7f6365e08941e34da1fe6addf30d44a, type: 2}
     attribute: m_Sprite
     path: Boo holder/body/face/mouth/teeth
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: 53c44f1672c412c4d98c38b4eb0f4cc6, type: 2}
+      value: {fileID: 2100000, guid: 13f9956d6e7b2044a8a7d0c8642e4654, type: 2}
     attribute: m_Materials.Array.data[0]
     path: Boo holder/body/face/mouth/teeth
     classID: 212
@@ -934,8 +934,8 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: ff2a96bac5693a842bac784741a03c12, type: 2}
-    - {fileID: 2100000, guid: 53c44f1672c412c4d98c38b4eb0f4cc6, type: 2}
+    - {fileID: 21300000, guid: e7f6365e08941e34da1fe6addf30d44a, type: 2}
+    - {fileID: 2100000, guid: 13f9956d6e7b2044a8a7d0c8642e4654, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

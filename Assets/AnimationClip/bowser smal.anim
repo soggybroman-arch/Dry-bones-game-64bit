@@ -2165,14 +2165,14 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 721830accfa9a2d49a9c5dec8513d2f3, type: 2}
+      value: {fileID: 21300000, guid: 483fc8be53d6e274e88dd14a6807e28c, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/bowser shoulder left/bowser shoulder brace left/bowser bicep left/bowser forearm left/bowser wrist L/bowser hand L
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 721830accfa9a2d49a9c5dec8513d2f3, type: 2}
+      value: {fileID: 21300000, guid: 483fc8be53d6e274e88dd14a6807e28c, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/bowser shoulder right/bowser shoulder brace right/bowser bicep right/bowser forearm right/bowser wrist R/bowser hand R
     classID: 212
@@ -2619,8 +2619,8 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 721830accfa9a2d49a9c5dec8513d2f3, type: 2}
-    - {fileID: 21300000, guid: 721830accfa9a2d49a9c5dec8513d2f3, type: 2}
+    - {fileID: 21300000, guid: 483fc8be53d6e274e88dd14a6807e28c, type: 2}
+    - {fileID: 21300000, guid: 483fc8be53d6e274e88dd14a6807e28c, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

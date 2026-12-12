@@ -178,7 +178,7 @@ MonoBehaviour:
   m_Script: {fileID: 2024714994, guid: 1f79187d04fa6fdd168e19d4bafe7dfa, type: 3}
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier:
-  m_Clip: {fileID: 7400000, guid: 4b0ba8befcf463e4e9dfe0490f104b8f, type: 2}
+  m_Clip: {fileID: 7400000, guid: ca32d99c6d4505d47a25bc68cf8abbad, type: 2}
   m_Position: {x: 0, y: 0, z: 0}
   m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
@@ -200,7 +200,7 @@ MonoBehaviour:
   m_Script: {fileID: 2024714994, guid: 1f79187d04fa6fdd168e19d4bafe7dfa, type: 3}
   m_Name: AnimationPlayableAsset
   m_EditorClassIdentifier:
-  m_Clip: {fileID: 7400000, guid: e3916a7d2155c7b47ad280182ee25a3a, type: 2}
+  m_Clip: {fileID: 7400000, guid: b0065b2119ca58b43a8504bf83500fd9, type: 2}
   m_Position: {x: 0, y: 0, z: 0}
   m_EulerAngles: {x: 0, y: 0, z: 0}
   m_UseTrackMatchFields: 1
@@ -387,7 +387,7 @@ MonoBehaviour:
   m_Script: {fileID: -1977359656, guid: 1f79187d04fa6fdd168e19d4bafe7dfa, type: 3}
   m_Name: AudioPlayableAsset
   m_EditorClassIdentifier:
-  m_Clip: {fileID: 8300000, guid: 73ad259f02e66b642bdef8b18133a0bc, type: 3}
+  m_Clip: {fileID: 8300000, guid: f26711a490213b144b25a89c6a388197, type: 3}
   m_Loop: 0
   m_bufferingTime: 0.1
   m_ClipProperties:
@@ -404,7 +404,7 @@ MonoBehaviour:
   m_Script: {fileID: -1977359656, guid: 1f79187d04fa6fdd168e19d4bafe7dfa, type: 3}
   m_Name: AudioPlayableAsset
   m_EditorClassIdentifier:
-  m_Clip: {fileID: 8300000, guid: b014342fab7d1aa4fadeee8b77683571, type: 3}
+  m_Clip: {fileID: 8300000, guid: 33048ad77d194554bae897d5d58c4dba, type: 3}
   m_Loop: 0
   m_bufferingTime: 0.1
   m_ClipProperties:

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: EmojiOne
   m_EditorClassIdentifier:
   hashCode: -1836805472
-  material: {fileID: 2100000, guid: 8305e92806928a84ebb0a8fcc36c55c7, type: 2}
+  material: {fileID: 2100000, guid: 6324bc9bae15f2c458ee0c8d88dd6455, type: 2}
   materialHashCode: 0
   m_Version: 1.1.0
   m_FaceInfo:
@@ -37,7 +37,7 @@ MonoBehaviour:
     m_StrikethroughOffset: 0
     m_StrikethroughThickness: 0
     m_TabWidth: 0
-  spriteSheet: {fileID: 2800000, guid: 896ab58d74b23684997164147dcc5863, type: 3}
+  spriteSheet: {fileID: 2800000, guid: 8784d4f1fc94b064fb11cb85f049ede7, type: 3}
   m_SpriteCharacterTable:
   - m_ElementType: 2
     m_Unicode: 128522

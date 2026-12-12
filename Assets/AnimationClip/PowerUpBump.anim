@@ -185,11 +185,11 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 7ace954fa643dd2479ed06c6b469d2cc, type: 2}
+      value: {fileID: 21300000, guid: 225e1bf581eb3b3478bda6a60e7ac6b6, type: 2}
     - time: 0.33333334
-      value: {fileID: 21300000, guid: 592dec4a936e18c4b81bab2141f82bdc, type: 2}
+      value: {fileID: 21300000, guid: 193a33b90c893e946a97c58cde001a09, type: 2}
     - time: 0.8333333
-      value: {fileID: 21300000, guid: 592dec4a936e18c4b81bab2141f82bdc, type: 2}
+      value: {fileID: 21300000, guid: 193a33b90c893e946a97c58cde001a09, type: 2}
     attribute: m_Sprite
     path: sprite block
     classID: 212
@@ -251,9 +251,9 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 7ace954fa643dd2479ed06c6b469d2cc, type: 2}
-    - {fileID: 21300000, guid: 592dec4a936e18c4b81bab2141f82bdc, type: 2}
-    - {fileID: 21300000, guid: 592dec4a936e18c4b81bab2141f82bdc, type: 2}
+    - {fileID: 21300000, guid: 225e1bf581eb3b3478bda6a60e7ac6b6, type: 2}
+    - {fileID: 21300000, guid: 193a33b90c893e946a97c58cde001a09, type: 2}
+    - {fileID: 21300000, guid: 193a33b90c893e946a97c58cde001a09, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

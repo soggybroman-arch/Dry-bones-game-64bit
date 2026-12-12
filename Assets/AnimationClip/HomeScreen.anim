@@ -346,7 +346,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: {x: 0.09361776, y: 0.038099762, z: 0.13296087}
+        value: {x: 0.061776, y: 0.038099762, z: 0.13296087}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 1
@@ -355,7 +355,7 @@ AnimationClip:
         outWeight: {x: 0.33333334, y: 0.33333334, z: 0.33333334}
       - serializedVersion: 3
         time: 0.016666668
-        value: {x: 0.09361776, y: 0.038099762, z: 0.13296087}
+        value: {x: 0.061776, y: 0.038099762, z: 0.13296087}
         inSlope: {x: 0, y: 0, z: 0}
         outSlope: {x: 0, y: 0, z: 0}
         tangentMode: 1
@@ -1800,7 +1800,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 16.9
+        value: 20.300005
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -1809,7 +1809,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.016666668
-        value: 16.9
+        value: 20.300005
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -2332,7 +2332,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 16.9
+        value: 20.300005
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -2341,7 +2341,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.016666668
-        value: 16.9
+        value: 20.300005
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -2584,7 +2584,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: -15
+        value: -12
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -2593,7 +2593,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.016666668
-        value: -15
+        value: -12
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -2612,7 +2612,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 2.5
+        value: 5.9000063
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -2621,7 +2621,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.016666668
-        value: 2.5
+        value: 5.9000063
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -3088,7 +3088,7 @@ AnimationClip:
       m_Curve:
       - serializedVersion: 3
         time: 0
-        value: 2.3
+        value: 5.7
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -3097,7 +3097,7 @@ AnimationClip:
         outWeight: 0.33333334
       - serializedVersion: 3
         time: 0.016666668
-        value: 2.3
+        value: 5.7
         inSlope: 0
         outSlope: 0
         tangentMode: 1
@@ -3335,24 +3335,52 @@ AnimationClip:
     path: Canvas/HomeScreenBG/Gallery App (1)
     classID: 224
     script: {fileID: 0}
+  - curve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 13.68
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      - serializedVersion: 3
+        time: 0.016666668
+        value: 13.68
+        inSlope: 0
+        outSlope: 0
+        tangentMode: 1
+        weightedMode: 0
+        inWeight: 0.33333334
+        outWeight: 0.33333334
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    attribute: m_AnchoredPosition.x
+    path: Canvas/HomeScreenBG/Weather Notif/Text (TMP)
+    classID: 224
+    script: {fileID: 0}
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
+      value: {fileID: 21300000, guid: 44bd42cc096b76f499940d2feb5fb480, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
+      value: {fileID: 21300000, guid: b666d4bf43e21a042a69a6a97ad88d72, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/Snapchat App
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 3951117144ddbb64a9baa9e502a8d343, type: 2}
+      value: {fileID: 21300000, guid: e66f1df233d4eb142bd0193ba865a86a, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/Shop App
     classID: 114
@@ -4309,10 +4337,17 @@ AnimationClip:
       typeID: 224
       customType: 28
       isPPtrCurve: 0
+    - serializedVersion: 2
+      path: 2929513604
+      attribute: 1460864421
+      script: {fileID: 0}
+      typeID: 224
+      customType: 28
+      isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
-    - {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
-    - {fileID: 21300000, guid: 3951117144ddbb64a9baa9e502a8d343, type: 2}
+    - {fileID: 21300000, guid: 44bd42cc096b76f499940d2feb5fb480, type: 2}
+    - {fileID: 21300000, guid: b666d4bf43e21a042a69a6a97ad88d72, type: 2}
+    - {fileID: 21300000, guid: e66f1df233d4eb142bd0193ba865a86a, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

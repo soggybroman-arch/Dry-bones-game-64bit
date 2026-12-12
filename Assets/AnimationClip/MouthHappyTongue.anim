@@ -370,21 +370,21 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4ebab1f9c0755a943bee323ea5db8f55, type: 2}
+      value: {fileID: 21300000, guid: 0d51b8127d4ce704f894285e6c69f95e, type: 2}
     attribute: m_Sprite
     path: autoMouth 34
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ec0d703437e16f046b5876bb8c60691d, type: 2}
+      value: {fileID: 21300000, guid: 723e1115e2392e442920d41a6615a3c5, type: 2}
     attribute: m_Sprite
     path: path_0x7F6C14E5_TNTWKOH
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: b3a11cd23ea0daa469d148d419728c5c, type: 2}
+      value: {fileID: 21300000, guid: 50bde95c14cf3454ca6d26d6b74b5057, type: 2}
     attribute: m_Sprite
     path: autoMouth/anim mouth tongue
     classID: 212
@@ -516,9 +516,9 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 4ebab1f9c0755a943bee323ea5db8f55, type: 2}
-    - {fileID: 21300000, guid: ec0d703437e16f046b5876bb8c60691d, type: 2}
-    - {fileID: 21300000, guid: b3a11cd23ea0daa469d148d419728c5c, type: 2}
+    - {fileID: 21300000, guid: 0d51b8127d4ce704f894285e6c69f95e, type: 2}
+    - {fileID: 21300000, guid: 723e1115e2392e442920d41a6615a3c5, type: 2}
+    - {fileID: 21300000, guid: 50bde95c14cf3454ca6d26d6b74b5057, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: LiberationSans SDF Material
-  m_Shader: {fileID: 4800000, guid: fad26acc321ef8b4c951c8fb649c7a64, type: 3}
+  m_Shader: {fileID: 4800000, guid: 54b0e19a8b9626a4d961b24bb950f2f9, type: 3}
   m_ShaderKeywords: ETC1_EXTERNAL_ALPHA
   m_LightmapFlags: 1
   m_EnableInstancingVariants: 0
@@ -32,7 +32,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _MainTex:
-        m_Texture: {fileID: 2800000, guid: dcabb21d41f322147b1ae95f33df1bd4, type: 3}
+        m_Texture: {fileID: 2800000, guid: 78f16241df0475e4194e4f02e08a4a74, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _OutlineTex:

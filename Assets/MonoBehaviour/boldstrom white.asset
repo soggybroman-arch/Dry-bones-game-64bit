@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: boldstrom white
   m_EditorClassIdentifier:
   hashCode: 900145525
-  material: {fileID: 2100000, guid: 2dfe2255ccf024c46b71770bdb0c7f18, type: 2}
+  material: {fileID: 2100000, guid: fcd180fff284c6745be274f35b3e98cb, type: 2}
   materialHashCode: -2008939339
   m_Version: 1.1.0
   m_SourceFontFileGUID: bc758489713c5574bbe702c7704a0196
@@ -1775,7 +1775,7 @@ MonoBehaviour:
     m_GlyphIndex: 527
     m_Scale: 1
   m_AtlasTextures:
-  - {fileID: 2800000, guid: 480d40e6d5b077e42ba354d4e7f2e73b, type: 3}
+  - {fileID: 2800000, guid: eef5f6e28c8faed4ea3fa092dfd7c731, type: 3}
   m_AtlasTextureIndex: 0
   m_IsMultiAtlasTexturesEnabled: 0
   m_ClearDynamicDataOnBuild: 0

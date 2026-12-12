@@ -1820,77 +1820,77 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4bd656da90e4a6148a13ecefa53c749c, type: 2}
+      value: {fileID: 21300000, guid: 5bc2b9634360eb2428b69f83a2b3a194, type: 2}
     attribute: m_Sprite
     path: Bowser Belly
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: adac9c4d80055be4c99de15ee0500e53, type: 2}
+      value: {fileID: 21300000, guid: 75a619c172bbce7488cd573edaa0e7f2, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 2635a119b97e08749bc207ef824b0b27, type: 2}
+      value: {fileID: 21300000, guid: a2a425b4e7518424cbbc890e3a357548, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/Bowser back upper/bowser shell white/bowser shell
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 36986c2c01a94974bbf68476046294b5, type: 2}
+      value: {fileID: 21300000, guid: 91e1b3c0eaa438242871d7f31c83505e, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/bowser collar neck
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: d2e6c72cba445354495c3052c11f3d4a, type: 2}
+      value: {fileID: 21300000, guid: d406ea517a2017244936c687dbc671ae, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser thigh right
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 9f783bd4a119f8a4bbcfc227de7acad8, type: 2}
+      value: {fileID: 21300000, guid: 3c0735ebfb55c674c83405a30871434b, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser thigh left
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ae4358723c9e9c540b84e78576c27b85, type: 2}
+      value: {fileID: 21300000, guid: 8db6adf5b2581104589cd562ad7977bd, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser balls
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: b8cb93b4407a0524e92d3f224b0efecf, type: 2}
+      value: {fileID: 21300000, guid: 02af92c28c924604c8267bac425cd622, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/bowser shoulder right/bowser shoulder brace right/bowser bicep right/bowser forearm right
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: f776064ab9be0e24cbe316114c034534, type: 2}
+      value: {fileID: 21300000, guid: 93b2962dcac3d6346a0d0b1661f880b3, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/bowser shoulder right/bowser shoulder brace right/bowser bicep right/bowser forearm right/bowser wrist R/bowser hand R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: b7a6829d46236324c8f805e242636d2f, type: 2}
+      value: {fileID: 2100000, guid: ad2775961939824429fe0e4f20c7a2cd, type: 2}
     attribute: m_Materials.Array.data[0]
     path: Bowser Belly/Bowser Chest/bowser shoulder right/bowser shoulder brace right/bowser bicep right/bowser forearm right/bowser wrist R/bowser hand R/bowser hand R over
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: b34057720aedf1d4ba50499bb240c447, type: 2}
+      value: {fileID: 21300000, guid: 55877a9242446f945a00b62aab92f8b0, type: 2}
     attribute: m_Sprite
     path: Bowser Belly/Bowser Chest/bowser shoulder right/bowser shoulder brace right/bowser bicep right/bowser forearm right/bowser wrist R/bowser hand R/bowser hand R over
     classID: 212
@@ -2463,17 +2463,17 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 4bd656da90e4a6148a13ecefa53c749c, type: 2}
-    - {fileID: 21300000, guid: adac9c4d80055be4c99de15ee0500e53, type: 2}
-    - {fileID: 21300000, guid: 2635a119b97e08749bc207ef824b0b27, type: 2}
-    - {fileID: 21300000, guid: 36986c2c01a94974bbf68476046294b5, type: 2}
-    - {fileID: 21300000, guid: d2e6c72cba445354495c3052c11f3d4a, type: 2}
-    - {fileID: 21300000, guid: 9f783bd4a119f8a4bbcfc227de7acad8, type: 2}
-    - {fileID: 21300000, guid: ae4358723c9e9c540b84e78576c27b85, type: 2}
-    - {fileID: 21300000, guid: b8cb93b4407a0524e92d3f224b0efecf, type: 2}
-    - {fileID: 21300000, guid: f776064ab9be0e24cbe316114c034534, type: 2}
-    - {fileID: 2100000, guid: b7a6829d46236324c8f805e242636d2f, type: 2}
-    - {fileID: 21300000, guid: b34057720aedf1d4ba50499bb240c447, type: 2}
+    - {fileID: 21300000, guid: 5bc2b9634360eb2428b69f83a2b3a194, type: 2}
+    - {fileID: 21300000, guid: 75a619c172bbce7488cd573edaa0e7f2, type: 2}
+    - {fileID: 21300000, guid: a2a425b4e7518424cbbc890e3a357548, type: 2}
+    - {fileID: 21300000, guid: 91e1b3c0eaa438242871d7f31c83505e, type: 2}
+    - {fileID: 21300000, guid: d406ea517a2017244936c687dbc671ae, type: 2}
+    - {fileID: 21300000, guid: 3c0735ebfb55c674c83405a30871434b, type: 2}
+    - {fileID: 21300000, guid: 8db6adf5b2581104589cd562ad7977bd, type: 2}
+    - {fileID: 21300000, guid: 02af92c28c924604c8267bac425cd622, type: 2}
+    - {fileID: 21300000, guid: 93b2962dcac3d6346a0d0b1661f880b3, type: 2}
+    - {fileID: 2100000, guid: ad2775961939824429fe0e4f20c7a2cd, type: 2}
+    - {fileID: 21300000, guid: 55877a9242446f945a00b62aab92f8b0, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

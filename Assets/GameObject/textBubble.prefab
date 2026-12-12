@@ -105,7 +105,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: bc26f2ab28899794fba28b79050930c4, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 1309077a7cb86d84dad4da1f01da548e, type: 2}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -125,7 +125,7 @@ Animator:
   m_GameObject: {fileID: 1709254077376921}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 8990dcb80b87ab045a44f091b59d76c6, type: 2}
+  m_Controller: {fileID: 9100000, guid: f8095334456454448bca8559764f903a, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -235,7 +235,7 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_FontData:
-    m_Font: {fileID: 12800000, guid: b2c113bc5eb5b4947b55e55abd257741, type: 3}
+    m_Font: {fileID: 12800000, guid: ccb15d0d7893fde468133827047a0c1a, type: 3}
     m_FontSize: 42
     m_FontStyle: 1
     m_BestFit: 0

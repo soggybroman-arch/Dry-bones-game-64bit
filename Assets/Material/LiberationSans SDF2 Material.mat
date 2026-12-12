@@ -40,7 +40,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _MainTex:
-        m_Texture: {fileID: 2800000, guid: 9c84a96387b77714f998f986d7224fc8, type: 3}
+        m_Texture: {fileID: 2800000, guid: d3600fcdf7e9a56419daea35d22dbd6a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _MetallicGlossMap:

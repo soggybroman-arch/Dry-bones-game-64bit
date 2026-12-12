@@ -56,7 +56,7 @@ public class GalleryScript : MonoBehaviour
 
 	public Canvas TextWordGraphic2;
 
-	public string PreviousUnlock = "A00000000000000000000";
+	public string PreviousUnlock = "A000000000000000000000";
 
 	public List<Button> ButtonSet1;
 
@@ -95,6 +95,10 @@ public class GalleryScript : MonoBehaviour
 	public List<Button> ButtonSet18;
 
 	public List<Button> ButtonSet19;
+
+	public List<Button> ButtonSet21;
+
+	public List<Button> ButtonSet20;
 
 	private void Start()
 	{
@@ -237,6 +241,13 @@ public class GalleryScript : MonoBehaviour
 				foreach (Button item19 in ButtonSet19)
 				{
 					item19.interactable = true;
+				}
+			}
+			if (PlayerPrefs.GetString("Unlock")[20] == "1"[0])
+			{
+				foreach (Button item20 in ButtonSet20)
+				{
+					item20.interactable = true;
 				}
 			}
 		}
@@ -426,7 +437,7 @@ public class GalleryScript : MonoBehaviour
 
 	public void Relock()
 	{
-		PlayerPrefs.SetString("Unlock", "A00000000000000000000");
+		PlayerPrefs.SetString("Unlock", "A000000000000000000000");
 		foreach (Button item in ButtonSet1)
 		{
 			item.interactable = false;
@@ -502,6 +513,10 @@ public class GalleryScript : MonoBehaviour
 		foreach (Button item19 in ButtonSet19)
 		{
 			item19.interactable = false;
+		}
+		foreach (Button item20 in ButtonSet20)
+		{
+			item20.interactable = false;
 		}
 	}
 }

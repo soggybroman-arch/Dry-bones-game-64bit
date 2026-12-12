@@ -84,14 +84,14 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 81b5caa9fae2b4642b4188e20b14cab3, type: 2}
+      value: {fileID: 21300000, guid: 290288efcb8d0d6429e69f4c2f32c085, type: 2}
     attribute: m_Sprite
     path: autoMouth
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ca84856b15360344a9f5bbcda9815cae, type: 2}
+      value: {fileID: 21300000, guid: 39e93df624c55d342a3aef4a0a41862b, type: 2}
     attribute: m_Sprite
     path: autoMouth 34
     classID: 212
@@ -146,8 +146,8 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 81b5caa9fae2b4642b4188e20b14cab3, type: 2}
-    - {fileID: 21300000, guid: ca84856b15360344a9f5bbcda9815cae, type: 2}
+    - {fileID: 21300000, guid: 290288efcb8d0d6429e69f4c2f32c085, type: 2}
+    - {fileID: 21300000, guid: 39e93df624c55d342a3aef4a0a41862b, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

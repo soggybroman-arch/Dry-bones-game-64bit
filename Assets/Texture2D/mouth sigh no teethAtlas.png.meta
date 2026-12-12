@@ -1,6 +1,6 @@
 fileFormatVersion: 2
-guid: 13879d6e391d0644a88d98782d5d855a
-timeCreated: 1797018525
+guid: f33417371ca66e94cab3fa267fbc6ed2
+timeCreated: 1797044168
 licenseType: Free
 TextureImporter:
   serializedVersion: 11
@@ -70,7 +70,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 2
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0

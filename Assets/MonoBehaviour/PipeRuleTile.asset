@@ -12,13 +12,13 @@ MonoBehaviour:
   m_Script: {fileID: -1357922732, guid: aacef1ceba662d74a203c134fe7594c3, type: 3}
   m_Name: PipeRuleTile
   m_EditorClassIdentifier:
-  m_DefaultSprite: {fileID: 21300000, guid: 6f8d5fccf121a76468a05717bfc1510d, type: 2}
+  m_DefaultSprite: {fileID: 21300000, guid: fc624c61643966b43b2fd2226abbdc1a, type: 2}
   m_DefaultGameObject: {fileID: 0}
   m_DefaultColliderType: 2
   m_TilingRules:
   - m_Id: 0
     m_Sprites:
-    - {fileID: 21300000, guid: 6f8d5fccf121a76468a05717bfc1510d, type: 2}
+    - {fileID: 21300000, guid: fc624c61643966b43b2fd2226abbdc1a, type: 2}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1
@@ -34,7 +34,7 @@ MonoBehaviour:
     m_RuleTransform: 0
   - m_Id: 1
     m_Sprites:
-    - {fileID: 21300000, guid: 87bff35f4f62a924cb38880a1fdd9120, type: 2}
+    - {fileID: 21300000, guid: 71a5c5442fafb2646a4e0fa11527a1d0, type: 2}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1
@@ -50,7 +50,7 @@ MonoBehaviour:
     m_RuleTransform: 0
   - m_Id: 2
     m_Sprites:
-    - {fileID: 21300000, guid: e99ddd58d74819a498b77668bab98b76, type: 2}
+    - {fileID: 21300000, guid: b92e42b0218305045acc347f35f71a4c, type: 2}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1
@@ -66,7 +66,7 @@ MonoBehaviour:
     m_RuleTransform: 0
   - m_Id: 3
     m_Sprites:
-    - {fileID: 21300000, guid: 5facafdc01831c64baeae55ee1c321ff, type: 2}
+    - {fileID: 21300000, guid: 4c304a5b0664fdc40b76159e1f04c37a, type: 2}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1
@@ -82,7 +82,7 @@ MonoBehaviour:
     m_RuleTransform: 0
   - m_Id: 4
     m_Sprites:
-    - {fileID: 21300000, guid: 69b5ac77facb29f479ff5648b8470990, type: 2}
+    - {fileID: 21300000, guid: 90b0e08d61503a045a79c72841ef3446, type: 2}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1
@@ -97,7 +97,7 @@ MonoBehaviour:
     m_RuleTransform: 0
   - m_Id: 5
     m_Sprites:
-    - {fileID: 21300000, guid: 29ee773d611f68e4886886b0934955a2, type: 2}
+    - {fileID: 21300000, guid: 2888f1cdbe696f74b934c91b5617613f, type: 2}
     m_GameObject: {fileID: 0}
     m_MinAnimationSpeed: 1
     m_MaxAnimationSpeed: 1

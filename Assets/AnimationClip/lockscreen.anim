@@ -5769,49 +5769,49 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
+      value: {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
+      value: {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/Snapchat App
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: bca7c07c383a7494eac7818f66f8c4f3, type: 2}
+      value: {fileID: 21300000, guid: 551b25e94913c5c46a6e74765a3c4e14, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: path_0x1F9C6F90_uwmwUqH
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: bca7c07c383a7494eac7818f66f8c4f3, type: 2}
+      value: {fileID: 21300000, guid: 551b25e94913c5c46a6e74765a3c4e14, type: 2}
     attribute: m_Sprite
     path: path_0x1F9C6F90_uwmwUqH
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 5915eed6f0ddcd347887b394a20c1ace, type: 2}
+      value: {fileID: 21300000, guid: 318bfebe394303b43b79c7d971275ef2, type: 2}
     attribute: m_Sprite
     path: path_0x330DED97_VTvtrPN
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: c3382d0cfa9133343a2fc8e04729553d, type: 2}
+      value: {fileID: 21300000, guid: 22ff1e327e912fa4586f757aeb111f92, type: 2}
     attribute: m_Sprite
     path: Canvas/HomeScreenBG/splash notif (1)/snapchtlogo
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: f98253565b47e414ca529b1ea4225648, type: 2}
+      value: {fileID: 21300000, guid: 069a863d87a3dd34d89ae8bdb3174006, type: 2}
     attribute: m_Sprite
     path: Canvas/HomeScreenBG/splash notif (1)/snapchtlogo (1)
     classID: 212
@@ -5825,7 +5825,7 @@ AnimationClip:
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
+      value: {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/lockscreen
     classID: 114
@@ -7420,15 +7420,15 @@ AnimationClip:
       customType: 28
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
-    - {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
-    - {fileID: 21300000, guid: bca7c07c383a7494eac7818f66f8c4f3, type: 2}
-    - {fileID: 21300000, guid: bca7c07c383a7494eac7818f66f8c4f3, type: 2}
-    - {fileID: 21300000, guid: 5915eed6f0ddcd347887b394a20c1ace, type: 2}
-    - {fileID: 21300000, guid: c3382d0cfa9133343a2fc8e04729553d, type: 2}
-    - {fileID: 21300000, guid: f98253565b47e414ca529b1ea4225648, type: 2}
+    - {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
+    - {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
+    - {fileID: 21300000, guid: 551b25e94913c5c46a6e74765a3c4e14, type: 2}
+    - {fileID: 21300000, guid: 551b25e94913c5c46a6e74765a3c4e14, type: 2}
+    - {fileID: 21300000, guid: 318bfebe394303b43b79c7d971275ef2, type: 2}
+    - {fileID: 21300000, guid: 22ff1e327e912fa4586f757aeb111f92, type: 2}
+    - {fileID: 21300000, guid: 069a863d87a3dd34d89ae8bdb3174006, type: 2}
     - {fileID: 0}
-    - {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
+    - {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

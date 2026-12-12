@@ -1,6 +1,6 @@
 fileFormatVersion: 2
-guid: c5e899eaf3f2c1c42ab0c991c2f2164e
-timeCreated: 1797018529
+guid: 21b031d4ce02312429d08bb6d88ac48a
+timeCreated: 1797044174
 licenseType: Free
 TrueTypeFontImporter:
   serializedVersion: 4
@@ -13,7 +13,7 @@ TrueTypeFontImporter:
   fontNames:
   - Objectivity
   fallbackFontReferences:
-  - {fileID: 12800000, guid: 6983ce52fe2e2304b8e217d23e8dfb9f, type: 3}
+  - {fileID: 12800000, guid: 9a59d25cada929f42b0a282f41ce5c7d, type: 3}
   customCharacters:
   fontRenderingMode: 0
   output:

@@ -1,6 +1,6 @@
 fileFormatVersion: 2
-guid: ce618c2356cdc4547b6f7a831c834fd9
-timeCreated: 1797018529
+guid: 0b539dcec0ca7fc4f8d19e24604ec6d7
+timeCreated: 1797044174
 licenseType: Free
 TrueTypeFontImporter:
   serializedVersion: 4
@@ -13,8 +13,8 @@ TrueTypeFontImporter:
   fontNames:
   - Sweet Creamy
   fallbackFontReferences:
-  - {fileID: 12800000, guid: 81e60036d9827c84882761d63aec8539, type: 3}
-  - {fileID: 12800000, guid: 034d41174aaa6c547ab8dba6debabb09, type: 3}
+  - {fileID: 12800000, guid: 234479243786d9b45b4976e5bb47e891, type: 3}
+  - {fileID: 12800000, guid: 54c544244c69f42498268d67c54796c2, type: 3}
   customCharacters:
   fontRenderingMode: 0
   output:

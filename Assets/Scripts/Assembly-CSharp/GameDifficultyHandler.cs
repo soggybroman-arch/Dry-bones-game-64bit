@@ -19,7 +19,7 @@ public class GameDifficultyHandler : MonoBehaviour
 			isHardMode = false;
 			if (DifficultyHandler.name.Contains("rue"))
 			{
-				isHardMode = true;
+				isHardMode = false;
 			}
 		}
 		foreach (GameObject hardModeObject in HardModeObjects)

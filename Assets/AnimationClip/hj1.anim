@@ -2151,77 +2151,77 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: b83c9ffa75c817140a888226bbf071fe, type: 2}
+      value: {fileID: 21300000, guid: d9b6aa270e064c44ab4b8150c87afa27, type: 2}
     attribute: m_Sprite
     path: Background
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 8eb55a3c05f24464bbdcce28949eacd0, type: 2}
+      value: {fileID: 21300000, guid: da8dd2290e64ee54ca930071d476cc92, type: 2}
     attribute: m_Sprite
     path: Mario Body/Mario Leg 1
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 8eb55a3c05f24464bbdcce28949eacd0, type: 2}
+      value: {fileID: 21300000, guid: da8dd2290e64ee54ca930071d476cc92, type: 2}
     attribute: m_Sprite
     path: Mario Body/Mario Leg 1 (1)
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 0d66e1e1feac53b4e8cabf681ac69f64, type: 2}
+      value: {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: df0fd6faccbbc3f478e8cd6397204d7f, type: 2}
+      value: {fileID: 21300000, guid: 42ebfd1b5591192478ae19cef95e667d, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L/Hand Mug R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 72feb136487579143822da08498eb6d9, type: 2}
+      value: {fileID: 21300000, guid: 29ee4dc88a46e0541a1b2473dc01f91d, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L/Hand Mug R/Glove
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 96f3dbb7917934b44909716e3019e193, type: 2}
+      value: {fileID: 21300000, guid: 59939b8a0906ca14dbd59549f3edcfb9, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ca84856b15360344a9f5bbcda9815cae, type: 2}
+      value: {fileID: 21300000, guid: 39e93df624c55d342a3aef4a0a41862b, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: b38d28c19d9e6e441b3ea1527076a073, type: 2}
+      value: {fileID: 21300000, guid: 9c2374866a544504f88576f2e57b212b, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/nose mug
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 120faf02c7e9b4947a72afe834677ed8, type: 2}
+      value: {fileID: 21300000, guid: 0c0d60f935a418d4293763026cf0ec87, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder left mug/iris png mid/shine mid
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 120faf02c7e9b4947a72afe834677ed8, type: 2}
+      value: {fileID: 21300000, guid: 0c0d60f935a418d4293763026cf0ec87, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/eye holder right mug/iris png mid/shine mid
     classID: 212
@@ -2906,17 +2906,17 @@ AnimationClip:
       customType: 25
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: b83c9ffa75c817140a888226bbf071fe, type: 2}
-    - {fileID: 21300000, guid: 8eb55a3c05f24464bbdcce28949eacd0, type: 2}
-    - {fileID: 21300000, guid: 8eb55a3c05f24464bbdcce28949eacd0, type: 2}
-    - {fileID: 21300000, guid: 0d66e1e1feac53b4e8cabf681ac69f64, type: 2}
-    - {fileID: 21300000, guid: df0fd6faccbbc3f478e8cd6397204d7f, type: 2}
-    - {fileID: 21300000, guid: 72feb136487579143822da08498eb6d9, type: 2}
-    - {fileID: 21300000, guid: 96f3dbb7917934b44909716e3019e193, type: 2}
-    - {fileID: 21300000, guid: ca84856b15360344a9f5bbcda9815cae, type: 2}
-    - {fileID: 21300000, guid: b38d28c19d9e6e441b3ea1527076a073, type: 2}
-    - {fileID: 21300000, guid: 120faf02c7e9b4947a72afe834677ed8, type: 2}
-    - {fileID: 21300000, guid: 120faf02c7e9b4947a72afe834677ed8, type: 2}
+    - {fileID: 21300000, guid: d9b6aa270e064c44ab4b8150c87afa27, type: 2}
+    - {fileID: 21300000, guid: da8dd2290e64ee54ca930071d476cc92, type: 2}
+    - {fileID: 21300000, guid: da8dd2290e64ee54ca930071d476cc92, type: 2}
+    - {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
+    - {fileID: 21300000, guid: 42ebfd1b5591192478ae19cef95e667d, type: 2}
+    - {fileID: 21300000, guid: 29ee4dc88a46e0541a1b2473dc01f91d, type: 2}
+    - {fileID: 21300000, guid: 59939b8a0906ca14dbd59549f3edcfb9, type: 2}
+    - {fileID: 21300000, guid: 39e93df624c55d342a3aef4a0a41862b, type: 2}
+    - {fileID: 21300000, guid: 9c2374866a544504f88576f2e57b212b, type: 2}
+    - {fileID: 21300000, guid: 0c0d60f935a418d4293763026cf0ec87, type: 2}
+    - {fileID: 21300000, guid: 0c0d60f935a418d4293763026cf0ec87, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

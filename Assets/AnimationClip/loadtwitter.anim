@@ -2530,37 +2530,37 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
+      value: {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
+      value: {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/Snapchat App
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
+      value: {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: path_0x1F9C6F90_uwmwUqH
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
+      value: {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/GameObject/GameObject (1)
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: a5d01d3ebc931ed4bb9e7050ca8f427a, type: 2}
+      value: {fileID: 21300000, guid: d4e7cc3ab4bc2f4468a17cee7a070763, type: 2}
     - time: 0.41666666
-      value: {fileID: 21300000, guid: a5d01d3ebc931ed4bb9e7050ca8f427a, type: 2}
+      value: {fileID: 21300000, guid: d4e7cc3ab4bc2f4468a17cee7a070763, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/GameObject
     classID: 114
@@ -3273,12 +3273,12 @@ AnimationClip:
       customType: 28
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
-    - {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
-    - {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
-    - {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
-    - {fileID: 21300000, guid: a5d01d3ebc931ed4bb9e7050ca8f427a, type: 2}
-    - {fileID: 21300000, guid: a5d01d3ebc931ed4bb9e7050ca8f427a, type: 2}
+    - {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
+    - {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
+    - {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
+    - {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
+    - {fileID: 21300000, guid: d4e7cc3ab4bc2f4468a17cee7a070763, type: 2}
+    - {fileID: 21300000, guid: d4e7cc3ab4bc2f4468a17cee7a070763, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

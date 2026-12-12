@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Boldstrom D SDF Material
-  m_Shader: {fileID: 4800000, guid: 61572bd2d1f528749b11ae0f5d31ffc7, type: 3}
+  m_Shader: {fileID: 4800000, guid: 607b66eb6df390741973c0d6b645e5a1, type: 3}
   m_ShaderKeywords: ETC1_EXTERNAL_ALPHA UNDERLAY_ON
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -32,7 +32,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _MainTex:
-        m_Texture: {fileID: 2800000, guid: 2a9cb2ee7cecc1f4293bd5fb2800c78e, type: 3}
+        m_Texture: {fileID: 2800000, guid: 6fa1966606c452d48b027a937602b887, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _OutlineTex:

@@ -21,7 +21,7 @@ MonoBehaviour:
   m_GetFontFeaturesAtRuntime: 1
   m_missingGlyphCharacter: 0
   m_warningsDisabled: 1
-  m_defaultFontAsset: {fileID: 11400000, guid: 53b17053eea19884eae2c05262c86890, type: 2}
+  m_defaultFontAsset: {fileID: 11400000, guid: bb6c339ba82e63e4b8d95f780ff68580, type: 2}
   m_defaultFontAssetPath: Fonts & Materials/
   m_defaultFontSize: 36
   m_defaultAutoSizeMinRatio: 0.5
@@ -32,13 +32,13 @@ MonoBehaviour:
   m_IsTextObjectScaleStatic: 0
   m_fallbackFontAssets: []
   m_matchMaterialPreset: 1
-  m_defaultSpriteAsset: {fileID: 11400000, guid: 5e8e522843a702b46b982b31a7f74d53, type: 2}
+  m_defaultSpriteAsset: {fileID: 11400000, guid: fa1c7f4f5829be642a1a0604ff8d8318, type: 2}
   m_defaultSpriteAssetPath: Sprite Assets/
   m_enableEmojiSupport: 1
   m_MissingCharacterSpriteUnicode: 0
   m_defaultColorGradientPresetsPath: Color Gradient Presets/
-  m_defaultStyleSheet: {fileID: 11400000, guid: b09af8f04385a4740bc8998770c5a996, type: 2}
+  m_defaultStyleSheet: {fileID: 11400000, guid: 51124098b73209b4aa66b8b215d4db62, type: 2}
   m_StyleSheetsResourcePath:
-  m_leadingCharacters: {fileID: 4900000, guid: 156fa4d34e2b6ef42be251299d76f595, type: 3}
-  m_followingCharacters: {fileID: 4900000, guid: 37cdd3ea20674844082e53d9aa0ea0a0, type: 3}
+  m_leadingCharacters: {fileID: 4900000, guid: aaece9a6ed52cbf4c808d75c4a442da8, type: 3}
+  m_followingCharacters: {fileID: 4900000, guid: c626a686870e5a94784ccb0f8f1e0703, type: 3}
   m_UseModernHangulLineBreakingRules: 0

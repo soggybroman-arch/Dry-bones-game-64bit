@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Boldstrom D SDF 1
   m_EditorClassIdentifier:
   hashCode: 456982998
-  material: {fileID: 2100000, guid: 79356b4e2907bee489c777e9ae0c95d0, type: 2}
+  material: {fileID: 2100000, guid: c067156ce8e27784d876d7e9e2d2e84b, type: 2}
   materialHashCode: 1253340726
   m_Version: 1.1.0
   m_SourceFontFileGUID: bc758489713c5574bbe702c7704a0196
@@ -1775,7 +1775,7 @@ MonoBehaviour:
     m_GlyphIndex: 527
     m_Scale: 1
   m_AtlasTextures:
-  - {fileID: 2800000, guid: 2a9cb2ee7cecc1f4293bd5fb2800c78e, type: 3}
+  - {fileID: 2800000, guid: 6fa1966606c452d48b027a937602b887, type: 3}
   m_AtlasTextureIndex: 0
   m_IsMultiAtlasTexturesEnabled: 0
   m_ClearDynamicDataOnBuild: 0

@@ -25,6 +25,8 @@ public class CopyTransform : MonoBehaviour
 
 	public bool CopyColour;
 
+	public bool DisableOther;
+
 	public bool ConsiderEnabled;
 
 	public bool CopySprite;
@@ -40,7 +42,7 @@ public class CopyTransform : MonoBehaviour
 		}
 	}
 
-	private void Update()
+	private void LateUpdate()
 	{
 		if (CopyTranslate)
 		{
@@ -66,9 +68,13 @@ public class CopyTransform : MonoBehaviour
 				MyRenderer.enabled = TargetRenderer.enabled;
 			}
 		}
+		if (DisableOther)
+		{
+			TargetRenderer.color = new Color(TargetRenderer.color.r, TargetRenderer.color.g, TargetRenderer.color.b, 0f);
+		}
 		if (CopyColour)
 		{
-			MyRenderer.color = TargetRenderer.color;
+			MyRenderer.color = new Color(TargetRenderer.color.r, TargetRenderer.color.g, TargetRenderer.color.b, 1f);
 		}
 	}
 
@@ -76,6 +82,6 @@ public class CopyTransform : MonoBehaviour
 	{
 		newTransform = base.gameObject.transform;
 		base.gameObject.transform.localScale = Vector3.one;
-		base.gameObject.transform.localScale = new Vector3(globalScale.x / newTransform.lossyScale.x + AdjustmentScale.x, globalScale.y / newTransform.lossyScale.y + AdjustmentScale.y, globalScale.z / newTransform.lossyScale.z + AdjustmentScale.z);
+		base.gameObject.transform.localScale = new Vector3(globalScale.x / newTransform.lossyScale.x + Mathf.Sign(newTransform.lossyScale.x) * Mathf.Sign(globalScale.x) * AdjustmentScale.x, globalScale.y / newTransform.lossyScale.y + Mathf.Sign(newTransform.lossyScale.y) * Mathf.Sign(globalScale.y) * AdjustmentScale.y, globalScale.z / newTransform.lossyScale.z + Mathf.Sign(newTransform.lossyScale.z) * Mathf.Sign(globalScale.z) * AdjustmentScale.z);
 	}
 }

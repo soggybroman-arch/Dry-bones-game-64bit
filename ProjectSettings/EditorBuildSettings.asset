@@ -7,8 +7,8 @@ EditorBuildSettings:
   m_Scenes:
   - enabled: 1
     path: Assets/Scenes/Title Screen 2.unity
-    guid: ecb960fb903391940aa8ac86ca9bf870
+    guid: a1ed4da2736b5ae4a95ccc5d3cca3d7d
   - enabled: 1
     path: Assets/Scenes/game and phone moddable.unity
-    guid: cb62a01d308665f4d810f3d4974fe81f
+    guid: 051951739d385484d83af1c855c1c798
   m_configObjects: {}

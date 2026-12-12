@@ -1134,14 +1134,14 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ccc80c770d9401d4d8549c90f134067e, type: 2}
+      value: {fileID: 21300000, guid: 672f7d6bb0526cf4da8357968a9728e4, type: 2}
     attribute: m_Sprite
     path: Background
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 5915eed6f0ddcd347887b394a20c1ace, type: 2}
+      value: {fileID: 21300000, guid: 318bfebe394303b43b79c7d971275ef2, type: 2}
     attribute: m_Sprite
     path: Background/background1
     classID: 212
@@ -1483,8 +1483,8 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: ccc80c770d9401d4d8549c90f134067e, type: 2}
-    - {fileID: 21300000, guid: 5915eed6f0ddcd347887b394a20c1ace, type: 2}
+    - {fileID: 21300000, guid: 672f7d6bb0526cf4da8357968a9728e4, type: 2}
+    - {fileID: 21300000, guid: 318bfebe394303b43b79c7d971275ef2, type: 2}
     - {fileID: 0}
   m_AnimationClipSettings:
     serializedVersion: 2

@@ -1042,35 +1042,35 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 3e9f3fdb9b4dd6041bc987bd82c7efcb, type: 2}
+      value: {fileID: 21300000, guid: 53a44d20ad635b94da554b9a43a8e404, type: 2}
     attribute: m_Sprite
     path: Background
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 5c0a5301580a60d46ad1045d62cf188b, type: 2}
+      value: {fileID: 21300000, guid: 20e304925fc862a488cca4795f681eee, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Thigh Mug R/Calf Mug R/Foot Mug R/shoe R/red heel
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 029e2be88dbf54848b25a0e3e9c26fba, type: 2}
+      value: {fileID: 21300000, guid: 77275665c0c20cd42a49a6d49754b773, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/asshole
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 77f433fe9cc6825459effd00c28c3d21, type: 2}
+      value: {fileID: 21300000, guid: 8960ac9b840ae5a4086b6c23b4ff8230, type: 2}
     attribute: m_Sprite
     path: Bowser Holder/Bowser Belly/Bowser thigh right/Bowser calf right/Bowser foot right
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 64d0bc7c85d36b84f88b97bd3cd27766, type: 2}
+      value: {fileID: 21300000, guid: f2453e5b83b2dc84cacddc4a22167475, type: 2}
     attribute: m_Sprite
     path: Bowser Holder/Bowser Belly/Bowser thigh left/Bowser calf left/Bowser foot left
     classID: 212
@@ -1405,11 +1405,11 @@ AnimationClip:
       customType: 25
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 3e9f3fdb9b4dd6041bc987bd82c7efcb, type: 2}
-    - {fileID: 21300000, guid: 5c0a5301580a60d46ad1045d62cf188b, type: 2}
-    - {fileID: 21300000, guid: 029e2be88dbf54848b25a0e3e9c26fba, type: 2}
-    - {fileID: 21300000, guid: 77f433fe9cc6825459effd00c28c3d21, type: 2}
-    - {fileID: 21300000, guid: 64d0bc7c85d36b84f88b97bd3cd27766, type: 2}
+    - {fileID: 21300000, guid: 53a44d20ad635b94da554b9a43a8e404, type: 2}
+    - {fileID: 21300000, guid: 20e304925fc862a488cca4795f681eee, type: 2}
+    - {fileID: 21300000, guid: 77275665c0c20cd42a49a6d49754b773, type: 2}
+    - {fileID: 21300000, guid: 8960ac9b840ae5a4086b6c23b4ff8230, type: 2}
+    - {fileID: 21300000, guid: f2453e5b83b2dc84cacddc4a22167475, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

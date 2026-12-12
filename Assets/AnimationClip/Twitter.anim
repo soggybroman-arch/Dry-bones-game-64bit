@@ -2934,56 +2934,56 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
+      value: {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
+      value: {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/HomeScreenBG/Snapchat App
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: b34057720aedf1d4ba50499bb240c447, type: 2}
+      value: {fileID: 21300000, guid: 55877a9242446f945a00b62aab92f8b0, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: path_0x5705E8B0_MmUjljJ
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: c2f779d1fb982634b85d148f4647638c, type: 2}
+      value: {fileID: 2100000, guid: ddbe32ddef0bdc2499e6c35e658ef50b, type: 2}
     attribute: script_0x8A92A1BB_THTRLNL
     path: path_0x5705E8B0_MmUjljJ
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 94dd3dc4295ddc5428bdd52b8ce012f1, type: 2}
+      value: {fileID: 21300000, guid: a1b8986b11acd0e429783e13db4a4cfc, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/info button
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ce603b9949ddf4d45bd26be683a4e2ba, type: 2}
+      value: {fileID: 21300000, guid: 4f0b1c87e5a9cd041ba7058c2ae44574, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/info button/image
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: 076ef16ecfc713447bd249d1d0e05075, type: 2}
+      value: {fileID: 2100000, guid: 3dc64b787e075a04c811e62897787820, type: 2}
     attribute: script_0x8A92A1BB_THTRLNL
     path: Canvas/info button/image
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ce603b9949ddf4d45bd26be683a4e2ba, type: 2}
+      value: {fileID: 21300000, guid: 4f0b1c87e5a9cd041ba7058c2ae44574, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/info button/blocker
     classID: 114
@@ -3836,14 +3836,14 @@ AnimationClip:
       customType: 28
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 4cf72b02b617ac14f85b75887820d1b3, type: 2}
-    - {fileID: 21300000, guid: ac21eff628100154eb17896340d0a4cf, type: 2}
-    - {fileID: 21300000, guid: b34057720aedf1d4ba50499bb240c447, type: 2}
-    - {fileID: 2100000, guid: c2f779d1fb982634b85d148f4647638c, type: 2}
-    - {fileID: 21300000, guid: 94dd3dc4295ddc5428bdd52b8ce012f1, type: 2}
-    - {fileID: 21300000, guid: ce603b9949ddf4d45bd26be683a4e2ba, type: 2}
-    - {fileID: 2100000, guid: 076ef16ecfc713447bd249d1d0e05075, type: 2}
-    - {fileID: 21300000, guid: ce603b9949ddf4d45bd26be683a4e2ba, type: 2}
+    - {fileID: 21300000, guid: 7468e82ae864ef443a632afe87d14627, type: 2}
+    - {fileID: 21300000, guid: e760a6fdde052454d9f605e16dbee5fd, type: 2}
+    - {fileID: 21300000, guid: 55877a9242446f945a00b62aab92f8b0, type: 2}
+    - {fileID: 2100000, guid: ddbe32ddef0bdc2499e6c35e658ef50b, type: 2}
+    - {fileID: 21300000, guid: a1b8986b11acd0e429783e13db4a4cfc, type: 2}
+    - {fileID: 21300000, guid: 4f0b1c87e5a9cd041ba7058c2ae44574, type: 2}
+    - {fileID: 2100000, guid: 3dc64b787e075a04c811e62897787820, type: 2}
+    - {fileID: 21300000, guid: 4f0b1c87e5a9cd041ba7058c2ae44574, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

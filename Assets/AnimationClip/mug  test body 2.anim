@@ -842,56 +842,56 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 0d66e1e1feac53b4e8cabf681ac69f64, type: 2}
+      value: {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
     attribute: m_Sprite
     path: path_0x3CE4E8A6_sposTMH
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: cc9b5912c6ea60f4f8d874f4e05378e4, type: 2}
+      value: {fileID: 21300000, guid: 6677bab61524a9b40b435135f39a17ff, type: 2}
     attribute: m_Sprite
     path: path_0xFAD24FFC_ULpmHwH
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 0d66e1e1feac53b4e8cabf681ac69f64, type: 2}
+      value: {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
     attribute: m_Sprite
     path: path_0xC6EBD5C5_lPwUsLH
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: a5861c3930feae34f8f233a2a9edb5e8, type: 2}
+      value: {fileID: 21300000, guid: b326b5be5105c6348aa5ce2b470c8de2, type: 2}
     attribute: m_Sprite
     path: path_0x465DD35E_uKrituN
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 43438e3e1d159a244a6bda47883e32c9, type: 2}
+      value: {fileID: 21300000, guid: 309d0d007fabcf8479b40c807d4d2033, type: 2}
     attribute: m_Sprite
     path: path_0x1BD9CD78_PTPqlkN
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 43438e3e1d159a244a6bda47883e32c9, type: 2}
+      value: {fileID: 21300000, guid: 309d0d007fabcf8479b40c807d4d2033, type: 2}
     attribute: m_Sprite
     path: path_0x89A88A38_sSRNUSL
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 2bbe2af1037272e45a04c7d4d6feee12, type: 2}
+      value: {fileID: 21300000, guid: e761725f21489524d8e541a7da06e0fe, type: 2}
     attribute: m_Sprite
     path: path_0xF616FA69_JhRNuVN
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 2852e86a427866549b273ce35a94e1f4, type: 2}
+      value: {fileID: 21300000, guid: 11956cabed46d004ea7b97ac0dad4ae6, type: 2}
     attribute: m_Sprite
     path: path_0x285C1919_tQMNoiN
     classID: 212
@@ -1191,14 +1191,14 @@ AnimationClip:
       customType: 0
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: 0d66e1e1feac53b4e8cabf681ac69f64, type: 2}
-    - {fileID: 21300000, guid: cc9b5912c6ea60f4f8d874f4e05378e4, type: 2}
-    - {fileID: 21300000, guid: 0d66e1e1feac53b4e8cabf681ac69f64, type: 2}
-    - {fileID: 21300000, guid: a5861c3930feae34f8f233a2a9edb5e8, type: 2}
-    - {fileID: 21300000, guid: 43438e3e1d159a244a6bda47883e32c9, type: 2}
-    - {fileID: 21300000, guid: 43438e3e1d159a244a6bda47883e32c9, type: 2}
-    - {fileID: 21300000, guid: 2bbe2af1037272e45a04c7d4d6feee12, type: 2}
-    - {fileID: 21300000, guid: 2852e86a427866549b273ce35a94e1f4, type: 2}
+    - {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
+    - {fileID: 21300000, guid: 6677bab61524a9b40b435135f39a17ff, type: 2}
+    - {fileID: 21300000, guid: 96b2f1cbbb2d9244193ff3a2814c8bb4, type: 2}
+    - {fileID: 21300000, guid: b326b5be5105c6348aa5ce2b470c8de2, type: 2}
+    - {fileID: 21300000, guid: 309d0d007fabcf8479b40c807d4d2033, type: 2}
+    - {fileID: 21300000, guid: 309d0d007fabcf8479b40c807d4d2033, type: 2}
+    - {fileID: 21300000, guid: e761725f21489524d8e541a7da06e0fe, type: 2}
+    - {fileID: 21300000, guid: 11956cabed46d004ea7b97ac0dad4ae6, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

@@ -78,7 +78,7 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: 21300000, guid: c6f7e5203f0566f4fbc4572c9828dd7d, type: 2}
+  m_Sprite: {fileID: 21300000, guid: 1eb1ba9f80865384f8d0fdd534182ae2, type: 2}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -130,7 +130,7 @@ AudioSource:
   m_GameObject: {fileID: 1709254077376921}
   m_Enabled: 1
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 0b6d65a24f63aa74bb34173ab314da84, type: 3}
+  m_audioClip: {fileID: 8300000, guid: dc17337f1a4c20440af006217c456e48, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -226,7 +226,7 @@ Animator:
   m_GameObject: {fileID: 1709254077376921}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 36726ede98808b544a9f44628258aa9a, type: 2}
+  m_Controller: {fileID: 9100000, guid: 14f9ca7b3f2517545b11695ef963df5c, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -251,7 +251,7 @@ Rigidbody2D:
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
-  m_Material: {fileID: 6200000, guid: a9e5278b8ae880f43ab3606d57155c98, type: 2}
+  m_Material: {fileID: 6200000, guid: 4fd15dc0ba75c41498280392c963995f, type: 2}
   m_Interpolate: 0
   m_SleepingMode: 1
   m_CollisionDetection: 1

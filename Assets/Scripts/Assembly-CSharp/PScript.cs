@@ -9,6 +9,10 @@ public class PScript : MonoBehaviour
 
 	private BoxCollider2D groundchecker;
 
+	public bool JumpCheat;
+
+	public bool PowerCheat;
+
 	public float moveSpeed;
 
 	public float sprintMultiplier;
@@ -257,6 +261,10 @@ public class PScript : MonoBehaviour
 			torso.sprite = costume[7];
 			hat.sprite = costume[6];
 			anim.runtimeAnimatorController = power1;
+			if (PowerCheat)
+			{
+				powerup = 2;
+			}
 		}
 		if (powerup == 2)
 		{
@@ -308,6 +316,10 @@ public class PScript : MonoBehaviour
 		}
 		if (!dead && canmove && !shopping)
 		{
+			if (JumpCheat)
+			{
+				canjump = true;
+			}
 			if (Input.GetKeyDown(KeyCode.Space) && canjump && !talking)
 			{
 				playerJumped = true;

@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LiberationSans SDF OVERLAY
   m_EditorClassIdentifier:
   hashCode: -520756759
-  material: {fileID: 2100000, guid: fa57a1e57946db74aa04380a1777ec49, type: 2}
+  material: {fileID: 2100000, guid: 428864651dcd07244932b1521f6830f1, type: 2}
   materialHashCode: 1873493417
   m_Version: 1.1.0
   m_SourceFontFileGUID: e3265ab4bf004d28a9537516768c1c75
@@ -1825,7 +1825,7 @@ MonoBehaviour:
     m_GlyphIndex: 2179
     m_Scale: 1
   m_AtlasTextures:
-  - {fileID: 2800000, guid: 9e0ef42064edbd9489bc9c2cd5735c65, type: 3}
+  - {fileID: 2800000, guid: 1fc17b5ba0c68af498eec906e0b9c94f, type: 3}
   m_AtlasTextureIndex: 0
   m_IsMultiAtlasTexturesEnabled: 0
   m_ClearDynamicDataOnBuild: 0

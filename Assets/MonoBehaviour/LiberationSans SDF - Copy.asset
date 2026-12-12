@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LiberationSans SDF - Copy
   m_EditorClassIdentifier:
   hashCode: 1119099099
-  material: {fileID: 2100000, guid: ecd2533bdbd386d46a2ccf08973b92b4, type: 2}
+  material: {fileID: 2100000, guid: 53ecc01e1f4b66444a64446e48970630, type: 2}
   materialHashCode: 322863899
   m_Version: 1.1.0
   m_SourceFontFileGUID: e3265ab4bf004d28a9537516768c1c75
@@ -4543,7 +4543,7 @@ MonoBehaviour:
     m_GlyphIndex: 2179
     m_Scale: 1
   m_AtlasTextures:
-  - {fileID: 2800000, guid: 06df8cf5f1fbe1d428fcc23653e52c01, type: 3}
+  - {fileID: 2800000, guid: 4b04116ba3c08db4bb7177f582c6cec8, type: 3}
   m_AtlasTextureIndex: 0
   m_IsMultiAtlasTexturesEnabled: 0
   m_ClearDynamicDataOnBuild: 0
@@ -7655,7 +7655,7 @@ MonoBehaviour:
       m_FeatureLookupFlags: 0
   fallbackFontAssets: []
   m_FallbackFontAssetTable:
-  - {fileID: 11400000, guid: c20fc12b35da05e4794d9770b0d422fb, type: 2}
+  - {fileID: 11400000, guid: 7d10921d91e7155499645f164a402b04, type: 2}
   m_CreationSettings:
     sourceFontFileName:
     sourceFontFileGUID: e3265ab4bf004d28a9537516768c1c75

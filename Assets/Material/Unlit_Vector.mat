@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Unlit_Vector
-  m_Shader: {fileID: 4800000, guid: d804f7607eb008f48ad3bc70191bea75, type: 3}
+  m_Shader: {fileID: 4800000, guid: b243b308e805a5340a2b07e08cf85a22, type: 3}
   m_ShaderKeywords:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 1

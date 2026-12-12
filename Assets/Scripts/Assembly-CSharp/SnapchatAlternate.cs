@@ -452,6 +452,8 @@ public class SnapchatAlternate : MonoBehaviour
 
 	public List<GameObject> MushroomObjects;
 
+	public List<GameObject> AntiMushroomObjects;
+
 	public bool CherryPathUnlocked;
 
 	public bool CherryPathStarted;
@@ -518,7 +520,7 @@ public class SnapchatAlternate : MonoBehaviour
 		if ((bool)StartValuesCommunicator)
 		{
 			StoryPath = int.Parse(StartValuesCommunicator.name.Split(char.Parse(","))[1]);
-			StoryPath = Mathf.Clamp(StoryPath, 0, 2);
+			StoryPath = Mathf.Clamp(StoryPath, 0, 3);
 			nextmsg = int.Parse(StartValuesCommunicator.name.Split(char.Parse(","))[2]);
 			nextMsgName = "";
 			love = int.Parse(StartValuesCommunicator.name.Split(char.Parse(","))[3]);
@@ -526,14 +528,16 @@ public class SnapchatAlternate : MonoBehaviour
 			innocence = int.Parse(StartValuesCommunicator.name.Split(char.Parse(","))[4]);
 			innocence = Mathf.Clamp(innocence, -5f, 5f);
 		}
+		_ = mngr.Mode;
+		_ = 4;
 		if (mngr.Mode != 4)
 		{
-			if ((StoryPath == 2 || StoryPath == 3 || StoryPath == 4) && nextmsg >= 21)
+			if ((StoryPath == 2 || StoryPath == 4) && nextmsg >= 21)
 			{
 				BowserContact.SetActive(value: true);
 				BowserContactpublic.SetActive(value: true);
 			}
-			if (StoryPath == 1)
+			if (StoryPath == 1 || StoryPath == 3)
 			{
 				BowserContactpublic.SetActive(value: true);
 				BowserContact.SetActive(value: true);
@@ -633,6 +637,7 @@ public class SnapchatAlternate : MonoBehaviour
 		if (((VibratorPathUnlocked && !VibratorPathStarted && (!CherryPathStarted || CherryPathComplete)) || (CherryPathUnlocked && !CherryPathStarted && (!VibratorPathStarted || VibratorPathComplete))) && timer == 3 && timer2 % 4 == 0 && !MessageSendsNext)
 		{
 			DefaultButtonLakitu[0].GetComponent<PlayAnimAlternate>().ResetValues();
+			MonoBehaviour.print("StartingSidePath");
 		}
 		CensorBar.SetActive(!ClipOpen);
 		BackButton.SetActive(ClipOpen && !publicController.activeInHierarchy);
@@ -983,6 +988,10 @@ public class SnapchatAlternate : MonoBehaviour
 			{
 				mushroomObject.SetActive(value: true);
 			}
+			foreach (GameObject antiMushroomObject in AntiMushroomObjects)
+			{
+				antiMushroomObject.SetActive(value: false);
+			}
 		}
 		_ = GiftCommunicator.name == "Cherri";
 		if (GiftCommunicator.name == "EyeLiner")
@@ -998,6 +1007,15 @@ public class SnapchatAlternate : MonoBehaviour
 		{
 			GiftCommunicator.name = "sent";
 			StartCoroutine(SendGift());
+			CherryPathUnlocked = true;
+			CherryGift.SetActive(value: true);
+			if (!MessageSendsNext)
+			{
+				MessageSendsNext = true;
+				DefaultButtonLakitu[0].GetComponent<PlayAnimAlternate>().SendNextMessage = true;
+				DefaultButtonLakitu[0].GetComponent<PlayAnimAlternate>().ResetValues();
+				Conversation();
+			}
 		}
 		if (GiftCommunicator.name == "Squirt")
 		{
@@ -1372,18 +1390,21 @@ public class SnapchatAlternate : MonoBehaviour
 		}
 		if (StoryPath == 5)
 		{
-			if (VibratorPathUnlocked && !VibratorPathComplete && (!CherryPathUnlocked || CherryPathComplete))
+			if (VibratorPathUnlocked && !VibratorPathComplete && (!CherryPathStarted || CherryPathComplete))
 			{
 				MessageSendsNext = true;
+				MonoBehaviour.print("StartingSidePathVib");
 				VibratorSidePath();
 			}
-			else if (CherryPathUnlocked && !CherryPathComplete && (!VibratorPathUnlocked || VibratorPathComplete))
+			else if (CherryPathUnlocked && !CherryPathComplete && (!VibratorPathStarted || VibratorPathComplete))
 			{
 				MessageSendsNext = true;
+				MonoBehaviour.print("StartingSidePathDuo");
 				CherrySidePath();
 			}
 			else
 			{
+				MonoBehaviour.print("StartingSidePathFail");
 				MessageSendsNext = false;
 				msgContent = " ";
 			}
@@ -2192,6 +2213,119 @@ public class SnapchatAlternate : MonoBehaviour
 			sender = pname;
 			break;
 		case "38":
+			GiftCommunicator.name = "Held";
+			senderInbox = senderInboxOptions.Peach;
+			dtbs.scenario = "sunset";
+			ShowNameAndTime = true;
+			if (love >= 2f)
+			{
+				msgContent = "I wonder what is under his shell?";
+			}
+			else
+			{
+				msgContent = "I wonder how he got his shell to look so muscular?";
+			}
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			if (love < 2f)
+			{
+				reply1 = "it's part of his skeleton";
+				reply2 = "he's trying to get close to you";
+			}
+			if (love >= 2f)
+			{
+				reply1 = "Those are his ribs";
+				reply2 = "Why are you focusing on him?";
+			}
+			messageSendSpeed = sendSpeedBase * 9f;
+			waitmode = 2;
+			break;
+		case "39":
+			replybar.canreply = false;
+			replies = false;
+			replyReady = false;
+			GiftCommunicator.name = "sent";
+			messageSendSpeed = sendSpeedBase * 5f;
+			if (replyis == 0)
+			{
+				if (love >= 2f)
+				{
+					msgContent = "Like, can he remove it?";
+				}
+				if (love < 2f)
+				{
+					msgContent = "I guess he's been working out a lot.";
+				}
+			}
+			if (replyis == 1)
+			{
+				ShowNameAndTime = true;
+				if (love >= 2f)
+				{
+					msgContent = "Wait, Really!";
+				}
+				if (love < 2f)
+				{
+					msgContent = "Wait, Really!";
+				}
+			}
+			if (replyis == 2)
+			{
+				ShowNameAndTime = true;
+				if (love >= 2f)
+				{
+					msgContent = "yeah, I should keep my guard up";
+				}
+				if (love < 2f)
+				{
+					msgContent = "I would be focusing on you, if you were here...";
+				}
+			}
+			waitmode = 1;
+			sender = pname;
+			break;
+		case "40":
+			replybar.canreply = false;
+			replies = false;
+			replyReady = false;
+			GiftCommunicator.name = "sent";
+			messageSendSpeed = sendSpeedBase * 5f;
+			if (replyis == 0)
+			{
+				if (love >= 2f)
+				{
+					msgContent = "Oh, he told me he can't take it off";
+				}
+				if (love < 2f)
+				{
+					msgContent = "Probably training to defeat you, haha";
+				}
+			}
+			if (replyis == 1)
+			{
+				ShowNameAndTime = true;
+				msgContent = "Forget I ever asked...";
+			}
+			if (replyis == 2)
+			{
+				ShowNameAndTime = true;
+				if (love >= 2f)
+				{
+					msgContent = "You'll be here soon, right?";
+				}
+				if (love < 2f)
+				{
+					msgContent = "What's taking you so long, anyways? ";
+					LoveMinus();
+				}
+			}
+			waitmode = 1;
+			sender = pname;
+			break;
+		case "41":
 			if (love >= 2f)
 			{
 				vidUsed = "chocolate bananas";
@@ -2207,7 +2341,7 @@ public class SnapchatAlternate : MonoBehaviour
 			PeachstoryTime.Add(clock.bgclock);
 			sender = pname;
 			break;
-		case "39":
+		case "42":
 			ShowNameAndTime = true;
 			if (love >= 2f)
 			{
@@ -2229,7 +2363,7 @@ public class SnapchatAlternate : MonoBehaviour
 			}
 			sender = pname;
 			break;
-		case "40":
+		case "43":
 			if (Drank)
 			{
 				if (love < 2f)
@@ -2249,7 +2383,20 @@ public class SnapchatAlternate : MonoBehaviour
 			messageSendSpeed = sendSpeedBase * 9f;
 			sender = pname;
 			break;
-		case "41":
+		case "44":
+			if (love < 2f)
+			{
+				vidUsed = "Handholding";
+				vidContent = "I wasn't expecting " + bname + " to be so cuddly and affectionate on the inside";
+			}
+			if (love >= 2f)
+			{
+				msgContent = "We are close to running out of food though...";
+			}
+			messageSendSpeed = sendSpeedBase * 9f;
+			sender = pname;
+			break;
+		case "45":
 			GiftCommunicator.name = "Held";
 			senderInbox = senderInboxOptions.Peach;
 			dtbs.scenario = "sunset";
@@ -2280,7 +2427,7 @@ public class SnapchatAlternate : MonoBehaviour
 			messageSendSpeed = sendSpeedBase * 9f;
 			waitmode = 2;
 			break;
-		case "42":
+		case "46":
 			replybar.canreply = false;
 			replies = false;
 			replyReady = false;
@@ -2341,7 +2488,7 @@ public class SnapchatAlternate : MonoBehaviour
 			waitmode = 1;
 			sender = pname;
 			break;
-		case "43":
+		case "47":
 			if (replyis == 0)
 			{
 				if (love >= 2f)
@@ -2396,7 +2543,7 @@ public class SnapchatAlternate : MonoBehaviour
 				PurityMinus();
 			}
 			break;
-		case "44":
+		case "48":
 			if (replyis == 0 || replyis == 1)
 			{
 				if (love >= 2f)
@@ -2437,7 +2584,7 @@ public class SnapchatAlternate : MonoBehaviour
 			}
 			messageSendSpeed = sendSpeedBase * 8f;
 			break;
-		case "45":
+		case "49":
 			if (innocence == 5f)
 			{
 				if (love < 2f)
@@ -2482,7 +2629,7 @@ public class SnapchatAlternate : MonoBehaviour
 			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 2) + "1" + PlayerPrefs.GetString("Unlock").Substring(3));
 			sender = pname;
 			break;
-		case "46":
+		case "05":
 			if (innocence == 5f)
 			{
 				if (love < 2f)
@@ -2505,7 +2652,7 @@ public class SnapchatAlternate : MonoBehaviour
 				GameObject.Find("sky").GetComponent<Animator>().SetTrigger("night");
 			}
 			break;
-		case "47":
+		case "51":
 			if (innocence == 5f)
 			{
 				if (love < 2f)
@@ -2530,7 +2677,7 @@ public class SnapchatAlternate : MonoBehaviour
 			}
 			sender = pname;
 			break;
-		case "48":
+		case "52":
 			senderInbox = senderInboxOptions.Peach;
 			ShowNameAndTime = true;
 			if (innocence == 5f)
@@ -2566,7 +2713,7 @@ public class SnapchatAlternate : MonoBehaviour
 			messageSendSpeed = sendSpeedBase * 46f;
 			waitmode = 2;
 			break;
-		case "49":
+		case "53":
 			GiftCommunicator.name = "sent";
 			ShowNameAndTime = true;
 			replies = false;
@@ -2583,19 +2730,19 @@ public class SnapchatAlternate : MonoBehaviour
 			{
 				sender = pname;
 				ShowNameAndTime = true;
-				if (love >= 5f && innocence == 5f)
+				if (love >= 2f && innocence == 5f)
 				{
 					msgContent = "Aw don't be silly " + mname + ". He's just throwing a party. You're invited too!";
 				}
-				if (love < 5f && innocence == 5f)
+				if (love < 2f && innocence == 5f)
 				{
 					msgContent = "Noo it's ok I think i can trust him after tonight. He knows im kinda sad so he's just being nice";
 				}
-				if (love >= 5f && innocence < 5f)
+				if (love >= 2f && innocence < 5f)
 				{
 					msgContent = "HELP! HE'S FORCING ME ON!";
 				}
-				if (love < 5f && innocence < 5f)
+				if (love < 2f && innocence < 5f)
 				{
 					msgContent = "Omg he is! HELP!! He's taking me to his castle!!";
 				}
@@ -2604,30 +2751,30 @@ public class SnapchatAlternate : MonoBehaviour
 			{
 				sender = pname;
 				ShowNameAndTime = true;
-				if (love >= 5f && innocence == 5f)
+				if (love >= 2f && innocence == 5f)
 				{
 					msgContent = "Aw whoops we already left :( It's ok I'll see you soon!!";
 				}
-				if (love < 5f && innocence == 5f)
+				if (love < 2f && innocence == 5f)
 				{
 					msgContent = "Oh whoops :( it's too late, we've already left. You could meet me there though??";
 				}
-				if (love >= 5f && innocence < 5f)
+				if (love >= 2f && innocence < 5f)
 				{
 					msgContent = "HELP! HE'S FORCING ME ON!";
 				}
-				if (love < 5f && innocence < 5f)
+				if (love < 2f && innocence < 5f)
 				{
 					msgContent = "OMG I'm being kidnapped!!";
 				}
 			}
 			waitmode = 1;
 			break;
-		case "50":
+		case "54":
 			messageSendSpeed = sendSpeedBase * 12f;
 			if (replyis == 0)
 			{
-				if (love >= 4f && innocence == 5f)
+				if (love >= 2f && innocence == 5f)
 				{
 					if (mngr.Mode != 4)
 					{
@@ -2637,62 +2784,64 @@ public class SnapchatAlternate : MonoBehaviour
 					else
 					{
 						msgContent = "Hey if you get this, just meet us at " + bname + "'s castle!  The doormen will let you in when they see you. See you soon!!";
+						BowserContactpublic.SetActive(value: true);
 					}
 				}
-				if (love < 4f && innocence == 5f)
+				if (love < 2f && innocence == 5f)
 				{
 					msgContent = "Don't worry about me :) I'm sure I'll be ok. and you're still welcome to message me whenever you want";
+					BowserContactpublic.SetActive(value: true);
 				}
-				if (love >= 4f && innocence < 5f)
+				if (love >= 2f && innocence < 5f)
 				{
 					msgContent = "HELP! HE'S FORCING ME ON!";
 				}
-				if (love < 4f && innocence < 5f)
+				if (love < 2f && innocence < 5f)
 				{
 					msgContent = "I think hes taking me to his castle for real now. You'll come get me though, right??";
 				}
 			}
 			if (replyis == 1)
 			{
-				if (love >= 4f && innocence == 5f)
+				if (love >= 2f && innocence == 5f)
 				{
 					msgContent = "Anyway, I'll see you there ok?? Bye, hero~";
 				}
-				if (love < 4f && innocence == 5f)
+				if (love < 2f && innocence == 5f)
 				{
 					msgContent = "Anyway... I'm sorry you couldn't make it today. But I'm sure we'll meet again. Bye...";
 				}
-				if (love >= 4f && innocence < 5f)
+				if (love >= 2f && innocence < 5f)
 				{
 					msgContent = "He's taking me to his castle! Please save me " + mname + "!! I'm counting on you <3";
 				}
-				if (love < 4f && innocence < 5f)
+				if (love < 2f && innocence < 5f)
 				{
 					msgContent = "Come to his castle PLEASE! I need you!!";
 				}
 			}
 			if (replyis == 2)
 			{
-				if (love >= 4f && innocence == 5f)
+				if (love >= 2f && innocence == 5f)
 				{
 					msgContent = "Byye hero <3";
 				}
-				if (love < 4f && innocence == 5f)
+				if (love < 2f && innocence == 5f)
 				{
 					msgContent = "I'm sorry you didn't show up today. But I hope you decide to come see me at " + bname + "'s place.";
 				}
-				if (love >= 4f && innocence < 5f)
+				if (love >= 2f && innocence < 5f)
 				{
 					msgContent = "We're going to his castle! I know you'll save me like always, but please come quick!!";
 				}
-				if (love < 4f && innocence < 5f)
+				if (love < 2f && innocence < 5f)
 				{
 					msgContent = "PLEASE save me " + mname + "! I'm counting on you :(";
 				}
 			}
 			break;
-		case "51":
-			if (love >= 3f && innocence == 5f)
+		case "55":
+			if (love >= 2f && innocence == 5f)
 			{
 				if (mngr.Mode != 4)
 				{
@@ -2703,24 +2852,24 @@ public class SnapchatAlternate : MonoBehaviour
 				nextMsgName = "0";
 				StoryPath = 1;
 			}
-			if (love < 3f && innocence == 5f)
+			if (love < 2f && innocence == 5f)
 			{
 				if (mngr.Mode != 4)
 				{
 					BowserContact.SetActive(value: true);
 					BowserContactpublic.SetActive(value: true);
 				}
-				StoryPath = 1;
+				StoryPath = 3;
 				nextMsgName = "0";
 				nextmsg = 0;
 			}
-			if (love >= 3f && innocence < 5f)
+			if (love >= 2f && innocence < 5f)
 			{
 				StoryPath = 2;
 				nextMsgName = "0";
 				nextmsg = 0;
 			}
-			if (love < 3f && innocence < 5f)
+			if (love < 2f && innocence < 5f)
 			{
 				StoryPath = 2;
 				nextMsgName = "0";
@@ -4036,6 +4185,8 @@ public class SnapchatAlternate : MonoBehaviour
 			break;
 		case "121":
 			msgContent = "HE'S FUCKING MEE";
+			setMessageTime = "";
+			setElapsed = 0;
 			sender = pname;
 			break;
 		case "122":
@@ -4747,16 +4898,13 @@ public class SnapchatAlternate : MonoBehaviour
 			{
 				msgContent = "don't feel too bad for me :( im kind of getting used to it";
 			}
-			if (love < 2f)
+			else if (innocence >= 2f)
 			{
-				if (innocence >= 2f)
-				{
-					msgContent = "its actually really fun... we should try it once you save me!";
-				}
-				if (innocence < 2f)
-				{
-					msgContent = "this is really intense! you should try it with somebody!!";
-				}
+				msgContent = "its actually really fun... we should try it once you save me!";
+			}
+			else
+			{
+				msgContent = "this is really intense! you should try it with somebody!!";
 			}
 			sender = pname;
 			break;
@@ -4807,14 +4955,14 @@ public class SnapchatAlternate : MonoBehaviour
 		case "73":
 			senderInbox = senderInboxOptions.Peach;
 			PlayableAsset = PlayableAssetList[0];
-			messageSendSpeed = sendSpeedBase * 10f;
+			messageSendSpeed = sendSpeedBase * 8f;
 			isTimeLineAnim = true;
 			sender = pname;
 			break;
 		case "74":
 			senderInbox = senderInboxOptions.Peach;
 			PlayableAsset = PlayableAssetList[2];
-			messageSendSpeed = sendSpeedBase * 10f;
+			messageSendSpeed = sendSpeedBase * 8f;
 			isTimeLineAnim = true;
 			sender = pname;
 			break;
@@ -4827,7 +4975,7 @@ public class SnapchatAlternate : MonoBehaviour
 		case "76":
 			senderInbox = senderInboxOptions.Peach;
 			PlayableAsset = PlayableAssetList[3];
-			messageSendSpeed = sendSpeedBase * 10f;
+			messageSendSpeed = sendSpeedBase * 8f;
 			isTimeLineAnim = true;
 			sender = pname;
 			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 18) + "1" + PlayerPrefs.GetString("Unlock").Substring(19));
@@ -4898,575 +5046,1506 @@ public class SnapchatAlternate : MonoBehaviour
 		switch (text)
 		{
 		case "0":
+			senderInbox = senderInboxOptions.Peach;
+			dtbs.scenario = "naive at castle";
+			replyis = 0;
 			ShowNameAndTime = true;
-			msgContent = "oh my god " + mname + " you were right. he kidnapped me Q_Q I'm so sorry";
+			msgContent = "Hey " + mname + ", I made it to his castle safely...";
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 4f;
 			break;
 		case "1":
-			ShowNameAndTime = true;
-			msgContent = "note: Kidnapping path is unchanged since last update.";
-			sender = "Erin";
-			messageSendSpeed = sendSpeedBase * 4f;
+			vidContent = "look how much food there is... he made a platter for the three of us";
+			sender = pname;
+			vidUsed = "so much food";
 			break;
 		case "2":
-			vidUsed = "3 in jail";
-			vidContent = "I really need help! this wasnt how our special night was supposed to go... please save me";
+			vidContent = "its a bit hot in here but " + bname + " got lots of popsicles";
+			vidUsed = "popsicle";
 			sender = pname;
 			break;
 		case "3":
-			ShowNameAndTime = true;
-			msgContent = "at least I've still got my phone, so I can message you. I'll send you lots of updates so you know I'm ok";
+			vidContent = "he's doing my hair to cheer me up";
+			vidUsed = "hair play";
 			sender = pname;
 			break;
 		case "4":
-			msgContent = bname + "s started acting really weird since the picnic. he keeps taking photos of me and sending them to my inbox";
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "he's being so friendly tonight ...";
 			sender = pname;
+			GiftCommunicator.name = "Held";
+			reply1 = "Your dress..?";
+			reply2 = "You're very close";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
 			messageSendSpeed = sendSpeedBase * 4f;
+			waitmode = 2;
 			break;
 		case "5":
-			msgContent = "you dont have him as a contact do you? i'll just forward you them. it might help.";
+			GiftCommunicator.name = "sent";
+			if (replyis == 1)
+			{
+				msgContent = "yeahh it got a bit hot";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "True, I guess we are";
+			}
+			if (replyis == 0)
+			{
+				if (pname == "Pepper")
+				{
+					msgContent = "we're eating peppers filled with sour cream.";
+				}
+				else
+				{
+					msgContent = "we're eating peaches filled with cream.";
+				}
+			}
 			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
+			ShowNameAndTime = true;
+			replies = false;
+			replyReady = false;
+			replybar.canreply = false;
 			break;
 		case "6":
-			ForceSendName = true;
-			vidContent = "got her. valentines is ON";
-			vidUsed = "perv1";
-			sender = bname + " >  " + pname;
+			if (replyis == 1)
+			{
+				msgContent = "so lucky he had one of my spare shirts handy";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "I've got to understand him as I've... stayed over at his place";
+			}
+			sender = pname;
+			replyis = 0;
 			break;
 		case "7":
-			ForceSendName = true;
-			vidContent = "prepare to screenshot";
-			vidUsed = "perv 2";
-			sender = bname + " >  " + pname;
+			vidContent = "do you like our matching hair?";
+			vidUsed = "hair matching";
+			Bowserstorycontent.Add("Think she's drunk yet?");
+			BowserstoryTime.Add(clock.bgclock);
+			Bowserstories.Add("hair matching 2");
+			sender = pname;
+			dtbs.scenario = "shared drunk";
 			break;
 		case "8":
-			ShowNameAndTime = true;
-			msgContent = "aren't they so weird? why is he sending me these?";
+			msgContent = "Bowser usually does silly things like this while I'm here...";
 			sender = pname;
 			break;
 		case "9":
-			msgContent = "oh hes coming BRB";
+			msgContent = "hey have you played the pocky game?";
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 4f;
 			break;
 		case "10":
-			msgContent = "ewww " + mname + " he keeps trying to kiss me!!";
+			senderInbox = senderInboxOptions.Peach;
+			vidContent = "me and " + bname + " play this a lot";
+			vidUsed = "pocky1";
 			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			GiftCommunicator.name = "Held";
+			reply1 = "He's being creepy";
+			reply2 = "Enough champagne.";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			messageSendSpeed = sendSpeedBase * 6f;
+			waitmode = 2;
 			break;
 		case "11":
-			vidUsed = "kidnapped 0";
-			sender = bname + " >  " + pname;
+			GiftCommunicator.name = "sent";
+			ShowNameAndTime = true;
+			if (replyis == 1)
+			{
+				msgContent = "nooo its ok he's always like this when im here";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "sorry! i've started liking it";
+			}
+			if (replyis == 0)
+			{
+				msgContent = bname + " won that round, he must have practised";
+			}
+			sender = pname;
+			replies = false;
+			replyReady = false;
+			replybar.canreply = false;
+			replyis = 0;
 			break;
 		case "12":
-			ShowNameAndTime = true;
-			msgContent = "please save me quick this is so weird";
+			msgContent = "omg he's put me in such a good mood...";
 			sender = pname;
 			break;
 		case "13":
-			msgContent = "ugh he's licking me everywhere :(";
+			msgContent = "will you get here soon?";
 			sender = pname;
 			break;
 		case "14":
-			msgContent = "oh my god i think he wants to do more than kiss...";
+			msgContent = "I'm gonna have something for you when you arrive...";
 			sender = pname;
 			break;
 		case "15":
-			vidUsed = "kidnapped 2";
-			sender = bname + " >  " + pname;
-			messageSendSpeed = sendSpeedBase * 2f;
+			msgContent = bname + "'s showing me some new stuff.";
+			sender = pname;
 			break;
 		case "16":
-			ShowNameAndTime = true;
-			msgContent = "hey I need to show you something. please dont be mad";
+			msgContent = "ok just so you know, he's teaching me how to kiss better";
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 2f;
+			messageSendSpeed = sendSpeedBase * 4f;
+			reply1 = "Please stop kissing him :(";
+			reply2 = "Don't kiss him.";
+			GiftCommunicator.name = "Held";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			messageSendSpeed = sendSpeedBase * 6f;
+			waitmode = 2;
 			break;
 		case "17":
-			vidUsed = "b lick p";
-			sender = bname + " >  " + pname;
-			messageSendSpeed = sendSpeedBase * 2f;
+			ShowNameAndTime = true;
+			GiftCommunicator.name = "sent";
+			if (replyis == 0)
+			{
+				msgContent = "its nothing weird tho its just a little lesson";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "Wait... do you still have feelings for me?";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "Oh what? wait it's like not a big deal, right";
+			}
+			sender = pname;
+			replies = false;
+			replyReady = false;
+			replybar.canreply = false;
 			break;
 		case "18":
-			ShowNameAndTime = true;
-			msgContent = "this is what's happening :( i dont know how to stop him";
+			if (replyis == 0)
+			{
+				msgContent = "I'm learning some tricks for valentines day";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "I didn't think you still wanted to see me...";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "i just wanted to learn some new stuff for valentines day ";
+			}
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 2f;
 			break;
 		case "19":
-			msgContent = "oops he saw me texting you :( im so sorry";
+			if (replyis == 0)
+			{
+				msgContent = "and then I can use what i learn when I find the one...";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "he just wanted to show me some stuff to do on valentines day ";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "and he didnt pressure me or anything, i agreed to it ";
+			}
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 2f;
 			break;
 		case "20":
-			msgContent = "now he knows youre coming and hes gonna try to make you pay";
+			senderInbox = senderInboxOptions.Peach;
+			vidContent = "here's what he's teaching me... you might want to learn about this too";
+			if (replyis == 1)
+			{
+				vidContent = "a little look at what I'm learning";
+			}
+			if (replyis == 1 || replyis == 2)
+			{
+				vidContent = "dw, it's just little stuff like this";
+			}
+			vidUsed = "kiss1";
 			sender = pname;
+			messageSendSpeed = sendSpeedBase * 3f;
 			break;
 		case "21":
-			vidUsed = "in chains 3";
-			sender = bname;
-			vidContent = "Your girl is sweet and innocent. It's time someone fixed that!";
+			vidContent = "I'm getting educated by " + bname + " of all people!";
+			vidUsed = "kiss 2";
+			sender = pname;
+			Bowserstories.Add("kiss bowser");
+			Bowserstorycontent.Add("She actually let me give her kissing lessons");
+			BowserstoryTime.Add(clock.bgclock);
+			dtbs.scenario = "public kiss";
+			LoveMinus();
 			break;
 		case "22":
 			ShowNameAndTime = true;
-			msgContent = "sorryy he made me give him your contact. please dont read his messages just ignore him!!";
-			BowserContactpublic.SetActive(value: true);
-			BowserContact.SetActive(value: true);
+			msgContent = "How good did those videos look? I'm told they're what's called a ''french'' kiss";
+			replyis = 0;
 			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
 			break;
 		case "23":
-			vidUsed = "first cock";
-			sender = bname;
-			vidContent = "Her first time seeing cock! Soon we'll all cherish this photo...";
-			break;
-		case "24":
-			vidUsed = "bj side 1";
-			vidContent = "She's holding on for you. Don't let this sweet girl down...";
-			sender = bname;
-			break;
-		case "25":
-			vidUsed = "bj side 3";
-			vidContent = "She's tough... no wonder nobody's popped her yet";
-			sender = bname;
-			break;
-		case "26":
-			ShowNameAndTime = true;
-			msgContent = "I'm giving her a rest. But I'll be back...";
-			sender = bname;
-			break;
-		case "27":
-			ShowNameAndTime = true;
-			msgContent = "HEY are you still there? sorry i was a bit busy with " + bname;
+			msgContent = "By the way me and " + bname + " were talking, and I have something really big to tell you.";
 			sender = pname;
 			break;
+		case "24":
+			msgContent = "so um.. i think you were right about the whole blowjob thing. Basically " + bname + " talked to me, and he told me it's not as big a deal as I thought. Most girls actually do it all the time!!";
+			PurityMinus();
+			sender = pname;
+			break;
+		case "25":
+			msgContent = "I'm sorry I kept saying no when you asked! i guess i was just always told that sexual things were really important, and that i shouldnt give it away lightly";
+			sender = pname;
+			break;
+		case "26":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "Soo " + mname + "... I want to finally have my first blowjob tonight.";
+			sender = pname;
+			GiftCommunicator.name = "Held";
+			reply1 = "I hope you enjoy it";
+			reply2 = "We're finally doing this!!";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "27":
+			GiftCommunicator.name = "sent";
+			ShowNameAndTime = true;
+			if (replyis == 1)
+			{
+				msgContent = "Oh thank you! apparently it's meant to be really pleasurable for me too <3 ";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "I'm... still a bit nervous";
+			}
+			if (replyis == 0)
+			{
+				msgContent = "i literally CANNOT wait to try it";
+			}
+			sender = pname;
+			replies = false;
+			replyReady = false;
+			replybar.canreply = false;
+			break;
 		case "28":
-			msgContent = "but please come soon :( he's making me do some WEIRD things.";
+			vidContent = "I can finally have the romantic sexual relationship I always wanted... <3";
+			vidUsed = "finally sexual";
 			sender = pname;
 			replyis = 0;
 			break;
 		case "29":
-			msgContent = "you didnt look at his photos did you?";
-			messageSendSpeed = sendSpeedBase * 6f;
+			msgContent = "omg my heart is going so fast now.";
 			sender = pname;
-			replies = true;
-			replybar.canreply = true;
-			replyReady = true;
-			reply1 = "Yes I did";
-			reply2 = "Nope, I didn't";
-			waitmode = 2;
 			break;
 		case "30":
-			replies = false;
-			replybar.canreply = false;
-			replyReady = false;
-			waitmode = 1;
-			if (replyis == 0)
-			{
-				msgContent = "why won't you respond to me?";
-				LoveMinus();
-			}
-			if (replyis == 1)
-			{
-				ShowNameAndTime = true;
-				msgContent = "HEY! I trusted you not to look at them :(";
-				PurityMinus();
-			}
-			if (replyis == 2)
-			{
-				ShowNameAndTime = true;
-				msgContent = "oh okie! if he texts you dont open it! just ignore him he's not worth it :)";
-			}
-			messageSendSpeed = sendSpeedBase * 4f;
+			msgContent = "and yes ,to be honest I've always thought about trying it. i just never felt like it was the right time before";
 			sender = pname;
 			break;
 		case "31":
-			if (replyis == 1)
-			{
-				msgContent = "i was supposed to be your sweet little princess...";
-			}
-			if (replyis == 2)
-			{
-				msgContent = "and remember im still your sweet little princess ok? just come quick";
-			}
+			msgContent = "Ahhh and to think I have " + bname + " to thank for this! He made me realize blowjobs aren't a big deal";
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 4f;
 			break;
 		case "32":
-			messageSendSpeed = sendSpeedBase * 4f;
-			if (innocence == 5f)
-			{
-				msgContent = "oh " + bname + "'s back. he's taking me to his room now";
-			}
-			if (innocence < 5f)
-			{
-				msgContent = "sorry  " + bname + "'s back! i think i have to go to his room now";
-			}
+			senderInbox = senderInboxOptions.Peach;
+			vidContent = "seee i told you hes not bad... He's really trying to cheer me up! ";
+			vidUsed = "finally sexual 2";
+			sender = pname;
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 8) + "1" + PlayerPrefs.GetString("Unlock").Substring(9));
 			break;
 		case "33":
-			if (innocence == 5f)
-			{
-				vidUsed = "tit fuck on ground";
-				vidContent = "She said the dungeon was too cold, so I brought her inside to warm up.";
-			}
-			if (innocence < 5f)
-			{
-				vidUsed = "tit fuck on ground tongue";
-				vidContent = "She's starting to learn to co-operate!";
-			}
-			sender = bname;
+			msgContent = "heheehe im so excited now " + mname + " omg";
+			sender = pname;
 			break;
 		case "34":
 			ShowNameAndTime = true;
+			msgContent = "oh yeah and I have one last surprise!";
 			sender = pname;
-			if (innocence < 5f)
-			{
-				msgContent = "Is he still spamming you with pictures? we're not even doing anything... maybe block him.";
-			}
-			if (innocence == 5f)
-			{
-				msgContent = "he says hes just getting me to help relieve his stress, dont worry too much";
-			}
 			break;
 		case "35":
-			if (innocence == 5f)
-			{
-				vidUsed = "blowjob photo 2";
-				vidContent = "She's getting used to it, but a little camera shy.";
-			}
-			if (innocence < 5f)
-			{
-				vidUsed = "blowjob photo";
-				vidContent = "I got her kneeling for me";
-			}
-			sender = bname;
+			msgContent = "AHH should I tell you now??? idk";
+			messageSendSpeed = sendSpeedBase * 4f;
+			sender = pname;
 			break;
 		case "36":
-			vidUsed = "blowjob start";
-			vidContent = "You were too slow!";
-			sender = bname;
+			msgContent = "OK... soo basically";
+			sender = pname;
 			break;
 		case "37":
-			if (innocence == 5f)
-			{
-				vidUsed = "blowjob long pump";
-				vidContent = "Poor girl still won't suck without me forcing her.";
-			}
-			if (innocence < 5f)
-			{
-				vidUsed = "blowjob long quick";
-				vidContent = "She's a fast learner";
-			}
-			sender = bname;
+			msgContent = "Since it seems I'm already good at kissing, we've decided he's also gonna let me practice my blowjobs on him too";
+			sender = pname;
 			break;
 		case "38":
-			vidUsed = "blcs1";
-			vidContent = "Next time you see her face, think of me!";
-			sender = bname;
-			PurityMinus();
-			messageSendSpeed = sendSpeedBase * 4f;
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "sorry i ruined the surprise...";
+			GiftCommunicator.name = "Held";
+			reply1 = "Don't do it!";
+			reply2 = pname + " WHAT?!";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			messageSendSpeed = sendSpeedBase * 6f;
+			sender = pname;
 			break;
 		case "39":
 			ShowNameAndTime = true;
-			msgContent = "Thanks for letting me use her, I needed that!";
-			sender = bname;
+			GiftCommunicator.name = "sent";
+			if (replyis == 0)
+			{
+				msgContent = "I'm about to have such a memorable valentine's day";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "what? why not?";
+				reply1 = "He's tricking you to hurt me";
+				reply2 = "You'll ruin our relationship";
+				sender = pname;
+				replies = true;
+				replyReady = true;
+				replybar.canreply = true;
+				modifier = true;
+				replyis = 0;
+				messageSendSpeed = sendSpeedBase * 6f;
+			}
+			if (replyis == 2)
+			{
+				msgContent = "yep. He really thinks I'll be good at it";
+			}
+			sender = pname;
 			break;
 		case "40":
-			msgContent = "I'll let you two chat while I go prepare for round 2. You're welcome!";
-			sender = bname;
+			if (!modifier)
+			{
+				if (replyis == 0)
+				{
+					msgContent = bname + "s a bit scary though...";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "whats wrong " + mname + " :( should I actually stop?? he won't hurt me... I promise...";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "i can't believe it's happening";
+				}
+			}
+			if (modifier)
+			{
+				if (replyis == 1)
+				{
+					msgContent = "Wait, you still have feelings for me ???";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "How am I ruining the relationship? I thought blowjobs weren't a big deal?";
+				}
+				if (replyis == 0)
+				{
+					msgContent = mname + ", it'll be fine... trust me";
+					replyis = 1;
+					modifier = false;
+				}
+			}
+			sender = pname;
 			break;
 		case "41":
-			ShowNameAndTime = true;
-			if (innocence >= 4f)
+			if (!modifier)
 			{
-				msgContent = "Hey " + mname + "... " + bname + " just made me do something really gross";
+				if (replyis == 0)
+				{
+					msgContent = "but its all worth it for me to get experienced with this stuff... It's a princesses duty";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "ok I'm so sorry I really dont wanna make you upset :( but I already agreed to the lessons.";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "to be honest i was kind of nervous to tell you, but i just think you deserve to be the first one to know... I should tell Rosalina and Daisy too";
+				}
 			}
-			if (innocence < 4f)
+			if (modifier)
 			{
-				msgContent = "Hey so... I'm guessing you saw the video" + bname + " made...";
+				if (replyis == 1)
+				{
+					if (love > 1f)
+					{
+						msgContent = "Well... I don't want to hurt your feelings on valentines day... and if you think this is a bad idea...";
+						PurityMinus();
+					}
+					else
+					{
+						msgContent = "You've not really shown them all that much...";
+						LoveMinus();
+					}
+				}
+				if (replyis == 2)
+				{
+					msgContent = "like I honestly dont get it... You've been talking for so long about how all you want is a blowjob from me, and now there's a perfect chance for me to learn how to do them right here. Like dont you want me to do it anymore?";
+				}
 			}
-			messageSendSpeed = sendSpeedBase * 4f;
 			sender = pname;
 			break;
 		case "42":
-			if (innocence >= 4f)
+			if (!modifier)
 			{
-				msgContent = "He kept sticking that big thing in my mouth, and made me suck it and suck it. i feel really dirty :(";
+				if (replyis == 0)
+				{
+					msgContent = "and yes we're using a real penis and everything :) its gonna be a full proper lesson for me";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "umm hello " + mname + "? I feel really bad but i can't like back out now, he's so excited to do thiss";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "i know i've been kind of prudish, but " + bname + "'s really opened my eyes, i promise. Just watch my next video and i'll prove it";
+				}
 			}
-			if (innocence < 4f)
+			if (!modifier)
 			{
-				msgContent = "I know it looked really weird and gross, but he said everybody does it. its called a blowjob.";
+				break;
 			}
-			sender = pname;
+			if (replyis == 1)
+			{
+				if (love > 1f)
+				{
+					msgContent = "Okay, I'll head back to my castle then";
+				}
+				else
+				{
+					msgContent = "Bowser's a lot more open with his feelings with me... Maybe I should be open to trying this with him...";
+				}
+			}
+			if (replyis == 2)
+			{
+				msgContent = "i'm sorry but ive been trying so hard with this whole sex thing and, and then you go and change your mind. its like we just never seem to see each other's perspective. And then its like literally like so easy with " + bname + ". he just talks to me and we understand each other?? why can't it just be like that";
+				LoveMinus();
+			}
 			break;
 		case "43":
-			replyis = 0;
-			vidUsed = "cum photo";
-			if (innocence >= 4f)
+			if (!modifier)
 			{
-				vidContent = "I'm covered in this weird gunk now... is it dangerous?";
+				if (replyis == 0)
+				{
+					msgContent = "oh he's calling me over! ok time to start :) ";
+				}
+				if (replyis == 1)
+				{
+					msgContent = mname + "?? To be honest i might do this... i dont wanna let him down";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "ok he's calling me over! time to start :) wish me luck...";
+				}
 			}
-			if (innocence < 4f)
+			if (modifier)
 			{
-				vidContent = "Look at all the gunk he squirted on me... it smells really strong";
+				if (replyis == 1)
+				{
+					if (love > 1f)
+					{
+						msgContent = "I'm gonna say goodbye and get out of here right now";
+					}
+					else
+					{
+						msgContent = "I'm going to let him teach me how to do this";
+					}
+				}
+				if (replyis == 2)
+				{
+					msgContent = "Ok " + bname + " says i need to just do it and learn. seriously, it's gonna be so much easier once i get this out of the way.";
+				}
 			}
 			sender = pname;
 			break;
 		case "44":
-			ShowNameAndTime = true;
-			msgContent = "But " + bname + " said you would probably like seeing that... is that true... do you really like watching me suck that thing?";
-			replies = true;
-			replybar.canreply = true;
-			replyReady = true;
-			reply1 = "Yes I do";
-			reply2 = "No, I don't";
-			waitmode = 2;
-			messageSendSpeed = sendSpeedBase * 6f;
+			if (replyis == 0 || replyis == 2)
+			{
+				vidContent = "here we go!! my first time seeing a penis. are they all this huge?";
+				vidUsed = "lesson 1 bj";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "ok he's actually calling me to start now ... I'll keep you posted on how I go.";
+			}
+			if (modifier)
+			{
+				if (replyis == 1)
+				{
+					if (love > 1f)
+					{
+						msgContent = "oh my god " + mname + " I tried to leave just then and he chained me up Q_Q I'm so sorry";
+						StoryPath = 2;
+						nextmsg = 0;
+					}
+					else
+					{
+						msgContent = " ok he's actually calling me to start now ... I'll keep you posted on how I go.";
+					}
+				}
+				if (replyis == 2)
+				{
+					msgContent = "ok he's actually calling me to start now so i gotta go. I'll just go quick and I'll keep you posted on how I go.";
+				}
+			}
+			messageSendSpeed = sendSpeedBase * 4f;
 			sender = pname;
 			break;
 		case "45":
-			replies = false;
-			replybar.canreply = false;
-			replyReady = false;
-			waitmode = 1;
-			if (replyis == 0)
-			{
-				replybar.canreply = false;
-				if (innocence >= 4f)
-				{
-					msgContent = "I really hope not... ";
-				}
-				if (innocence < 4f)
-				{
-					msgContent = "Wellll, hopefully you're ok with it...";
-				}
-			}
-			if (replyis == 1)
-			{
-				ShowNameAndTime = true;
-				if (innocence >= 4f)
-				{
-					msgContent = "What";
-				}
-				if (innocence < 4f)
-				{
-					msgContent = "Oh. So... you actually don't mind it?";
-				}
-			}
-			if (replyis == 2)
-			{
-				ShowNameAndTime = true;
-				if (innocence >= 4f)
-				{
-					msgContent = "He tricked me! I feel so stupid. sorry... i only did it cause he said you wouldnt mind :(";
-				}
-				if (innocence < 4f)
-				{
-					msgContent = "I'm sorry you have to see this, but I don't think you have much choice... He said it's only going to get worse when he comes back";
-				}
-			}
+			senderInbox = senderInboxOptions.Peach;
+			ShowNameAndTime = true;
+			vidContent = "i have no idea what im doing rn";
+			vidUsed = "new bj 0";
+			messageSendSpeed = sendSpeedBase * 2f;
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 4f;
 			break;
 		case "46":
-			replybar.canreply = false;
-			if (replyis == 0)
-			{
-				if (innocence >= 4f)
-				{
-					msgContent = "the thought of that made me feel kind of weird about you :/";
-					LoveMinus();
-				}
-				if (innocence < 4f)
-				{
-					msgContent = "I think he's going to make me do a lot more when he gets back.";
-				}
-			}
-			if (replyis == 1)
-			{
-				msgContent = "I can't believe you actually enjoy seeing me being degraded like that. I thought you loved me";
-				LoveMinus();
-				if (innocence < 4f)
-				{
-					msgContent = "I'm so glad! " + bname + " wants me to do more stuff to him when he gets back. Maybe I'll do it, just for you!";
-				}
-			}
-			if (replyis == 2)
-			{
-				msgContent = "Please don't hate me :( I really need you right now";
-				if (innocence < 4f)
-				{
-					msgContent = "I think it might be better to just try enjoy it... that's what I do.";
-					PurityMinus();
-				}
-			}
+			vidContent = "also i hope youre not worried about this! remember i'll be fine! its just training";
+			vidUsed = "new bj 1";
 			sender = pname;
-			messageSendSpeed = sendSpeedBase * 4f;
 			break;
 		case "47":
-			messageSendSpeed = sendSpeedBase * 4f;
-			if (innocence < 4f || replyis == 1 || replyis == 0)
-			{
-				msgContent = "wait brb";
-			}
-			else
-			{
-				msgContent = "omg wait brb";
-			}
+			vidContent = "Oh, Bowser can also practise oral sex on me too!";
+			vidUsed = "b lick p joy";
+			Bowserstories.Add("new BJ public");
+			Bowserstorycontent.Add("She doesn't even have " + mname + " on her mind any more");
+			BowserstoryTime.Add(clock.bgclock);
 			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
 			break;
 		case "48":
-			replyis = 0;
-			vidContent = "She might not be able to reply for a while. Sorry!";
-			vidUsed = "peach and bowser1";
-			sender = bname;
+			vidContent = "In this position, we can do it to each at the same time... so romantic...";
+			vidUsed = "Sixty nine";
+			PurityMinus();
+			dtbs.scenario = "blowjob";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
 			break;
 		case "49":
-			vidUsed = "Fucking nearly version2";
-			vidContent = "Guess what we're doing next...";
-			sender = bname;
+			ShowNameAndTime = true;
+			vidContent = "I'm so bad at this, I can't fit even half of it in my moouth, and it keeps slipping out";
+			vidUsed = "new bj 5";
+			messageSendSpeed = sendSpeedBase * 2f;
+			sender = pname;
 			break;
 		case "50":
-			vidUsed = "dick in fg 1";
-			vidContent = "this is it " + mname + ". she's about to be mine";
-			sender = bname;
+			msgContent = "But Bowser really enjoys this. He thinks it's cute... I guesss it is.";
+			LoveMinus();
+			sender = pname;
 			break;
 		case "51":
-			ShowNameAndTime = true;
+			vidContent = "This is so much fun... Maybe that's the trick to it";
+			vidUsed = "facefuck side 1";
+			messageSendSpeed = sendSpeedBase * 4f;
 			sender = pname;
-			msgContent = "im so sorry... he put it in. please don't watch his next message";
 			break;
 		case "52":
-			vidUsed = "dick in fg2";
-			vidContent = "I win. Thanks for playing!";
-			PurityMinus();
-			sender = bname;
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 9) + "1" + PlayerPrefs.GetString("Unlock").Substring(10));
+			senderInbox = senderInboxOptions.Peach;
+			ShowNameAndTime = true;
+			msgContent = "OMG me and" + bname + " need to wash up, something just happened!";
+			replyis = 0;
+			sender = pname;
 			break;
 		case "53":
-			vidUsed = "fuck on bed side";
-			sender = bname;
-			vidContent = "";
+			msgContent = bname + "apparently ''came'' ove my face and I'm covered in something. I think I got some in my mouth as well";
+			replyis = 0;
+			sender = pname;
 			break;
 		case "54":
-			ShowNameAndTime = true;
-			msgContent = "don't hate me... he's forcing me to do this";
-			sender = pname;
+			msgContent = "Is it safe? I mean, it doesn't taste bad...";
 			messageSendSpeed = sendSpeedBase * 4f;
+			sender = pname;
 			break;
 		case "55":
-			vidUsed = "leaning sex";
+			senderInbox = senderInboxOptions.Bowser;
+			vidUsed = "patting head";
+			vidContent = "I think she's starting to fall in love with me...";
 			sender = bname;
 			break;
 		case "56":
-			ShowNameAndTime = true;
-			msgContent = bname + " squirted gunk inside me. am I gonna get pregnant now..?";
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "But like, he's so patient with me while im just completely confused, and I couldn't fit it in...";
 			sender = pname;
 			break;
 		case "57":
-			vidUsed = "doggy face bowser";
-			PurityMinus();
+			msgContent = "he said that most cocks are much smaller than his... but I feel like I let him down...";
 			sender = pname;
-			vidContent = "Sorryy... thats what happens when you let me get kidnapped";
 			break;
 		case "58":
-			ShowNameAndTime = true;
-			msgContent = "Oh, good news. " + bname + " said I can't get pregnant from " + mobname + " :)";
+			msgContent = "Ok apparently him 'cumming' meant he felt really good. turns out its fine :)";
 			sender = pname;
 			break;
 		case "59":
-			msgContent = "and he's stretched me out so it doesn't hurt as much anymore! yay";
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "actually the cum kinda made a huge mess on my face.";
+			GiftCommunicator.name = "Held";
+			reply1 = "How slutty";
+			reply2 = "show me please";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			messageSendSpeed = sendSpeedBase * 6f;
 			sender = pname;
 			break;
 		case "60":
-			vidUsed = "lariat2";
-			sender = bname;
+			replies = false;
+			GiftCommunicator.name = "sent";
+			if (replyis == 0)
+			{
+				msgContent = "idk, i might try to swallow it all next time... ";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "oh... okay... I see how it is";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "Sure. I don't mind letting you learn as well";
+			}
+			sender = pname;
 			break;
 		case "61":
-			ShowNameAndTime = true;
-			sender = bname;
-			msgContent = "I can and will get her pregnant. But she doesn't need to know that!";
+			if (replyis == 0)
+			{
+				msgContent = "it honestly tastes quite nice... like peaches!";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "I have fun with Bowser... and you don't like it and throw a hissy fit";
+			}
+			if (replyis == 2)
+			{
+				PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 10) + "1" + PlayerPrefs.GetString("Unlock").Substring(11));
+				vidUsed = "cum photo love";
+				vidContent = "its a bit too messy for me... but Bowser loved it!";
+			}
+			sender = pname;
 			break;
 		case "62":
-			vidUsed = "choking bj";
-			sender = bname;
+			msgContent = "anyway! i loved that!! maybe I'll start giving them out ot others";
+			if (replyis == 1)
+			{
+				msgContent = "How can you call me a slut when you say you love me!";
+				LoveMinus();
+			}
+			sender = pname;
 			break;
 		case "63":
-			ShowNameAndTime = true;
-			msgContent = "i know that last one looked scary, but don't worry. its kinda fun in an intense way!";
+			msgContent = "i mean Bowser was kinda difficult cause it was a bit big for me. but it was a fun challenge";
+			if (replyis == 1)
+			{
+				msgContent = "beacause i gave literally ONE blowjob?if you had your way I'd be giving them every night. ";
+			}
 			sender = pname;
 			break;
 		case "64":
-			vidUsed = "footjob1";
-			sender = bname;
-			break;
-		case "65":
-			ShowNameAndTime = true;
-			if (love >= 2f)
+			msgContent = "i hope youre excited!! its actually really fun";
+			if (replyis == 1)
 			{
-				msgContent = "don't feel too bad for me :( im kind of getting used to it";
-			}
-			if (love < 2f)
-			{
-				if (innocence >= 3f)
-				{
-					msgContent = "its actually really fun... we should try it once you save me!";
-				}
-				if (innocence < 3f)
-				{
-					msgContent = "this is really intense! you should try it with somebody!!";
-				}
+				msgContent = "I honestly just want to have a nice night... " + bname + " understands";
 			}
 			sender = pname;
 			break;
+		case "65":
+			BowserstoryTime.Add(clock.bgclock);
+			if (replyis != 1)
+			{
+				vidContent = "it's kind of a look! haha";
+				vidUsed = "cum photo love 2";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "Anyway.";
+			}
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
+			break;
 		case "66":
-			vidUsed = "titfuck service";
-			sender = bname;
+			msgContent = "i really hope " + bname + " liked the blowjob";
+			if (replyis == 1)
+			{
+				msgContent = "i just hope " + bname + " liked the blowjob";
+			}
+			replyis = 0;
+			sender = pname;
 			break;
 		case "67":
-			vidUsed = "peach riding";
-			sender = bname;
+			msgContent = "do you think he did? tbh he kept on shivering and moaning and stuff. like? idk";
+			sender = pname;
 			break;
 		case "68":
-			ShowNameAndTime = true;
-			msgContent = "it's so lucky " + bname + " made me try this haha";
+			msgContent = "he squirmed when I had too much in my mouth... and I had to use my hand to caress the bits I couldn't reach ";
 			sender = pname;
 			break;
 		case "69":
-			vidUsed = "reverse cowgirl";
-			LoveMinus();
-			sender = bname;
+			msgContent = "i hope i wasnt hurting him D: although i squirmed and moaned a bit too";
+			sender = pname;
 			break;
 		case "70":
-			vidUsed = "peach riding grinding";
-			LoveMinus();
-			sender = bname;
+			msgContent = "to be honest i always thought i wouldnt want this, but whenever " + bname + " talks about it...";
+			modifier = false;
+			sender = pname;
 			break;
 		case "71":
-			vidUsed = "clap ass 1";
-			LoveMinus();
-			sender = bname;
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "he always makes it sound fun?";
+			GiftCommunicator.name = "Held";
+			reply1 = "He talks about this?";
+			reply2 = "What about when I talk about it?";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			messageSendSpeed = sendSpeedBase * 6f;
+			sender = pname;
 			break;
 		case "72":
-			vidUsed = "pile driver2";
-			sender = bname;
+			GiftCommunicator.name = "sent";
+			replies = false;
+			if (replyis == 0)
+			{
+				msgContent = "that sounds weird LOL but im glad he helped me realize i liked it";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "yeah he tells me about it when im kidnapped.. honestly it's pretty interesting";
+			}
+			if (replyis == 2)
+			{
+				msgContent = "yeah, it's nice seeing you get excited about stuff like this";
+				if (love < 0f)
+				{
+					msgContent = "honestly, " + bname + " makes it sound more fun... especially for me";
+				}
+			}
+			replyis = 0;
+			sender = pname;
+			replies = false;
+			ShowNameAndTime = true;
 			break;
 		case "73":
+			msgContent = "OMG he came back, and he loved it!";
+			messageSendSpeed = sendSpeedBase * 2f;
+			replyis = 0;
+			sender = pname;
+			modifier = false;
+			break;
+		case "74":
+			msgContent = "he's gushing about how innocently I 'played' with his penis, and all the cute giggles...";
+			replyis = 0;
+			sender = pname;
+			modifier = false;
+			break;
+		case "75":
+			msgContent = "With enough practise, I'll be able to take it all in my mouth!";
+			replyis = 0;
+			sender = pname;
+			break;
+		case "76":
 			ShowNameAndTime = true;
-			if (love >= 1f)
+			msgContent = "omg WAIT " + mname;
+			messageSendSpeed = sendSpeedBase * 2f;
+			replyis = 0;
+			sender = pname;
+			break;
+		case "77":
+			msgContent = bname + " wants to teach me SEX TOO! He'll even let me show you over the phone";
+			replyis = 0;
+			sender = pname;
+			break;
+		case "78":
+			senderInbox = senderInboxOptions.Peach;
+			if (love > 0f)
 			{
-				msgContent = "Hey, I've gotten kind of used to it here, so there's no hurry to save me. I'll talk to you another day!";
+				msgContent = "WE'RE SO LUCKYY ;_; this is gonna be SO great! We're going learn about sex from Bowser";
 			}
-			if (love < 1f)
+			if (love <= 0f)
 			{
-				msgContent = "srry i think im gonna turn my phone off. he wants to go again... byee";
+				msgContent = "I'M SO LUCKYY ;_; this is gonna be SO great! I'm about to have the greatest sex life ever!";
+			}
+			reply1 = "This is breaking my heart";
+			reply2 = "This is insane";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			messageSendSpeed = sendSpeedBase * 6f;
+			sender = pname;
+			break;
+		case "79":
+			GiftCommunicator.name = "sent";
+			replies = false;
+			if (replyis == 0)
+			{
+				msgContent = "isn't this amazing?? i'm gonna be trained by a literal expert o_o";
+			}
+			if (replyis == 1)
+			{
+				msgContent = "oh what?? " + mname + " what's wrong?? i thought you'd love seeing this";
+				if (love <= 0f)
+				{
+					modifier = true;
+				}
+			}
+			if (replyis == 2)
+			{
+				if (love > 0f)
+				{
+					msgContent = "I know!! How lucky are we to learn from him!!";
+				}
+				if (love <= 0f)
+				{
+					msgContent = "I know!! How lucky is this!!";
+					modifier = true;
+				}
+			}
+			sender = pname;
+			replies = false;
+			break;
+		case "80":
+			msgContent = "Is this the best valentines day or what!!!";
+			if (replyis == 1)
+			{
+				msgContent = "please dont feel bad!! Remember you'll get to watch and learn too. Plus " + bname + " says I can't get pregnant from a " + mobname + ". its totally safe!";
+				if (love <= 0f)
+				{
+					msgContent = "please dont feel bad!! Plus " + bname + " says I can't get pregnant from a " + mobname + ". its totally safe!";
+				}
+			}
+			if (replyis == 2)
+			{
+				if (love > 0f)
+				{
+					msgContent = "he's going to show me basically everything to do with sex!! im gonna be like a sex EXPERT by the time you get here :))";
+				}
+				if (love <= 0f)
+				{
+					msgContent = "he's going to show me basically everything to do with sex!! im gonna be like a sex EXPERT after this :))";
+				}
+			}
+			break;
+		case "81":
+			if (replyis == 0)
+			{
+				msgContent = "Hello? Get excited babe!! this is good!!";
+			}
+			if (replyis == 1)
+			{
+				if (love > 0f)
+				{
+					msgContent = "Besides, im here in his castle and everything, so i think now's the perfect time to learn. Who knows, you might enjoy having sex too";
+				}
+				if (love <= 0f)
+				{
+					msgContent = "Besides, im here in his castle and everything, so i think now's the perfect time to learn. And who better to learn with than him";
+				}
+			}
+			if (replyis == 2)
+			{
+				if (love > 0f)
+				{
+					msgContent = "You are excited, arent you?";
+				}
+				if (love <= 0f)
+				{
+					msgContent = "You are excited, arent you?";
+				}
+			}
+			break;
+		case "82":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "is everything ok?";
+			if (replyis == 1)
+			{
+				msgContent = "So you'll be ok wont you? ";
+				modifier = true;
+			}
+			if (replyis == 2)
+			{
+				if (love > 0f)
+				{
+					msgContent = "Hello?";
+				}
+				if (love <= 0f)
+				{
+					msgContent = "You've always wanted me to be open to sex, haven't you???";
+				}
+				modifier = true;
+			}
+			GiftCommunicator.name = "Held";
+			reply1 = "I wanted to be your first";
+			if (love > -1f)
+			{
+				reply2 = "He's tricking you to hurt me";
+				modifier = true;
+			}
+			if (love < 0f)
+			{
+				reply2 = "He's obviously tricking you!";
+			}
+			replyis = 0;
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			messageSendSpeed = sendSpeedBase * 6f;
+			sender = pname;
+			break;
+		case "83":
+			senderInbox = senderInboxOptions.Peach;
+			GiftCommunicator.name = "sent";
+			if (love > -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "Listen I hope you're all right... I know this is a bit awkward but it's gonna be soo good' I promise. Like if you could hear the things he's telling me right now you'd understand. He truly wants to help me. You just need to trust in this <3";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "aww " + mname + ". That's really sweet... <3 But " + bname + "'s being SO generous right now";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "Wait really?";
+				}
+			}
+			if (love <= -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "Ok... just ignore me then.";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "Hmm... Did you really...";
+				}
+				if (replyis == 2)
+				{
+					msgContent = mname.ToString();
+				}
+			}
+			replies = false;
+			sender = pname;
+			break;
+		case "84":
+			replies = false;
+			if (love > -1f && replyis == 2)
+			{
+				senderInbox = senderInboxOptions.Peach;
+				PurityMinus();
+				msgContent = "Omg you're right ;_; That makes so much sense";
+				replies = false;
+				sender = pname;
+			}
+			else
+			{
+				senderInbox = senderInboxOptions.Bowser;
+				sender = bname;
+				vidUsed = "front hj";
+			}
+			break;
+		case "85":
+			senderInbox = senderInboxOptions.Peach;
+			replies = false;
+			if (love > -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "I know I've never been that excited about sex before, but since talking with him tonight, I'm feeling REALLY into it. He's told me about things I never even knew were possible. Like have you heard an ''orgasm''?? It sounds like falling in love all over again! Maybe better...";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "I know this is a bit awkward but it's gonna be soo good, I promise. Like if you could hear the things he's telling me right now you'd understand. He truly wants to help me. You just need to trust in this <3";
+				}
+				if (replyis == 2)
+				{
+					PurityMinus();
+					msgContent = "I'M SOO DUMB of course this whole thing was a trick!! I'm getting out of here right now!!";
+				}
+				replies = false;
+			}
+			if (love <= -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "I'm actually trying to do something GOOD for our relationship, something that you've ALWAYS wanted me to learn for you, and now you just dont even wanna respond?";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "Cause me and " + bname + " feel like you just wanted to be the first to attain me. So you could feel like a winner. ";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "Youre treating me like I'm so naive. ";
+				}
+			}
+			break;
+		case "86":
+			senderInbox = senderInboxOptions.Peach;
+			if (love > -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "I learned girls can have orgasms too. And when we do, we feel this icy fire pulsing through our WHOLE bodies. Our mind goes NUMB and we feel nothing but pleasure... And you NEVER forget it. It's life changing <3 ";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "He's opened my eyes to how good sex can be, and I'm SO excited. I want to experience it all. But I know it's always awkward the first time. I just don't know enough about this stuff, and I don't want it to be awkward. ";
+				}
+				if (replyis == 2)
+				{
+					PurityMinus();
+					msgContent = "oh my god " + mname + " I tried to leave just then and he chained me up Q_Q I'm so sorry";
+					StoryPath = 2;
+					nextmsg = 0;
+					sender = pname;
+				}
+			}
+			if (love <= -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "You know, I've always felt that the key to a good relationship is communication. especially a sexual relationship. So maybe that's why I've never felt comfortable having sex with you.";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "But i'm not an object to be attained. I'm a full autonomous person.";
+					LoveMinus();
+				}
+				if (replyis == 2)
+				{
+					msgContent = "I feel like this whole time you've been worrying about me and " + bname + ", like I don't know how to judge someone for myself. I don't need you to protect me from every little thing. It's like our whole relationship revolves around you saving me. It's too much.";
+				}
 			}
 			sender = pname;
 			break;
-		case "74":
+		case "87":
+			senderInbox = senderInboxOptions.Bowser;
+			vidUsed = "tit fuck";
+			sender = bname;
+			break;
+		case "88":
+			senderInbox = senderInboxOptions.Peach;
+			dtbs.scenario = "about to fuck";
+			if (love > -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "It feels like a light has been turned on inside me, and I want to experience all of this. But I know it's always awkward the first time. I just don't know enough about this stuff, and I don't want to ruin things for some-one else.";
+				}
+				if (replyis == 1)
+				{
+					msgContent = "Besides... he's being really kind by offering this to us. I can't just turn someone down like that :( And I know it hurts now but imagine how sad " + bname + " would feel if I turned him down :(";
+				}
+				_ = replyis;
+				_ = 2;
+			}
+			if (love <= -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "But that's fine. If you wanna just ignore me then be my guest. At least " + bname + " listens to me.";
+					LoveMinus();
+				}
+				if (replyis == 1)
+				{
+					msgContent = "I can make my own decisions without a man choosing for me. And " + bname + " agrees.";
+				}
+				if (replyis == 2)
+				{
+					msgContent = "Just because you met me on a rescue, when I needed your help, doesn't mean I'm gonna always be a helpless damsel for you to defend.  And now that I'm actually getting along with " + bname + ", and I finally don't need a hero, you can't handle it?";
+					LoveMinus();
+				}
+			}
+			break;
+		case "89":
+			msgContent = "Anyway. I'm gonna do this really quick";
+			if (love > -1f)
+			{
+				if (replyis == 0)
+				{
+					msgContent = "And this will give me a massive confidence boost, knowing how to do all these things. That'll help me lead my kingdom";
+				}
+				msgContent = "I need to do this. And I'm sure you of all people understand. So wish me luck ok! And please don't be mad. I'll be online with you the whole time.";
+			}
+			if (love <= -1f)
+			{
+				msgContent = "Anyway You'll be fine. Me fucking " + bname + "wont be the end of the world. besides, it'll give me such a confidence boost, and probably a lot of pleasure";
+			}
+			sender = pname;
+			break;
+		case "90":
+			senderInbox = senderInboxOptions.Peach;
+			if (love >= -1f)
+			{
+				msgContent = "It's time to start now... Bye <3";
+			}
+			if (love <= -2f)
+			{
+				msgContent = "Oh, time to start now. Wish me luck!!";
+			}
+			GiftCommunicator.name = "Held";
+			reply1 = "I love you...";
+			reply2 = "We were meant to do this together";
+			sender = pname;
+			replies = true;
+			replyReady = true;
+			replybar.canreply = true;
+			replyis = 0;
+			sender = pname;
+			replyis = 0;
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 6f;
+			break;
+		case "92":
+			GiftCommunicator.name = "sent";
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "the ''before'' photo. lol!";
+			sender = pname;
+			replies = false;
+			break;
+		case "91":
+			vidContent = "your last pic of me as a virgin :3";
+			vidUsed = "peach and bowser2";
+			replies = false;
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
+			break;
+		case "93":
+			vidUsed = "thigh job 1";
+			vidContent = "He's just teasing me for now... those spikes look so scary, but they aren't sharp...";
+			sender = pname;
+			replies = false;
+			break;
+		case "94":
+			vidContent = "There's so many fun things we can do without sticking it in me...";
+			messageSendSpeed = sendSpeedBase * 2f;
+			vidUsed = "footjob1";
+			sender = pname;
+			break;
+		case "95":
+			msgContent = "ahhh this is actually kinda nice! get excited!";
+			sender = pname;
+			break;
+		case "96":
+			vidContent = "yeahhh i toottallly see why you wanted this now x3";
+			vidUsed = "Fucking nearly joy";
+			sender = pname;
+			break;
+		case "97":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "this is so funny! i cant believe im doing this with " + bname + " of all people. Like, he's so much bigger than me, I'm practically his toy!";
+			messageSendSpeed = sendSpeedBase * 2f;
+			sender = pname;
+			break;
+		case "98":
+			senderInbox = senderInboxOptions.Bowser;
+			Bowserstories.Add("missionary 1");
+			Bowserstorycontent.Add("She looks so cute like this... ");
+			BowserstoryTime.Add(clock.bgclock);
+			vidUsed = "crouched Rub";
+			sender = bname;
+			break;
+		case "99":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = mname + ". He put it in o_o";
+			sender = pname;
+			break;
+		case "100":
+			senderInbox = senderInboxOptions.Bowser;
+			vidUsed = "front pop cherry";
+			vidContent = "Thought you might like to see the moment";
+			sender = bname;
+			break;
+		case "101":
+			senderInbox = senderInboxOptions.Peach;
+			vidContent = mname + " this feels amazing!! we have to try this!!";
+			vidUsed = "from behind";
+			messageSendSpeed = sendSpeedBase * 4f;
+			sender = pname;
+			break;
+		case "102":
+			Bowserstories.Add("peach riding grinding joy");
+			Bowserstorycontent.Add("She confessed her love to me");
+			messageSendSpeed = sendSpeedBase * 2f;
+			BowserstoryTime.Add(clock.bgclock);
+			dtbs.scenario = "fucking";
+			vidContent = " Fuck, it feels so good when I rub my clit";
+			vidUsed = "fuck on bed side";
+			vidUsed = "leaning sex joy";
+			sender = pname;
+			break;
+		case "103":
+			msgContent = mname + ", he's gonna make me cum";
+			sender = pname;
+			break;
+		case "104":
+			msgContent = "I came... and I think that caused him to cum inside me... ";
+			sender = pname;
+			break;
+		case "105":
+			vidContent = "there's so much it's leaking out...";
+			vidUsed = "creampie 1";
+			messageSendSpeed = sendSpeedBase * 4f;
+			PurityMinus();
+			sender = pname;
+			break;
+		case "106":
+			msgContent = "thankfully, he can't get me pregnant";
+			if (love > -1f)
+			{
+				msgContent = "It's a shame I can't get pregnant from him...";
+			}
+			sender = pname;
+			break;
+		case "107":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "We're still going at it";
+			sender = pname;
+			break;
+		case "108":
+			sender = pname;
+			vidUsed = "crouched Penetrate Thrust";
+			break;
+		case "109":
+			vidUsed = "peach riding  joy";
+			vidContent = "he's loves looking at my body... and I love being on top";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
+			Bowserstories.Add("Fucking in Peachs Castle");
+			messageSendSpeed = sendSpeedBase * 2f;
+			BowserstoryTime.Add(clock.bgclock);
+			break;
+		case "110":
+			vidUsed = "reverse cowgirl";
+			msgContent = "he is madly in love with me... it feels nice to have a bit of power over him...";
+			break;
+		case "111":
+			msgContent = "fuckkk sex is SO. GOOD. wow ";
+			sender = pname;
+			break;
+		case "112":
+			senderInbox = senderInboxOptions.Bowser;
+			msgContent = "Word of advice...";
+			sender = bname;
+			break;
+		case "113":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "im so glad im trying it ;_; this is like life changuing rn";
+			sender = pname;
+			break;
+		case "114":
+			senderInbox = senderInboxOptions.Bowser;
+			vidContent = "She orgasms REALLY easily from this!";
+			vidUsed = "New Fingering";
+			sender = bname;
+			break;
+		case "115":
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 20) + "1" + PlayerPrefs.GetString("Unlock").Substring(21));
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "Im losing my MIND OMGG";
+			sender = pname;
+			ShowNameAndTime = true;
+			break;
+		case "116":
+			vidUsed = "dick in fg3";
+			msgContent = "THIS IS ECSTASY";
+			sender = pname;
+			break;
+		case "117":
+			vidContent = "YESSS " + bname + " OMGOMG OMG";
+			vidUsed = "clap ass 1";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "118":
+			msgContent = "MY WHOLEE BODY JUST UGHHHH";
+			sender = pname;
+			break;
+		case "119":
+			senderInbox = senderInboxOptions.Peach;
+			vidUsed = "date3";
+			vidContent = "The day I realized I loved you.";
+			setMessageTime = "03:32";
+			setElapsed = 11000;
+			sender = pname;
+			break;
+		case "120":
+			vidUsed = "date4";
+			vidContent = "You're everything I've been searching for.";
+			setMessageTime = "03:34";
+			setElapsed = 11000;
+			break;
+		case "121":
+			msgContent = "HE'S FUCKING MEE";
+			setMessageTime = "";
+			setElapsed = 0;
+			sender = pname;
+			break;
+		case "122":
+			vidContent = "MY WHOLE HEART FEELS FUCKING ELECTRICC!!";
+			vidUsed = "side-view fuck";
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 11) + "1" + PlayerPrefs.GetString("Unlock").Substring(12));
+			sender = pname;
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "123":
+			PlayableAsset = PlayableAssetList[6];
+			isTimeLineAnim = true;
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 18) + "1" + PlayerPrefs.GetString("Unlock").Substring(19));
+			sender = pname;
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "124":
+			msgContent = (mname + mnamelastletter + mnamelastletter + mnamelastletter).ToString();
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 2f;
+			break;
+		case "125":
+			senderInbox = senderInboxOptions.Peach;
+			PlayableAsset = PlayableAssetList[0];
+			isTimeLineAnim = true;
+			messageSendSpeed = sendSpeedBase * 10f;
+			sender = pname;
+			break;
+		case "126":
+			senderInbox = senderInboxOptions.Peach;
+			PlayableAsset = PlayableAssetList[2];
+			isTimeLineAnim = true;
+			messageSendSpeed = sendSpeedBase * 10f;
+			sender = pname;
+			break;
+		case "127":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "OMG I just came soo hard...";
+			messageSendSpeed = sendSpeedBase * 2f;
+			sender = pname;
+			isTimeLineAnim = false;
+			break;
+		case "128":
+			senderInbox = senderInboxOptions.Peach;
+			PlayableAsset = PlayableAssetList[3];
+			messageSendSpeed = sendSpeedBase * 10f;
+			isTimeLineAnim = true;
+			sender = pname;
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 18) + "1" + PlayerPrefs.GetString("Unlock").Substring(19));
+			break;
+		case "129":
+			senderInbox = senderInboxOptions.Peach;
+			ShowNameAndTime = true;
+			msgContent = "Omg... Bowser said I was really good, and now everybody wants to try me";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 6f;
+			break;
+		case "130":
+			senderInbox = senderInboxOptions.Peach;
+			vidUsed = "pinup 1";
+			vidContent = "Dawww... they look so cute...";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 3f;
+			break;
+		case "131":
+			senderInbox = senderInboxOptions.Bowser;
+			PlayableAsset = PlayableAssetList[5];
+			isTimeLineAnim = true;
+			sender = bname;
+			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 17) + "1" + PlayerPrefs.GetString("Unlock").Substring(18));
+			break;
+		case "132":
+			senderInbox = senderInboxOptions.Peach;
+			msgContent = "that was SO good omg...";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "133":
+			msgContent = "im finally not a virgin anymore :o  :))";
+			sender = pname;
+			break;
+		case "134":
+			msgContent = "hehe OMG and I let " + bname + " take mine... " + bname + " of all people... err, koopas";
+			sender = pname;
+			break;
+		case "135":
+			msgContent = "oh whoops it finally sent those old messages from this morning.";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "136":
+			msgContent = "yeah... funny how they sent while I was getting pounded by him";
+			if (love < -2f)
+			{
+				msgContent = "yeah... disregard those";
+			}
+			sender = pname;
+			break;
+		case "137":
+			msgContent = "sorry you weren't able to make it here tonight";
+			if (love < -2f)
+			{
+				msgContent = " if you do get here im gonna just be with him ok?";
+			}
+			sender = pname;
+			break;
+		case "138":
+			msgContent = "he'll drop me off at my castle tommorow, okay";
+			if (love < -2f)
+			{
+				msgContent = " because... I quite like fucking him...";
+			}
+			sender = pname;
+			break;
+		case "139":
+			msgContent = "hello?";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "140":
+			msgContent = "sorry about our plansss";
+			sender = pname;
+			break;
+		case "141":
+			msgContent = "we might go fuck a bit more. bye " + mname + "!!";
+			sender = pname;
+			break;
+		case "142":
+			msgContent = "hope youre ok";
+			sender = pname;
+			messageSendSpeed = sendSpeedBase * 4f;
+			break;
+		case "143":
+			msgContent = "-Peach is offline-";
+			sender = "Notification";
+			ShowNameAndTime = true;
+			break;
+		case "144":
 			ShowNameAndTime = true;
 			msgContent = "That's it for now. Consider supporting me for more like this.";
+			StoryPath = 5;
+			nextmsg = 0;
 			sender = "DryboneX";
 			break;
-		case "75":
+		case "145":
+			StoryPath = 5;
+			nextmsg = 0;
 			msgContent = " ";
 			break;
 		}
@@ -6065,43 +7144,183 @@ public class SnapchatAlternate : MonoBehaviour
 		}
 	}
 
+	public void BadEndingPath()
+	{
+		string text = nextMsgName;
+		if (text == null)
+		{
+			return;
+		}
+		switch (text)
+		{
+		case "9":
+			break;
+		case "0":
+			senderInbox = senderInboxOptions.Peach;
+			sender = pname;
+			msgContent = "Hey... " + mname + "...";
+			break;
+		case "1":
+			msgContent = "I don't know how to say this...";
+			sender = pname;
+			break;
+		case "2":
+			msgContent = "Look, I want to have a proper relationship with " + bname;
+			break;
+		case "3":
+			if (love == -5f)
+			{
+				msgContent = "Tonight's shown me your true colours, and how much more he cares about me than you";
+			}
+			else if (love < -2f)
+			{
+				msgContent = "Tonight's shown me who I really am. A slut. Bowser loves that about me... but you don't want that, do you?";
+			}
+			else
+			{
+				msgContent = "I've felt a spark with him that I've NEVER felt before";
+			}
+			break;
+		case "4":
+			if (love == -5f)
+			{
+				msgContent = "He's happy for me to be me. For me to be free! He's okay with me letting loose, and having fun. You aren't. You want to control me.";
+			}
+			else if (love < -2f)
+			{
+				msgContent = "And you deserve better, some-one who will stay loyal to you. Because I couldn't. I couldn't live up to the standards of being a princess.";
+			}
+			else
+			{
+				msgContent = "And it's not that I hate you, or anything... I hate having to break up with you on valentines day of all days... but I NEED him!";
+			}
+			break;
+		case "5":
+			if (love == -5f)
+			{
+				msgContent = "All you want is for me to be your perfect little princess, who obeys your every beck and call. I don't want to imagine what it would be like in the bedroom with you";
+			}
+			else if (love < -2f)
+			{
+				msgContent = "I couldn't even live up to the standards of being a good girlfriend for you.";
+			}
+			else
+			{
+				msgContent = "We'll still be best friends, okay. " + bname + "'s more than happy for us to still hang out, and ";
+			}
+			break;
+		case "6":
+			if (love == -5f)
+			{
+				msgContent = "Speaking of which... FUCK is " + bname + "awesome at sex! He makes sure I'm okay during all of the rough parts, he caresses and worships my body";
+				break;
+			}
+			if (love < -2f)
+			{
+				msgContent = "And I'm dumping you on valentines day of all things... You should find some-one else... some-one better...";
+				break;
+			}
+			msgContent = "i'll let you in on a little secret, " + mname + "... Rosalina has a crush on you. Like, a massive one. Bigger than " + bname + "'s penis!";
+			break;
+		case "7":
+			if (love == -5f)
+			{
+				msgContent = "And his cock is so HUGE! Like, you wouldn't be able to pleasure me with that small prick of your's when his has kissed my womb. But the spikes are the best. Like I was scared at first but the orgasms they give me are mind-breaking";
+			}
+			else if (love < -2f)
+			{
+				msgContent = "Some-one who doesn't want to be " + bname + "'s personal porn-star";
+			}
+			else
+			{
+				msgContent = "Speaking of which, you've been enjoying the videos me and " + bname + " made, haven't you?";
+			}
+			break;
+		case "8":
+			if (love == -5f)
+			{
+				msgContent = "Why don't I show you why you will never be better than him. ";
+			}
+			else if (love < -2f)
+			{
+				msgContent = "Speaking of which, here's some stuff for your wank-bank. Consider it an early preview of what I will show the world";
+			}
+			else
+			{
+				msgContent = "If you want, I'll show you some things I'm going to let him do every day!";
+			}
+			break;
+		}
+	}
+
 	public void VibratorSidePath()
 	{
 		msgContent = "";
 		vidContent = "";
 		vidUsed = "";
-		switch (nextMsgName)
+		string text = nextMsgName;
+		if (text != null)
 		{
-		case "1":
-			senderInbox = senderInboxOptions.Lakitu;
-			LakituContact.SetActive(value: true);
-			ShowNameAndTime = true;
-			msgContent = "You are NOT gonna believe this!";
-			sender = "Lakitu";
-			break;
-		case "2":
-			VibratorPathStarted = true;
-			msgContent = "So the princess got your present... and she isn't waiting for you to use it.";
-			sender = "Lakitu";
-			break;
-		case "3":
-			vidUsed = "vibrator1";
-			sender = "Lakitu";
-			break;
-		case "4":
-			msgContent = bname + " is enjoying the show, man. So am I!";
-			sender = "Lakitu";
-			break;
-		case "5":
-			vidUsed = "vibrator2";
-			sender = "Lakitu";
-			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 19) + "1" + PlayerPrefs.GetString("Unlock").Substring(20));
-			break;
-		case "6":
-			VibratorPathComplete = true;
-			MessageSendsNext = false;
-			msgContent = " ";
-			break;
+			switch (text)
+			{
+			case "1":
+				senderInbox = senderInboxOptions.Peach;
+				LakituContact.SetActive(value: true);
+				ShowNameAndTime = true;
+				msgContent = "Oh, How does this work?";
+				sender = "Peach";
+				break;
+			case "2":
+				VibratorPathStarted = true;
+				msgContent = "Oh my, it vibrates...";
+				sender = "Peach";
+				break;
+			case "3":
+				msgContent = "Mario, where was I meant to put it?";
+				sender = "Peach";
+				break;
+			case "4":
+				msgContent = "Will that feel good?";
+				sender = "Peach";
+				break;
+			case "5":
+				senderInbox = senderInboxOptions.Peach;
+				msgContent = "Oh my, " + mname + "I'm going to cherish this gift";
+				sender = "Peach";
+				break;
+			case "6":
+				vidUsed = "vibrator tease clothed";
+				vidContent = "Here, Look";
+				sender = "Peach";
+				break;
+			case "7":
+				vidUsed = "vibrator side";
+				sender = "Peach";
+				break;
+			case "8":
+				msgContent = "I wonder what it feels like inside me";
+				sender = "Peach";
+				break;
+			case "10":
+				vidUsed = "vibrator closeup";
+				sender = "Peach";
+				break;
+			case "11":
+				senderInbox = senderInboxOptions.Peach;
+				vidUsed = "vibrator new 1";
+				sender = "Peach";
+				vidContent = "It feels so good inside me... I wonder...";
+				break;
+			case "12":
+				vidUsed = "vibrator new anal";
+				sender = "Peach";
+				PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 19) + "1" + PlayerPrefs.GetString("Unlock").Substring(20));
+				break;
+			case "13":
+				VibratorPathComplete = true;
+				msgContent = " ";
+				break;
+			}
 		}
 	}
 
@@ -6110,39 +7329,73 @@ public class SnapchatAlternate : MonoBehaviour
 		msgContent = "";
 		vidContent = "";
 		vidUsed = "";
-		switch (nextMsgName)
+		string text = nextMsgName;
+		if (text != null)
 		{
-		case "1":
-			senderInbox = senderInboxOptions.Lakitu;
-			LakituContact.SetActive(value: true);
-			ShowNameAndTime = true;
-			msgContent = "Ha, she just broke out the double cherry";
-			sender = "Lakitu";
-			break;
-		case "2":
-			CherryPathStarted = true;
-			msgContent = "This is gonna be fun";
-			sender = "Lakitu";
-			break;
-		case "3":
-			vidUsed = "vibrator1";
-			vidContent = "I think she loves herself as much as she loves Bowser!";
-			sender = "Lakitu";
-			break;
-		case "4":
-			msgContent = "Now they've turned their attention on " + bname + "!";
-			sender = "Lakitu";
-			break;
-		case "5":
-			vidUsed = "vibrator2";
-			sender = "Lakitu";
-			PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 19) + "1" + PlayerPrefs.GetString("Unlock").Substring(20));
-			break;
-		case "6":
-			CherryPathComplete = true;
-			MessageSendsNext = false;
-			msgContent = " ";
-			break;
+			switch (text)
+			{
+			case "1":
+				senderInbox = senderInboxOptions.Peach;
+				LakituContact.SetActive(value: true);
+				ShowNameAndTime = true;
+				msgContent = "Oh, Mario, a double Cherry! I wonder what it would feel like...";
+				sender = "Peach";
+				break;
+			case "2":
+				CherryPathStarted = true;
+				msgContent = "Oh, I can feel my touch  on her, on me... If that makes sense";
+				sender = "Peach";
+				break;
+			case "3":
+				vidUsed = "Double Cherry Make Out";
+				vidContent = "Like if I touch her clit, I feel my clit getting touched as well";
+				sender = "Peach";
+				break;
+			case "4":
+				vidContent = "I'm getting twice the pleasure from this";
+				vidUsed = "Double Cherry Scissor";
+				sender = "Peach";
+				break;
+			case "5":
+				msgContent = "I think Bowser wants a turn";
+				sender = "Peach";
+				break;
+			case "6":
+				vidUsed = "Double Cherry TitJob Final";
+				sender = "Peach";
+				break;
+			case "7":
+				vidContent = "It's fun trying to keep in sync with... myself";
+				vidUsed = "Double Cherry ButtJob";
+				sender = "Peach";
+				break;
+			case "8":
+				msgContent = "I might get the other girls to try this...";
+				sender = "Peach";
+				break;
+			case "9":
+				msgContent = "I can't even describe this feeling, it's so strange but so good...";
+				sender = "Peach";
+				break;
+			case "10":
+				vidContent = "I'm getting exhausted... my clone isn't";
+				vidUsed = "Double Cherry Threesome";
+				sender = "Peach";
+				PlayerPrefs.SetString("Unlock", PlayerPrefs.GetString("Unlock").Substring(0, 19) + "1" + PlayerPrefs.GetString("Unlock").Substring(20));
+				break;
+			case "11":
+				CherryPathComplete = true;
+				msgContent = " ";
+				break;
+			case "13":
+				nextMsgName = "0";
+				nextmsg = 0;
+				break;
+			case "14":
+				nextMsgName = "0";
+				nextmsg = 0;
+				break;
+			}
 		}
 	}
 

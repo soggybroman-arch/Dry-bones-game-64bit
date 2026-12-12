@@ -3679,42 +3679,42 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: a72992b6e5e319740810bc2dcb355a81, type: 2}
+      value: {fileID: 2100000, guid: 7bbaff3402c799a44b39e27bcb0f38c9, type: 2}
     attribute: script_0x74D20EA_LtJKNtJ
     path: Canvas/The Shop/coins word (2)
     classID: 114
     script: {fileID: 1453722849, guid: 67dfb1fdfb2b407222eda8e23ac8b724, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 051c58b6fcf927841a722f3d9a871ba4, type: 2}
+      value: {fileID: 21300000, guid: a4d882ff9e0885247ba23b6b8c754d49, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/The Shop/box (1)/GameObject (1)
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: 55ba2ff6455d65247b413c324b70f934, type: 2}
+      value: {fileID: 2100000, guid: 2efbb28b35c73074fb6fde47d1e5bf86, type: 2}
     attribute: script_0x74D20EA_LtJKNtJ
     path: Canvas/The Shop/shop Desc (1)
     classID: 114
     script: {fileID: 1453722849, guid: 67dfb1fdfb2b407222eda8e23ac8b724, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 5915eed6f0ddcd347887b394a20c1ace, type: 2}
+      value: {fileID: 21300000, guid: 318bfebe394303b43b79c7d971275ef2, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/The Shop/cant afford/GameObject
     classID: 114
     script: {fileID: -765806418, guid: d3e719b59ab71ba3f6b398058c866280, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 2100000, guid: 47b408413b1892d48ae63759c2198e6a, type: 2}
+      value: {fileID: 2100000, guid: 95783081c00c7c647b1192e4d74416ff, type: 2}
     attribute: script_0x74D20EA_LtJKNtJ
     path: Canvas/The Shop/HomeButton (3)
     classID: 114
     script: {fileID: 1453722849, guid: 67dfb1fdfb2b407222eda8e23ac8b724, type: 3}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: cb056420bbffeaf4496be940b308cced, type: 2}
+      value: {fileID: 21300000, guid: 9a684647b10d2b8469a00c2273ed9621, type: 2}
     attribute: script_0x7822D856_UsmorHH
     path: Canvas/The Shop/your total/GameObject
     classID: 114
@@ -4728,12 +4728,12 @@ AnimationClip:
       customType: 28
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 2100000, guid: a72992b6e5e319740810bc2dcb355a81, type: 2}
-    - {fileID: 21300000, guid: 051c58b6fcf927841a722f3d9a871ba4, type: 2}
-    - {fileID: 2100000, guid: 55ba2ff6455d65247b413c324b70f934, type: 2}
-    - {fileID: 21300000, guid: 5915eed6f0ddcd347887b394a20c1ace, type: 2}
-    - {fileID: 2100000, guid: 47b408413b1892d48ae63759c2198e6a, type: 2}
-    - {fileID: 21300000, guid: cb056420bbffeaf4496be940b308cced, type: 2}
+    - {fileID: 2100000, guid: 7bbaff3402c799a44b39e27bcb0f38c9, type: 2}
+    - {fileID: 21300000, guid: a4d882ff9e0885247ba23b6b8c754d49, type: 2}
+    - {fileID: 2100000, guid: 2efbb28b35c73074fb6fde47d1e5bf86, type: 2}
+    - {fileID: 21300000, guid: 318bfebe394303b43b79c7d971275ef2, type: 2}
+    - {fileID: 2100000, guid: 95783081c00c7c647b1192e4d74416ff, type: 2}
+    - {fileID: 21300000, guid: 9a684647b10d2b8469a00c2273ed9621, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

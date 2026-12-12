@@ -39,6 +39,8 @@ public class TitleScreenScript : MonoBehaviour
 
 	public GameObject StoryHolder;
 
+	public GameObject GalleryHolder;
+
 	public GameObject DifficultyButtonHolder;
 
 	private void Start()
@@ -49,7 +51,7 @@ public class TitleScreenScript : MonoBehaviour
 
 	private void Update()
 	{
-		DifficultyButtonHolder.SetActive(!StoryHolder.activeSelf && !GraphicsHolder.activeSelf);
+		DifficultyButtonHolder.SetActive(value: false);
 		StartLove = int.Parse(SlideLove.text);
 		StartPath = int.Parse(SlidePath.text);
 		StartPurity = int.Parse(SlidePurity.text);
@@ -82,12 +84,14 @@ public class TitleScreenScript : MonoBehaviour
 	{
 		GraphicsHolder.SetActive(!GraphicsHolder.activeInHierarchy);
 		StoryHolder.SetActive(value: false);
+		GalleryHolder.SetActive(!GraphicsHolder.activeInHierarchy);
 	}
 
 	public void ToggleStoryOptions()
 	{
 		StoryHolder.SetActive(!StoryHolder.activeInHierarchy);
 		GraphicsHolder.SetActive(value: false);
+		GalleryHolder.SetActive(!StoryHolder.activeInHierarchy);
 	}
 
 	public void ToggleDifficulty()
@@ -105,6 +109,6 @@ public class TitleScreenScript : MonoBehaviour
 
 	public void UnlockGallery()
 	{
-		PlayerPrefs.SetString("Unlock", "A11111111111111111111");
+		PlayerPrefs.SetString("Unlock", "A111111111111111111111");
 	}
 }

@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Objectivity-Black SDF Material
-  m_Shader: {fileID: 4800000, guid: 201149174b5712044a247b853ff20172, type: 3}
+  m_Shader: {fileID: 4800000, guid: f0c10082d899fa347809d94e29d156a5, type: 3}
   m_ShaderKeywords: ETC1_EXTERNAL_ALPHA UNDERLAY_ON
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
@@ -32,7 +32,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _MainTex:
-        m_Texture: {fileID: 2800000, guid: d693138d3e97f6d43b81c3bacf5e65bf, type: 3}
+        m_Texture: {fileID: 2800000, guid: 09aed1ee5bf1ac3458b5b307d99cfc1a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
       _OutlineTex:

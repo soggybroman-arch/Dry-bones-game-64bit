@@ -2294,7 +2294,7 @@ AnimationClip:
   m_PPtrCurves:
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: bd00f2af5e1c93f429c54fe970a51de2, type: 2}
+      value: {fileID: 21300000, guid: be8453cd8024d3640994ddf140981ffa, type: 2}
     attribute: m_Sprite
     path: Background
     classID: 212
@@ -2308,42 +2308,42 @@ AnimationClip:
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: d573c7ad5f5df6f4c9ec8ad89025020a, type: 2}
+      value: {fileID: 21300000, guid: 765ba328c3e8ba1478549c2f2b621eae, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Neck Mug (1)/Head Mug/mouth mug
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 3c8b126929b4e664da499d243abd734e, type: 2}
+      value: {fileID: 21300000, guid: 76cb96c5552f24a4db4159af03a53a64, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 643c017409c475747a6654af725d8daa, type: 2}
+      value: {fileID: 21300000, guid: d02315df2f5cef6468b737e906215aa9, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug L/Bicep Mug L/Forearm Mug L
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 4d04dfb362ffcd74480b22d2c6858a30, type: 2}
+      value: {fileID: 21300000, guid: 184bf41cadd1000448b87fa5e640f37e, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 30eb8ce88bdd7c6409d393c35346a1b8, type: 2}
+      value: {fileID: 21300000, guid: 5570b3dfe693e844d86557328d159a56, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ff57cb16aaebe9d4cbda120cbdcd1aef, type: 2}
+      value: {fileID: 21300000, guid: 1a4909151eb3ff148b5058087990cd75, type: 2}
     attribute: m_Sprite
     path: path_0x90470BD2_hlshqHJ
     classID: 212
@@ -2357,21 +2357,21 @@ AnimationClip:
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 2bb8c7661bf7c524eaee9859bf4bfaac, type: 2}
+      value: {fileID: 21300000, guid: 671ca9ce8a540104da434c7187849edd, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R/wrist R/wrist over
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: 20b373c1ef7bdf941b1f58a5a30c419d, type: 2}
+      value: {fileID: 21300000, guid: 24a21f46088f1644c947a36a1f273309, type: 2}
     attribute: m_Sprite
     path: Peach Holder/Hips Mug/Waist Mug/Chest Mug/Shoulder Mug R/Bicep Mug R/Forearm Mug R/Hand Mug R/wrist R
     classID: 212
     script: {fileID: 0}
   - curve:
     - time: 0
-      value: {fileID: 21300000, guid: ff57cb16aaebe9d4cbda120cbdcd1aef, type: 2}
+      value: {fileID: 21300000, guid: 1a4909151eb3ff148b5058087990cd75, type: 2}
     attribute: m_Sprite
     path: path_0x4977236B_UKvlJRN
     classID: 212
@@ -3119,18 +3119,18 @@ AnimationClip:
       customType: 25
       isPPtrCurve: 0
     pptrCurveMapping:
-    - {fileID: 21300000, guid: bd00f2af5e1c93f429c54fe970a51de2, type: 2}
+    - {fileID: 21300000, guid: be8453cd8024d3640994ddf140981ffa, type: 2}
     - {fileID: 0}
-    - {fileID: 21300000, guid: d573c7ad5f5df6f4c9ec8ad89025020a, type: 2}
-    - {fileID: 21300000, guid: 3c8b126929b4e664da499d243abd734e, type: 2}
-    - {fileID: 21300000, guid: 643c017409c475747a6654af725d8daa, type: 2}
-    - {fileID: 21300000, guid: 4d04dfb362ffcd74480b22d2c6858a30, type: 2}
-    - {fileID: 21300000, guid: 30eb8ce88bdd7c6409d393c35346a1b8, type: 2}
-    - {fileID: 21300000, guid: ff57cb16aaebe9d4cbda120cbdcd1aef, type: 2}
+    - {fileID: 21300000, guid: 765ba328c3e8ba1478549c2f2b621eae, type: 2}
+    - {fileID: 21300000, guid: 76cb96c5552f24a4db4159af03a53a64, type: 2}
+    - {fileID: 21300000, guid: d02315df2f5cef6468b737e906215aa9, type: 2}
+    - {fileID: 21300000, guid: 184bf41cadd1000448b87fa5e640f37e, type: 2}
+    - {fileID: 21300000, guid: 5570b3dfe693e844d86557328d159a56, type: 2}
+    - {fileID: 21300000, guid: 1a4909151eb3ff148b5058087990cd75, type: 2}
     - {fileID: 0}
-    - {fileID: 21300000, guid: 2bb8c7661bf7c524eaee9859bf4bfaac, type: 2}
-    - {fileID: 21300000, guid: 20b373c1ef7bdf941b1f58a5a30c419d, type: 2}
-    - {fileID: 21300000, guid: ff57cb16aaebe9d4cbda120cbdcd1aef, type: 2}
+    - {fileID: 21300000, guid: 671ca9ce8a540104da434c7187849edd, type: 2}
+    - {fileID: 21300000, guid: 24a21f46088f1644c947a36a1f273309, type: 2}
+    - {fileID: 21300000, guid: 1a4909151eb3ff148b5058087990cd75, type: 2}
   m_AnimationClipSettings:
     serializedVersion: 2
     m_AdditiveReferencePoseClip: {fileID: 0}

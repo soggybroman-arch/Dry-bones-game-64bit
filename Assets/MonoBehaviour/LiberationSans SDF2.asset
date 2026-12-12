@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: LiberationSans SDF2
   m_EditorClassIdentifier:
   hashCode: -958772127
-  material: {fileID: 2100000, guid: 630341149a84a5048934931a52222621, type: 2}
+  material: {fileID: 2100000, guid: 31ec19c0f271b804585bb76fd228e8ad, type: 2}
   materialHashCode: 1992357153
   m_Version: 1.1.0
   m_SourceFontFileGUID: e3265ab4bf004d28a9537516768c1c75
@@ -1825,7 +1825,7 @@ MonoBehaviour:
     m_GlyphIndex: 2179
     m_Scale: 1
   m_AtlasTextures:
-  - {fileID: 2800000, guid: 9c84a96387b77714f998f986d7224fc8, type: 3}
+  - {fileID: 2800000, guid: d3600fcdf7e9a56419daea35d22dbd6a, type: 3}
   m_AtlasTextureIndex: 0
   m_IsMultiAtlasTexturesEnabled: 0
   m_ClearDynamicDataOnBuild: 0
