@@ -46,6 +46,7 @@ public class PhoneExtras : MonoBehaviour
 		volume = PlayerPrefs.GetFloat("pe_volume", 1f);
 		muted = PlayerPrefs.GetInt("pe_mute", 0) == 1;
 		ApplyVolume();
+		CoinBank.CheckDailyBonus();
 		GameObject canvasGo = new GameObject("PhoneExtras Blocker");
 		canvasGo.transform.SetParent(base.transform, worldPositionStays: false);
 		Canvas canvas = canvasGo.AddComponent<Canvas>();
@@ -195,6 +196,13 @@ public class PhoneExtras : MonoBehaviour
 				open = true;
 				confirmReset = false;
 				Find();
+			}
+			GUI.color = new Color(1f, 1f, 1f, 0.8f);
+			GUI.Label(new Rect(w - 150f - right, 9f + top, 86f, 22f), "Coins: " + CoinBank.Coins);
+			if (Time.unscaledTime - CoinBank.LastGainTime < 3f)
+			{
+				GUI.color = Color.white;
+				GUI.Box(new Rect((w - 220f) * 0.5f, 40f + top, 220f, 26f), CoinBank.LastGain);
 			}
 			GUI.color = c;
 			GUI.matrix = old;

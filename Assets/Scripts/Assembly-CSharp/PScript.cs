@@ -195,11 +195,6 @@ public class PScript : MonoBehaviour
 		flipped = true;
 		rb = base.gameObject.GetComponent<Rigidbody2D>();
 		reserve = moveSpeed;
-		// Phones have no keyboard to play the coin level, so start with plenty of coins there.
-		if (Application.isMobilePlatform && coins < 9999)
-		{
-			coins = 9999;
-		}
 		coinCount = CoinCountHolder.GetComponent<TextMeshProUGUI>();
 		overall = GameObject.Find("SceneManager").GetComponent<OverallManager>();
 		marker.enabled = false;

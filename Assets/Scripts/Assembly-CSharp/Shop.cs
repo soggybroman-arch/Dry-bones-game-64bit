@@ -61,7 +61,11 @@ public class Shop : MonoBehaviour
 
 	private void Update()
 	{
-		if (PlayerPrefs.GetInt("mode") != 1 && CoinCommunicator != null)
+		if (CoinBank.Active)
+		{
+			wallet = CoinBank.Coins;
+		}
+		else if (PlayerPrefs.GetInt("mode") != 1 && CoinCommunicator != null)
 		{
 			int parsed;
 			if (int.TryParse(CoinCommunicator.name.Replace("new", ""), out parsed))
@@ -163,7 +167,14 @@ public class Shop : MonoBehaviour
 		}
 		void Buy()
 		{
-			CoinCommunicator.name = "new" + (wallet - price);
+			if (CoinBank.Active)
+			{
+				CoinBank.Coins = wallet - price;
+			}
+			else if (CoinCommunicator != null)
+			{
+				CoinCommunicator.name = "new" + (wallet - price);
+			}
 			stock[whichItem].GetComponent<Stock>().available = false;
 			stock[whichItem].GetComponent<Stock>().image = nothing;
 			stock[whichItem].GetComponent<Stock>().desc = "Sold out";

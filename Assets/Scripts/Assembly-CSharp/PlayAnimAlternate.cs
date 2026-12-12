@@ -138,6 +138,7 @@ public class PlayAnimAlternate : MonoBehaviour
 		}
 		if (!clickedyet)
 		{
+			CoinBank.Add(CoinBank.NewMessageReward, "new message");
 			SetVidTime();
 		}
 		img.sprite = opened;
