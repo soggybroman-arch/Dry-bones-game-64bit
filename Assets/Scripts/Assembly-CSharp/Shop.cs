@@ -61,16 +61,18 @@ public class Shop : MonoBehaviour
 
 	private void Update()
 	{
-		if (PlayerPrefs.GetInt("mode") != 1)
+		if (PlayerPrefs.GetInt("mode") != 1 && CoinCommunicator != null)
 		{
-			MonoBehaviour.print(CoinCommunicator.name);
-			MonoBehaviour.print(int.Parse(CoinCommunicator.name));
-			wallet = int.Parse(CoinCommunicator.name);
+			int parsed;
+			if (int.TryParse(CoinCommunicator.name.Replace("new", ""), out parsed))
+			{
+				wallet = parsed;
+			}
 		}
 		yourtotal.text = wallet.ToString();
 		if (Input.GetKeyDown(KeyCode.S))
 		{
-			if (whichItem != stock.Length)
+			if (whichItem < stock.Length - 1)
 			{
 				whichItem++;
 			}
@@ -94,7 +96,7 @@ public class Shop : MonoBehaviour
 			}
 			else
 			{
-				whichItem = stock.Length;
+				whichItem = stock.Length - 1;
 			}
 			pointer.transform.position = stock[whichItem].transform.position;
 			item.text = stock[whichItem].GetComponent<Stock>().itemName;
@@ -104,7 +106,31 @@ public class Shop : MonoBehaviour
 			cantafford.SetActive(value: false);
 			onitsway.SetActive(value: false);
 		}
-		if (Input.GetKeyDown(KeyCode.Space))
+		// Touch / mouse: tap an item to select it, tap the selected item again to buy it.
+		bool tapBuy = false;
+		if (Input.GetMouseButtonDown(0))
+		{
+			int tapped = TappedItem(Input.mousePosition);
+			if (tapped >= 0)
+			{
+				if (tapped == whichItem && !cantafford.activeSelf && !onitsway.activeSelf)
+				{
+					tapBuy = true;
+				}
+				else if (tapped != whichItem)
+				{
+					whichItem = tapped;
+					pointer.transform.position = stock[whichItem].transform.position;
+					item.text = stock[whichItem].GetComponent<Stock>().itemName;
+					desc.text = stock[whichItem].GetComponent<Stock>().desc;
+					price = stock[whichItem].GetComponent<Stock>().price;
+					pricetag.text = price.ToString();
+					cantafford.SetActive(value: false);
+					onitsway.SetActive(value: false);
+				}
+			}
+		}
+		if (Input.GetKeyDown(KeyCode.Space) || tapBuy)
 		{
 			if (!cantafford.activeSelf)
 			{
@@ -156,6 +182,32 @@ public class Shop : MonoBehaviour
 				GiftCommunicator.name = "EyeLiner";
 			}
 		}
+	}
+
+	private int TappedItem(Vector2 screenPos)
+	{
+		for (int i = 0; i < stock.Length; i++)
+		{
+			if (stock[i] == null || !stock[i].activeInHierarchy)
+			{
+				continue;
+			}
+			RectTransform rt = stock[i].transform as RectTransform;
+			if (rt != null)
+			{
+				Canvas canvas = stock[i].GetComponentInParent<Canvas>();
+				Camera cam = null;
+				if (canvas != null && canvas.renderMode != RenderMode.ScreenSpaceOverlay)
+				{
+					cam = (canvas.worldCamera != null) ? canvas.worldCamera : Camera.main;
+				}
+				if (RectTransformUtility.RectangleContainsScreenPoint(rt, screenPos, cam))
+				{
+					return i;
+				}
+			}
+		}
+		return -1;
 	}
 
 	private void CantAfford()
