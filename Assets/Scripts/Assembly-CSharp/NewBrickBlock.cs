@@ -20,6 +20,10 @@ public class NewBrickBlock : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void ShellHit()

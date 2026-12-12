@@ -123,11 +123,15 @@ public class PxMSoundManager : MonoBehaviour
 		pointsRt = pointsholderR.GetComponent<TextMeshProUGUI>();
 		addition = 1f;
 		QualitySettings.vSyncCount = 0;
-		Application.targetFrameRate = 30;
+		FrameGate.SetRate(30);
 	}
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (!RythmGame && Input.GetKeyDown(KeyCode.Space))
 		{
 			anim.SetTrigger("next");

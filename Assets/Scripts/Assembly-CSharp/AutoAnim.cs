@@ -39,6 +39,10 @@ public class AutoAnim : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (cyclerandom)
 		{
 			random = Random.Range(0, 1200);

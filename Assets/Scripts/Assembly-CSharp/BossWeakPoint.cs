@@ -14,6 +14,10 @@ public class BossWeakPoint : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		ImmuneTime -= Time.deltaTime;
 	}
 

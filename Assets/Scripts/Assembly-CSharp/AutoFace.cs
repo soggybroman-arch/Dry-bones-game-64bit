@@ -43,6 +43,10 @@ public class AutoFace : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (!sound.automouthclosed && sound.peach.isPlaying)
 		{
 			mouth.sprite = mouthsopen[herMouth];

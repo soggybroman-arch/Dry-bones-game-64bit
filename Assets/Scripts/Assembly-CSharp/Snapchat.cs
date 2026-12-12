@@ -240,7 +240,7 @@ public class Snapchat : MonoBehaviour
 		StartCoroutine(AutoSend());
 		selectorRay = GameObject.Find("RAY").GetComponent<GraphicRaycaster>();
 		QualitySettings.vSyncCount = 0;
-		Application.targetFrameRate = 30;
+		FrameGate.SetRate(30);
 		if (!InEditor)
 		{
 			sendSpeedBase = SceneManage.SendSpeed;
@@ -256,6 +256,10 @@ public class Snapchat : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (msgContent == "" && vidUsed == "" && !replies)
 		{
 			MonoBehaviour.print("NothingFound");
@@ -340,12 +344,12 @@ public class Snapchat : MonoBehaviour
 		{
 			clickPoint = screenPoint;
 		}
-		if (Input.GetMouseButtonDown(0))
+		if (FrameGate.MouseDown(0))
 		{
 			clickspot = scroller.transform.position.y;
 			clicking = true;
 		}
-		if (Input.GetMouseButtonUp(0))
+		if (FrameGate.MouseUp(0))
 		{
 			clicking = false;
 		}

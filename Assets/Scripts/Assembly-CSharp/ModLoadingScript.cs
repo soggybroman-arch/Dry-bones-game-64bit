@@ -66,6 +66,10 @@ public class ModLoadingScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if ((bool)DefaultAnimator)
 		{
 			if (DefaultAnimator.activeInHierarchy)

@@ -47,6 +47,10 @@ public class LevelInfo : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (finished)
 		{
 			ren.sprite = yellow;

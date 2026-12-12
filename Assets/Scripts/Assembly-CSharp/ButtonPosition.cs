@@ -8,5 +8,9 @@ public class ButtonPosition : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 }

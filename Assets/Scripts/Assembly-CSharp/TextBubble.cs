@@ -28,6 +28,10 @@ public class TextBubble : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (canreduce)
 		{
 			timer--;

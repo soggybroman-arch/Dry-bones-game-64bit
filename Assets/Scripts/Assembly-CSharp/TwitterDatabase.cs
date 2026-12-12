@@ -91,5 +91,9 @@ public class TwitterDatabase : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 }

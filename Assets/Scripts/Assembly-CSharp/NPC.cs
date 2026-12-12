@@ -62,6 +62,10 @@ public class NPC : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (timer > 0)
 		{
 			instant = false;

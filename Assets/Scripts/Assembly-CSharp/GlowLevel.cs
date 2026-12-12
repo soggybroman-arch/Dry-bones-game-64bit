@@ -46,6 +46,10 @@ public class GlowLevel : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		blushIntensity = herPleasure * 0.026f;
 	}
 

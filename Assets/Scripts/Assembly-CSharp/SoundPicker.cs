@@ -73,6 +73,10 @@ public class SoundPicker : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void ChooseASound(AnimationEvent animationEvent)

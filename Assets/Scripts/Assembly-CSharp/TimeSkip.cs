@@ -18,6 +18,10 @@ public class TimeSkip : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (GiftCommunicator.name == "sent" && GiftWaiting && !GiftAccepted)
 		{
 			GiftCommunicator.name = "TimeSkip";

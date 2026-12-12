@@ -191,7 +191,7 @@ public class PScript : MonoBehaviour
 	{
 		canmove = true;
 		QualitySettings.vSyncCount = 0;
-		Application.targetFrameRate = 30;
+		FrameGate.SetRate(30);
 		flipped = true;
 		rb = base.gameObject.GetComponent<Rigidbody2D>();
 		reserve = moveSpeed;
@@ -203,6 +203,10 @@ public class PScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (coins.ToString() != "")
 		{
 			if (CoinCountHolder.name.Contains("new"))

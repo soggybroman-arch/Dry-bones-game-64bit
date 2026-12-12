@@ -35,6 +35,10 @@ public class ReplyBar : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (snpcht != null && snpcht.MessageButtonsPeach.Count > 0 && snpcht.MessageButtonsPeach.Count - 1 >= -1)
 		{
 			playanim = snpcht.MessageButtonsPeach[snpcht.MessageButtonsPeach.Count - 1].GetComponent<PlayAnimAlternate>();

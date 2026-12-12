@@ -12,6 +12,10 @@ public class ScreenOptions : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (Screen.fullScreen)
 		{
 			PlayerPrefs.SetInt("windowed", 0);

@@ -83,6 +83,10 @@ public class CumMeter : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		t.localScale = new Vector3(x, y, 1f);
 		if ((Input.GetKey(KeyCode.Z) || ButtonKegel) && canKegel)
 		{

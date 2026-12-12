@@ -151,6 +151,10 @@ public class SoundBank : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void PlayGrunt1()

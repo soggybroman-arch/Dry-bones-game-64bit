@@ -27,6 +27,14 @@ public class PhoneExtras : MonoBehaviour
 
 	private static int backFrame = -1;
 
+	private static float shopBarTopPx;
+
+	private static string lastError = "";
+
+	private float playTime;
+
+	private const float ShopBarHeight = 52f;
+
 	private static bool backResult;
 
 	[RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
@@ -46,7 +54,9 @@ public class PhoneExtras : MonoBehaviour
 		volume = PlayerPrefs.GetFloat("pe_volume", 1f);
 		muted = PlayerPrefs.GetInt("pe_mute", 0) == 1;
 		ApplyVolume();
+		CoinBank.CheckTopUp();
 		CoinBank.CheckDailyBonus();
+		Application.logMessageReceived += OnLog;
 		GameObject canvasGo = new GameObject("PhoneExtras Blocker");
 		canvasGo.transform.SetParent(base.transform, worldPositionStays: false);
 		Canvas canvas = canvasGo.AddComponent<Canvas>();
@@ -65,6 +75,40 @@ public class PhoneExtras : MonoBehaviour
 		rt.offsetMax = Vector2.zero;
 		blocker = canvasGo;
 		blocker.SetActive(value: false);
+	}
+
+	private static void OnLog(string condition, string stackTrace, LogType type)
+	{
+		if (type == LogType.Exception)
+		{
+			string first = stackTrace ?? "";
+			int nl = first.IndexOf('\n');
+			if (nl > 0)
+			{
+				first = first.Substring(0, nl);
+			}
+			lastError = condition + "\n" + first;
+		}
+	}
+
+	// True when a screen position (pixels, origin bottom-left) is on the shop's Back / Buy bar.
+	public static bool OverShopBar(Vector2 screenPos)
+	{
+		return instance != null && shopBarTopPx > 0f && screenPos.y <= shopBarTopPx;
+	}
+
+	private static bool ShopOpen()
+	{
+		return Shop.Current != null && Shop.Current.isActiveAndEnabled;
+	}
+
+	private void CloseShop()
+	{
+		Find();
+		if (snap != null)
+		{
+			snap.HomeScreen();
+		}
 	}
 
 	private void ApplyVolume()
@@ -115,9 +159,24 @@ public class PhoneExtras : MonoBehaviour
 
 	private void Update()
 	{
+		FrameGate.Refresh();
 		if (Time.frameCount % 30 == 0)
 		{
 			Find();
+		}
+		// A little pocket money for time spent playing.
+		playTime += Time.unscaledDeltaTime;
+		if (playTime >= 120f)
+		{
+			playTime = 0f;
+			if (snap != null)
+			{
+				CoinBank.Add(CoinBank.PlayTimeReward, "play time");
+			}
+		}
+		if (!ShopOpen() || open)
+		{
+			shopBarTopPx = 0f;
 		}
 		if (Input.GetKeyDown(KeyCode.Escape))
 		{
@@ -168,6 +227,11 @@ public class PhoneExtras : MonoBehaviour
 			gallery.ReturnFromAnimName();
 			return true;
 		}
+		if (ShopOpen())
+		{
+			CloseShop();
+			return true;
+		}
 		if (snap != null && snap.isActiveAndEnabled && snap.ClipOpen)
 		{
 			snap.ClipOpen = false;
@@ -204,12 +268,32 @@ public class PhoneExtras : MonoBehaviour
 				GUI.color = Color.white;
 				GUI.Box(new Rect((w - 220f) * 0.5f, 40f + top, 220f, 26f), CoinBank.LastGain);
 			}
+			GUI.color = Color.white;
+			if (ShopOpen())
+			{
+				float bottom = safe.yMin / unit;
+				float by = h - bottom - ShopBarHeight;
+				shopBarTopPx = (ShopBarHeight + 6f) * unit + safe.yMin;
+				GUI.Box(new Rect(0f, by - 6f, w, ShopBarHeight + 6f + bottom), "");
+				if (GUI.Button(new Rect(8f, by, w * 0.35f, ShopBarHeight - 8f), "< Back"))
+				{
+					CloseShop();
+				}
+				Shop shop = Shop.Current;
+				string label = shop.SelectedSoldOut ? "Sold out" : ("Buy for " + shop.SelectedPrice + " coins");
+				GUI.enabled = !shop.SelectedSoldOut;
+				if (GUI.Button(new Rect(w * 0.35f + 16f, by, w - w * 0.35f - 24f, ShopBarHeight - 8f), label))
+				{
+					shop.TryBuy();
+				}
+				GUI.enabled = true;
+			}
 			GUI.color = c;
 			GUI.matrix = old;
 			return;
 		}
 		float pw = 300f;
-		float ph = VideoOpen() ? 400f : 330f;
+		float ph = (VideoOpen() ? 400f : 330f) + (lastError != "" ? 60f : 0f);
 		Rect panel = new Rect((w - pw) * 0.5f, (h - ph) * 0.5f, pw, ph);
 		GUI.Box(panel, "Menu");
 		float x = panel.x + 20f;
@@ -281,6 +365,10 @@ public class PhoneExtras : MonoBehaviour
 			y += 12f;
 		}
 		y += 48f;
+		if (lastError != "")
+		{
+			GUI.Label(new Rect(x, panel.yMax - 112f, bw, 60f), "Last error: " + lastError);
+		}
 		if (GUI.Button(new Rect(x, panel.yMax - 50f, bw, 40f), "Close"))
 		{
 			open = false;

@@ -198,6 +198,10 @@ public class PlayAnim : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	private void AddTime()

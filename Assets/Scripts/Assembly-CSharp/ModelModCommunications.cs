@@ -38,6 +38,10 @@ public class ModelModCommunications : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		MonoBehaviour.print("CheckName Char");
 		if (ModCommunicator.name.StartsWith("POV Update:"))
 		{

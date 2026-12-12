@@ -46,6 +46,10 @@ public class AudioPicker : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	private void RandomNext(AnimationEvent animationEvent)

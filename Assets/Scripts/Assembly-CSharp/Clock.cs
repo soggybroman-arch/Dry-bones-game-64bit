@@ -32,6 +32,10 @@ public class Clock : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (!homeClock)
 		{
 			if (snp.Mode == 0)

@@ -13,6 +13,10 @@ public class TextEqualsText : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		txt2.text = txt.text;
 	}
 }

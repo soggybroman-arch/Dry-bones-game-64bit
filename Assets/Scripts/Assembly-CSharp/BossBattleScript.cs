@@ -8,5 +8,9 @@ public class BossBattleScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 }

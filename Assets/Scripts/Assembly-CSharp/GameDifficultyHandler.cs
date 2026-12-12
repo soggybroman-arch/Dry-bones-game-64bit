@@ -34,5 +34,9 @@ public class GameDifficultyHandler : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 }

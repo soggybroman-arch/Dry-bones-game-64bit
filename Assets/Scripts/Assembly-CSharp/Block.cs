@@ -36,6 +36,10 @@ public class Block : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (timer < 295 && timer > 0)
 		{
 			timer -= 2;

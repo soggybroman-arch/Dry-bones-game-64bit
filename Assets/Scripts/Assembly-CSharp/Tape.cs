@@ -16,6 +16,10 @@ public class Tape : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		no = Vector3.Distance(Base.transform.position, tape.transform.position);
 	}
 }

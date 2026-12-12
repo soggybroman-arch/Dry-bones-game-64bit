@@ -76,6 +76,10 @@ public class Haircut : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	[ContextMenu("NextHaircut")]

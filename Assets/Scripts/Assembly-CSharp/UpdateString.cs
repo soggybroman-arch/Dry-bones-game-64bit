@@ -64,5 +64,9 @@ public class UpdateString : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 }

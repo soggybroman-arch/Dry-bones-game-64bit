@@ -163,6 +163,10 @@ public class PovPeachManagerCopy : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		CensorBar.SetActive(value: false);
 		herMood = emotions[mood];
 		auto.mood = mood;

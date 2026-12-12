@@ -14,6 +14,10 @@ public class duckSensor : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (no == 1)
 		{
 			ps.pressed = pressed;

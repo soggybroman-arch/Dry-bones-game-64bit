@@ -24,6 +24,10 @@ public class GiftScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (GiftCommunicator.name == "sent" && GiftWaiting && !GiftAccepted)
 		{
 			GiftCommunicator.name = GiftName;

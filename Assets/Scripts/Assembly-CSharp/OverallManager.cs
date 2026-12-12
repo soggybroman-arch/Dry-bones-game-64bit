@@ -264,7 +264,7 @@ public class OverallManager : MonoBehaviour
 		{
 			windowed = true;
 		}
-		Application.targetFrameRate = 60;
+		FrameGate.SetRate(60);
 		if (!off)
 		{
 			loadScreen.SetActive(value: false);
@@ -284,6 +284,10 @@ public class OverallManager : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (Mode == 4 && (bool)msgTxt)
 		{
 			msgTxt.transform.position = new Vector3(-0.255f, 0f, 0f);

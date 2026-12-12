@@ -78,6 +78,10 @@ public class AnimatorModCommunications : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		switch (ModCommunicator.name)
 		{
 		case "GameMode: 1":

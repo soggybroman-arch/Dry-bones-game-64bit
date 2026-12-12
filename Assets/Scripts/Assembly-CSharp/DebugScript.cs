@@ -26,6 +26,10 @@ public class DebugScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void DiagnosticActiveItems()

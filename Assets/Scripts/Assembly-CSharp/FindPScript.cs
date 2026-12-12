@@ -11,6 +11,10 @@ public class FindPScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		p = GameObject.Find("playeranim").GetComponent<PScript>();
 	}
 

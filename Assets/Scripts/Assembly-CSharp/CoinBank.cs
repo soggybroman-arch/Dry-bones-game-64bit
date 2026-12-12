@@ -5,11 +5,13 @@ using UnityEngine;
 // Coins are earned by using the in-game phone: opening new messages and a once-a-day bonus.
 public static class CoinBank
 {
-	public const int StartingCoins = 30;
+	public const int StartingCoins = 150;
 
-	public const int NewMessageReward = 10;
+	public const int NewMessageReward = 25;
 
-	public const int DailyBonus = 40;
+	public const int DailyBonus = 100;
+
+	public const int PlayTimeReward = 15;
 
 	public static string LastGain = "";
 
@@ -48,6 +50,20 @@ public static class CoinBank
 		{
 			PlayerPrefs.SetString("pe_day", today);
 			Add(DailyBonus, "daily bonus");
+		}
+	}
+
+	// One-time top-up for saves made by the earlier build, where coins were too scarce.
+	public static void CheckTopUp()
+	{
+		if (!Active || PlayerPrefs.GetInt("pe_topup5", 0) == 1)
+		{
+			return;
+		}
+		PlayerPrefs.SetInt("pe_topup5", 1);
+		if (PlayerPrefs.HasKey("pe_coins"))
+		{
+			Add(150, "welcome back");
 		}
 	}
 }

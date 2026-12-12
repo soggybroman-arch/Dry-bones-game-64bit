@@ -23,6 +23,10 @@ public class NumberAdder : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (like)
 		{
 			no = Random.Range(0, hotness);

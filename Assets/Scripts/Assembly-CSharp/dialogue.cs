@@ -33,6 +33,10 @@ public class dialogue : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (talking && timer < 2 && (Input.GetKeyDown(KeyCode.Space) || Input.GetAxis("Vertical") != 0f))
 		{
 			Next();

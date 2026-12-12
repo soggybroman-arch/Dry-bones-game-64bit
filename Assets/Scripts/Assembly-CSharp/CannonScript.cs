@@ -25,6 +25,10 @@ public class CannonScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void Bump()

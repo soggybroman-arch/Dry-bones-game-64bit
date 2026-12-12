@@ -14,6 +14,10 @@ public class QuadPos : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (Input.GetKeyDown(KeyCode.V))
 		{
 			OtherQuad.SetActive(!OtherQuad.activeSelf);

@@ -24,6 +24,10 @@ public class ChangeDialogue : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (ChangeOnBowserSnap && !Changed && DialogueCommunicator.name == "GiveBowserSnap")
 		{
 			ChangedNPC.one = NewOne;

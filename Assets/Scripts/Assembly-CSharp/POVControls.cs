@@ -16,6 +16,10 @@ public class POVControls : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (Input.GetKeyDown(KeyCode.LeftControl))
 		{
 			anim.SetBool("pow", value: true);

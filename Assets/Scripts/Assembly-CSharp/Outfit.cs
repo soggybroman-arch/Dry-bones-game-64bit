@@ -233,6 +233,10 @@ public class Outfit : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (Input.GetKeyDown(KeyCode.K) && Input.GetKeyDown(KeyCode.Y))
 		{
 			if (whatOutfit < 5)

@@ -31,6 +31,10 @@ public class SpeedChangeScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void SpeedButtonClicked()

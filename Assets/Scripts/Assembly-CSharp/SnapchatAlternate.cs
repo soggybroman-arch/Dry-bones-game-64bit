@@ -608,7 +608,7 @@ public class SnapchatAlternate : MonoBehaviour
 		inboxNo = -1;
 		selectorRay = GameObject.Find("RAY").GetComponent<GraphicRaycaster>();
 		QualitySettings.vSyncCount = 0;
-		Application.targetFrameRate = 30;
+		FrameGate.SetRate(30);
 		if ((bool)GameObject.Find("TwitterFeed") && !InEditor)
 		{
 			sendSpeedBase = SceneManage.SendSpeed;
@@ -624,6 +624,10 @@ public class SnapchatAlternate : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		StatCommunicator.name = love + "," + innocence;
 		if (BreakSendCommunicator.name == "FightingBoss" || BreakSendCommunicator.name == "Distraction")
 		{
@@ -803,12 +807,12 @@ public class SnapchatAlternate : MonoBehaviour
 			{
 				clickPoint = screenPoint;
 			}
-			if (Input.GetMouseButtonDown(0))
+			if (FrameGate.MouseDown(0))
 			{
 				clickspot = scroller.transform.position.y;
 				clicking = true;
 			}
-			if (Input.GetMouseButtonUp(0))
+			if (FrameGate.MouseUp(0))
 			{
 				clicking = false;
 			}

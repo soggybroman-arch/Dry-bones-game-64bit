@@ -12,6 +12,10 @@ public class CumShooter : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void ShootCum1()

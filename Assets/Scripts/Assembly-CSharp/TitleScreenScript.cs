@@ -51,6 +51,10 @@ public class TitleScreenScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		DifficultyButtonHolder.SetActive(value: false);
 		StartLove = int.Parse(SlideLove.text);
 		StartPath = int.Parse(SlidePath.text);

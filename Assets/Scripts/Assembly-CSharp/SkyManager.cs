@@ -21,6 +21,10 @@ public class SkyManager : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (CurrentSkyTime == SkyTime.day && SkyHolder.name == "Evening")
 		{
 			SkyAnimator.SetTrigger("evening");

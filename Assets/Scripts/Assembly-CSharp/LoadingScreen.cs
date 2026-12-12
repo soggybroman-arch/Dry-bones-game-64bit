@@ -35,6 +35,10 @@ public class LoadingScreen : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		CheckTime += Time.deltaTime;
 		if ((CheckTime > EndTime && !ModLoader.FoundAMod) || ModLoader.FinishedLoading)
 		{

@@ -17,5 +17,9 @@ public class SettingsMamagerScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 }

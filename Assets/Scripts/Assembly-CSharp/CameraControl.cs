@@ -26,6 +26,10 @@ public class CameraControl : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (handheld.transform.position.x != trnsfrm.x || handheld.transform.position.y != trnsfrm.y)
 		{
 			float num = Vector3.Distance(handheld.transform.position, trnsfrm);

@@ -10,6 +10,10 @@ public class SoundPlay : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void PovCum()

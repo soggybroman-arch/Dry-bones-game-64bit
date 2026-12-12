@@ -106,6 +106,10 @@ public class Twitter : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (timer <= timeToNextTweet * snpcht.sendSpeedBase)
 		{
 			timer += 0.1f;
@@ -123,12 +127,12 @@ public class Twitter : MonoBehaviour
 			{
 				clickPoint = screenPoint;
 			}
-			if (Input.GetMouseButtonDown(0))
+			if (FrameGate.MouseDown(0))
 			{
 				clickspot = scroller.transform.position.y;
 				clicking = true;
 			}
-			if (Input.GetMouseButtonUp(0))
+			if (FrameGate.MouseUp(0))
 			{
 				clicking = false;
 			}

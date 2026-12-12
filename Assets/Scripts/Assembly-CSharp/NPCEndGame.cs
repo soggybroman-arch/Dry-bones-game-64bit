@@ -55,6 +55,10 @@ public class NPCEndGame : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (CurrentLove != int.Parse(StatCommunicator.name.Split(char.Parse(","))[0]) || CurrentPurity != int.Parse(StatCommunicator.name.Split(char.Parse(","))[1]))
 		{
 			CurrentLove = int.Parse(StatCommunicator.name.Split(char.Parse(","))[0]);

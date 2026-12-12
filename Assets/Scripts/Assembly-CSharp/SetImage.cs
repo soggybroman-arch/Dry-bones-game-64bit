@@ -16,6 +16,10 @@ public class SetImage : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void SetBigImage()

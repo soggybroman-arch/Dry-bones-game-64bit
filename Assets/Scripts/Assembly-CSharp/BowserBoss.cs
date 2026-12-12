@@ -48,6 +48,10 @@ public class BowserBoss : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (!died)
 		{
 			if (Vector2.Distance(Player.transform.position, base.transform.position) < 3f && timer < 1)

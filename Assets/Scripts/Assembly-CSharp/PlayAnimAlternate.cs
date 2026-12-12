@@ -113,6 +113,10 @@ public class PlayAnimAlternate : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	private void AddTime()

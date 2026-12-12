@@ -32,6 +32,10 @@ public class MarioController2DScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		isGrounded = Physics2D.Linecast(base.transform.position, groundChecker.position, 1 << LayerMask.NameToLayer("Floor"));
 		if (Input.GetButtonDown("Jump") && isGrounded)
 		{

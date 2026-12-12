@@ -33,6 +33,10 @@ public class Library : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 	}
 
 	public void LoadFiles()

@@ -23,6 +23,10 @@ public class HurtBox : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		healthmeter.sprite = meters[health];
 		if (timer > 0)
 		{

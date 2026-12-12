@@ -107,6 +107,10 @@ public class GalleryScript : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		if (PreviousUnlock != PlayerPrefs.GetString("Unlock"))
 		{
 			PreviousUnlock = PlayerPrefs.GetString("Unlock");

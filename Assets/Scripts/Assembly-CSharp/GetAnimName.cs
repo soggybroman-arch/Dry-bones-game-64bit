@@ -84,6 +84,10 @@ public class GetAnimName : MonoBehaviour
 
 	private void Update()
 	{
+		if (FrameGate.Skip)
+		{
+			return;
+		}
 		anim.speed = 0f;
 		w = anim.GetCurrentAnimatorClipInfo(0).Length;
 		_ = new string[w];
