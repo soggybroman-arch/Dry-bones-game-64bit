@@ -10,7 +10,7 @@ public static class Build64Bit
 {
     // Raise this for each new build handed to the player, so the phone accepts it as an update.
     // The APK is written to Build/game-64bit-b<number>.apk, so earlier builds stay as a fallback.
-    public const int BuildNumber = 5;
+    public const int BuildNumber = 6;
 
     [MenuItem("Build/Set 64-bit Android settings")]
     public static void PreExport()
