@@ -28,6 +28,10 @@ public static class Build64Bit
     public static void BuildApk()
     {
         PreExport();
+        // AssetRipper exports LightingData as text, which Unity cannot load; remove it so builds are clean.
+        AssetDatabase.DeleteAsset("Assets/Scenes/Title Screen 2/LightingData.asset");
+        AssetDatabase.DeleteAsset("Assets/Scenes/game and phone moddable/LightingData.asset");
+        AssetDatabase.Refresh();
         var scenes = System.Array.ConvertAll(EditorBuildSettings.scenes, x => x.path);
         var report = BuildPipeline.BuildPlayer(scenes, "Build/game-64bit.apk", BuildTarget.Android, BuildOptions.None);
         Debug.Log("Build result: " + report.summary.result);
