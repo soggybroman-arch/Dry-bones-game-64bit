@@ -29,7 +29,7 @@ public class SceneManage : MonoBehaviour
 		if (StartScreen)
 		{
 			MonoBehaviour.print("AAAFA");
-			Screen.SetResolution(515, 960, fullscreen: false);
+			ScreenFit.Set(515, 960, fullscreen: false);
 			RealGame = true;
 			if (RealGame)
 			{
@@ -70,12 +70,12 @@ public class SceneManage : MonoBehaviour
 	{
 		if (PlayerPrefs.GetInt("windowed") == 0)
 		{
-			Screen.SetResolution(515, 960, fullscreen: true);
+			ScreenFit.Set(515, 960, fullscreen: true);
 			Windowed = true;
 		}
 		if (PlayerPrefs.GetInt("windowed") == 1)
 		{
-			Screen.SetResolution(515, 960, fullscreen: false);
+			ScreenFit.Set(515, 960, fullscreen: false);
 			Windowed = false;
 			Data.window = 0;
 		}
@@ -85,13 +85,13 @@ public class SceneManage : MonoBehaviour
 	{
 		if (PlayerPrefs.GetInt("windowed") == 0)
 		{
-			Screen.SetResolution(515, 960, fullscreen: true);
+			ScreenFit.Set(515, 960, fullscreen: true);
 			PlayerPrefs.SetInt("windowed", 1);
 			Windowed = true;
 		}
 		if (PlayerPrefs.GetInt("windowed") == 1)
 		{
-			Screen.SetResolution(515, 960, fullscreen: false);
+			ScreenFit.Set(515, 960, fullscreen: false);
 			PlayerPrefs.SetInt("windowed", 0);
 			Windowed = false;
 		}

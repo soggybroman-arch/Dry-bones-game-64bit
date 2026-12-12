@@ -40,24 +40,24 @@ public class ScreenOptions : MonoBehaviour
 		}
 		if (SceneManager.GetActiveScene().name == "TitleScreen 2")
 		{
-			Screen.SetResolution(640, 960, Screen.fullScreen);
+			ScreenFit.Set(640, 960, Screen.fullScreen);
 			return;
 		}
 		if (PlayerPrefs.GetInt("Mode") == 1)
 		{
-			Screen.SetResolution(510, 960, Screen.fullScreen);
+			ScreenFit.Set(510, 960, Screen.fullScreen);
 		}
 		if (PlayerPrefs.GetInt("Mode") == 2)
 		{
-			Screen.SetResolution(1280, 720, Screen.fullScreen);
+			ScreenFit.Set(1280, 720, Screen.fullScreen);
 		}
 		if (PlayerPrefs.GetInt("Mode") == 3)
 		{
-			Screen.SetResolution(510, 960, Screen.fullScreen);
+			ScreenFit.Set(510, 960, Screen.fullScreen);
 		}
 		if (PlayerPrefs.GetInt("Mode") == 4)
 		{
-			Screen.SetResolution(1280, 720, Screen.fullScreen);
+			ScreenFit.Set(1280, 720, Screen.fullScreen);
 		}
 	}
 }

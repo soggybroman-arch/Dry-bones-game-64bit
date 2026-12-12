@@ -109,7 +109,7 @@ public class OverallManager : MonoBehaviour
 			ModCommunicator.name = "GameMode: 1";
 			peachAnim.enabled = true;
 			peachAnim.runtimeAnimatorController = sextController;
-			Screen.SetResolution(510, 960, windowed);
+			ScreenFit.Set(510, 960, windowed);
 			MonoBehaviour.print("slim rez");
 			GameObject[] array = gameplayObjects;
 			for (int i = 0; i < array.Length; i++)
@@ -140,7 +140,7 @@ public class OverallManager : MonoBehaviour
 			ModCommunicator.name = "GameMode: 2";
 			peachAnim.enabled = true;
 			peachAnim.runtimeAnimatorController = sextController;
-			Screen.SetResolution(1280, 720, windowed);
+			ScreenFit.Set(1280, 720, windowed);
 			MonoBehaviour.print("wide rez");
 			GameObject[] array = povObjects;
 			for (int i = 0; i < array.Length; i++)
@@ -175,7 +175,7 @@ public class OverallManager : MonoBehaviour
 			loadScreen.SetActive(value: false);
 			peachAnim.enabled = true;
 			peachAnim.runtimeAnimatorController = povController;
-			Screen.SetResolution(510, 960, windowed);
+			ScreenFit.Set(510, 960, windowed);
 			MonoBehaviour.print("slim rez");
 			GameObject[] array = sextObjects;
 			for (int i = 0; i < array.Length; i++)
@@ -208,7 +208,7 @@ public class OverallManager : MonoBehaviour
 		{
 			MonoBehaviour.print("Mode 4");
 			ModCommunicator.name = "GameMode: 4";
-			Screen.SetResolution(1280, 720, windowed);
+			ScreenFit.Set(1280, 720, windowed);
 			GameObject[] array = gameplayObjects;
 			for (int i = 0; i < array.Length; i++)
 			{
@@ -419,7 +419,7 @@ public class OverallManager : MonoBehaviour
 		ModCommunicator = GameObject.FindWithTag("GrandMasterObject");
 		ModCommunicator.name = "GameMode: 4";
 		PlayerPrefs.SetInt("Mode", 4);
-		Screen.SetResolution(1280, 720, fullscreen: true);
+		ScreenFit.Set(1280, 720, fullscreen: true);
 		if (gameCanvas != null)
 		{
 			if ((bool)peachAnim)

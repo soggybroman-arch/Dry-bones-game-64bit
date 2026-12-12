@@ -147,7 +147,7 @@ public class AnimatorModCommunications : MonoBehaviour
 		peachAnim.Rebind();
 		peachAnim.enabled = true;
 		peachAnim.runtimeAnimatorController = sextController;
-		Screen.SetResolution(510, 960, windowed);
+		ScreenFit.Set(510, 960, windowed);
 		MonoBehaviour.print("slim rez");
 		GameObject[] array = povObjects;
 		for (int i = 0; i < array.Length; i++)
@@ -173,7 +173,7 @@ public class AnimatorModCommunications : MonoBehaviour
 	{
 		Mode = 2;
 		PlayerPrefs.SetInt("Mode", 2);
-		Screen.SetResolution(1280, 720, windowed);
+		ScreenFit.Set(1280, 720, windowed);
 		peachAnim.Play("DefaultPositions");
 		BackButton.SetActive(value: true);
 		peachAnim.Rebind();
@@ -208,7 +208,7 @@ public class AnimatorModCommunications : MonoBehaviour
 		peachAnim.Rebind();
 		peachAnim.enabled = true;
 		peachAnim.runtimeAnimatorController = povController;
-		Screen.SetResolution(510, 960, windowed);
+		ScreenFit.Set(510, 960, windowed);
 		MonoBehaviour.print("slim rez");
 		GameObject[] array = sextObjects;
 		for (int i = 0; i < array.Length; i++)
@@ -251,7 +251,7 @@ public class AnimatorModCommunications : MonoBehaviour
 		{
 			array[i].SetActive(value: true);
 		}
-		Screen.SetResolution(1280, 720, windowed);
+		ScreenFit.Set(1280, 720, windowed);
 		peachAnim.runtimeAnimatorController = sextController;
 		sextCam.rect = new Rect(-0.04f, 0f, 1f, 1f);
 		sextCanvas.position = new Vector3(43.93f, 3.62f, 0f);

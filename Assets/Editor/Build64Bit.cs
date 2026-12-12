@@ -8,6 +8,10 @@ using UnityEditor.Build;
 // Unity Build Automation: set "Pre-Export Method Name" to Build64Bit.PreExport
 public static class Build64Bit
 {
+    // Raise this for each new build handed to the player, so the phone accepts it as an update.
+    // The APK is written to Build/game-64bit-b<number>.apk, so earlier builds stay as a fallback.
+    public const int BuildNumber = 3;
+
     [MenuItem("Build/Set 64-bit Android settings")]
     public static void PreExport()
     {
@@ -19,7 +23,20 @@ public static class Build64Bit
         PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, "com.drybonex.BowserxPeachSuperstarSextingv2");
 #endif
         PlayerSettings.Android.targetArchitectures = AndroidArchitecture.ARMv7 | AndroidArchitecture.ARM64;
-        PlayerSettings.Android.bundleVersionCode = 2;
+        PlayerSettings.Android.bundleVersionCode = BuildNumber;
+        // Tall phones (Fold cover screen is about 2.45:1) and foldables that change shape while running.
+        PlayerSettings.Android.maxAspectRatio = 2.6f;
+        var all = AssetDatabase.LoadAllAssetsAtPath("ProjectSettings/ProjectSettings.asset");
+        if (all != null && all.Length > 0)
+        {
+            var so = new SerializedObject(all[0]);
+            var prop = so.FindProperty("androidResizableWindow");
+            if (prop != null)
+            {
+                prop.boolValue = true;
+                so.ApplyModifiedProperties();
+            }
+        }
         EditorUserBuildSettings.buildAppBundle = false;
         Debug.Log("64-bit Android settings applied");
     }
@@ -34,7 +51,7 @@ public static class Build64Bit
         AssetDatabase.Refresh();
         MakeTexturesUncompressed();
         var scenes = System.Array.ConvertAll(EditorBuildSettings.scenes, x => x.path);
-        var report = BuildPipeline.BuildPlayer(scenes, "Build/game-64bit.apk", BuildTarget.Android, BuildOptions.None);
+        var report = BuildPipeline.BuildPlayer(scenes, "Build/game-64bit-b" + BuildNumber + ".apk", BuildTarget.Android, BuildOptions.None);
         Debug.Log("Build result: " + report.summary.result);
         if (Application.isBatchMode) EditorApplication.Exit(report.summary.result == UnityEditor.Build.Reporting.BuildResult.Succeeded ? 0 : 1);
     }

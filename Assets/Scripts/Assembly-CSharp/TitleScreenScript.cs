@@ -46,7 +46,7 @@ public class TitleScreenScript : MonoBehaviour
 	private void Start()
 	{
 		anim.Play("Disclaimer");
-		Screen.SetResolution(640, 960, fullscreen: false);
+		ScreenFit.Set(640, 960, fullscreen: false);
 	}
 
 	private void Update()
