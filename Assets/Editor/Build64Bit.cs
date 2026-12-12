@@ -32,9 +32,36 @@ public static class Build64Bit
         AssetDatabase.DeleteAsset("Assets/Scenes/Title Screen 2/LightingData.asset");
         AssetDatabase.DeleteAsset("Assets/Scenes/game and phone moddable/LightingData.asset");
         AssetDatabase.Refresh();
+        MakeTexturesUncompressed();
         var scenes = System.Array.ConvertAll(EditorBuildSettings.scenes, x => x.path);
         var report = BuildPipeline.BuildPlayer(scenes, "Build/game-64bit.apk", BuildTarget.Android, BuildOptions.None);
         Debug.Log("Build result: " + report.summary.result);
         if (Application.isBatchMode) EditorApplication.Exit(report.summary.result == UnityEditor.Build.Reporting.BuildResult.Succeeded ? 0 : 1);
+    }
+
+    // The original game stored its textures uncompressed. The vector-art gradient atlases hold exact
+    // data in their pixels, so compressing them gives wrong or missing colours.
+    [MenuItem("Build/Make textures uncompressed")]
+    public static void MakeTexturesUncompressed()
+    {
+        int changed = 0;
+        AssetDatabase.StartAssetEditing();
+        try
+        {
+            foreach (var guid in AssetDatabase.FindAssets("t:Texture2D", new[] { "Assets" }))
+            {
+                var path = AssetDatabase.GUIDToAssetPath(guid);
+                var ti = AssetImporter.GetAtPath(path) as TextureImporter;
+                if (ti == null || ti.textureCompression == TextureImporterCompression.Uncompressed) continue;
+                ti.textureCompression = TextureImporterCompression.Uncompressed;
+                ti.SaveAndReimport();
+                changed++;
+            }
+        }
+        finally
+        {
+            AssetDatabase.StopAssetEditing();
+        }
+        Debug.Log("Textures set to uncompressed: " + changed);
     }
 }
