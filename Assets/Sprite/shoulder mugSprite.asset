@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoulder mugSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 225.1508026123047
+    y: 356.6546936035156
+    width: 87.84452819824219
+    height: 71.07037353515625
+  m_Offset: {x: 33.03173828125, y: 20.081817626953125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.8760247826576233, y: 0.782562255859375}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

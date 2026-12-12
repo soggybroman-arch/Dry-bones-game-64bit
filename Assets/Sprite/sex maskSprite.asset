@@ -9,14 +9,14 @@ Sprite:
   m_Name: sex maskSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 614.5999755859375
+    y: 179.57496643066406
+    width: 95.20001220703125
+    height: 222.4750213623047
+  m_Offset: {x: 1.75115966796875, y: -97.4251708984375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5183943510055542, y: 0.06208486109972}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

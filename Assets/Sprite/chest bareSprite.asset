@@ -9,14 +9,14 @@ Sprite:
   m_Name: chest bareSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 18.537948608398438
+    y: 13.999969482421875
+    width: 163.90890502929688
+    height: 176.275634765625
+  m_Offset: {x: 0.47228240966796875, y: -75.83236694335938}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5028813481330872, y: 0.0698079988360405}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

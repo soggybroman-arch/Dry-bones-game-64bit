@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser belly backSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 332.0565490722656
+    y: 620.2590942382812
+    width: 590.438720703125
+    height: 664.0151977539062
+  m_Offset: {x: 9.2386474609375, y: -198.4891357421875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5156471133232117, y: 0.2010774314403534}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

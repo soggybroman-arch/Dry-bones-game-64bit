@@ -9,14 +9,14 @@ Sprite:
   m_Name: balls1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 290.7842102050781
+    y: 629.3358764648438
+    width: 324.4450378417969
+    height: 264.76397705078125
+  m_Offset: {x: 16.4302978515625, y: 82.56170654296875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5506411790847778, y: 0.811831533908844}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

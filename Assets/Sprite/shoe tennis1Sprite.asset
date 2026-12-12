@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoe tennis1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 236.34999084472656
+    y: 653.4091186523438
+    width: 86.14225769042969
+    height: 157.67840576171875
+  m_Offset: {x: 2.043243408203125, y: 51.83172607421875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5237192511558533, y: 0.828717827796936}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

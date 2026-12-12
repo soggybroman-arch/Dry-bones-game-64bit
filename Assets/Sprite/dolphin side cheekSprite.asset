@@ -9,14 +9,14 @@ Sprite:
   m_Name: dolphin side cheekSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -3.814697265625e-06
+    y: 0.0037450790405273438
+    width: 5.891338348388672
+    height: 9.84644889831543
+  m_Offset: {x: 0.0, y: 0.0}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5, y: 0.5}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: haircut short 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 158.10008239746094
+    y: 315.3932189941406
+    width: 322.82208251953125
+    height: 319.1067810058594
+  m_Offset: {x: 9.684661865234375, y: 95.16387939453125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5299999713897705, y: 0.7982193827629089}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: goomba ballsSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 389.7022399902344
+    y: 326.3999938964844
+    width: 39.656524658203125
+    height: 33.671783447265625
+  m_Offset: {x: 0.419525146484375, y: 14.553741455078125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5105793476104736, y: 0.9322245121002197}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

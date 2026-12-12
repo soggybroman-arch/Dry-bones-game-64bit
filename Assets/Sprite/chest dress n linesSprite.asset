@@ -9,14 +9,14 @@ Sprite:
   m_Name: chest dress n linesSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 18.537961959838867
+    y: 13.999999046325684
+    width: 163.90892028808594
+    height: 176.27566528320312
+  m_Offset: {x: -0.42763519287109375, y: -108.7208251953125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: -Infinity}
+  m_Pivot: {x: 0.497391015291214, y: -0.11676592379808426}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

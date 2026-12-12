@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser eyebrow 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 454.4790954589844
+    y: 946.7713623046875
+    width: 93.54678344726562
+    height: 138.4549560546875
+  m_Offset: {x: 2.545867919921875, y: -48.44561767578125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5272150635719299, y: 0.150098517537117}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

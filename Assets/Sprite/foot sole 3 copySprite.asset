@@ -9,14 +9,14 @@ Sprite:
   m_Name: foot sole 3 copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -167.30007934570312
+    y: 283.5998840332031
+    width: 100.21746063232422
+    height: 174.90020751953125
+  m_Offset: {x: 35.150367736816406, y: 34.280426025390625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.8507410287857056, y: 0.6959999799728394}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

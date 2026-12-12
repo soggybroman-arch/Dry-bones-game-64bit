@@ -9,14 +9,14 @@ Sprite:
   m_Name: fringe messy upSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 773.751953125
+    y: 76.15042877197266
+    width: 256.4013671875
+    height: 201.54428100585938
+  m_Offset: {x: -9.91900634765625, y: -66.67701721191406}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.46131452918052673, y: 0.16916941106319427}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

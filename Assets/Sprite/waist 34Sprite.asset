@@ -9,14 +9,14 @@ Sprite:
   m_Name: waist 34Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 333.74267578125
+    y: 250.54872131347656
+    width: 154.6064453125
+    height: 89.44908142089844
+  m_Offset: {x: -4.0113525390625, y: -32.334716796875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4740545451641083, y: 0.13851237297058105}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

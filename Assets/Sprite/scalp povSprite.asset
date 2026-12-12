@@ -9,14 +9,14 @@ Sprite:
   m_Name: scalp povSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 269.04998779296875
+    y: 465.70001220703125
+    width: 276.5
+    height: 129.79010009765625
+  m_Offset: {x: -1.243255615234375, y: -86.95941162109375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: -Infinity}
+  m_Pivot: {x: 0.49550357460975647, y: -0.17000000178813934}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

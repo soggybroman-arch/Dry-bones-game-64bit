@@ -9,14 +9,14 @@ Sprite:
   m_Name: calf mug 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -9.899999618530273
+    y: 1.4461804628372192
+    width: 90.52850341796875
+    height: 170.70379638671875
+  m_Offset: {x: -1.933929443359375, y: 63.893524169921875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.47863730788230896, y: 0.8742946982383728}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

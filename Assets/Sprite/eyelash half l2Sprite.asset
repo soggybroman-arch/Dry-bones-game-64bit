@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyelash half l2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 721.7999267578125
+    y: 135.10000610351562
+    width: 71.25006103515625
+    height: 35.0
+  m_Offset: {x: -35.46697998046875, y: -17.194793701171875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.0022175691556185484, y: 0.00872011762112379}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

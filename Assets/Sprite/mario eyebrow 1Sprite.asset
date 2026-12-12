@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario eyebrow 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 1468.8431396484375
+    y: 833.6486206054688
+    width: 167.53759765625
+    height: 108.397216796875
+  m_Offset: {x: 78.4461669921875, y: -47.71282958984375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9682299494743347, y: 0.05983351916074753}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: mouth profile 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 527.468017578125
+    y: 339.0
+    width: 27.01092529296875
+    height: 45.248809814453125
+  m_Offset: {x: 0.0, y: 0.0}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5, y: 0.5}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser tail 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 153.40963745117188
+    y: 16.2000789642334
+    width: 261.37860107421875
+    height: 649.7704467773438
+  m_Offset: {x: 80.1337890625, y: 268.2909240722656}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.8065812587738037, y: 0.9129010438919067}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

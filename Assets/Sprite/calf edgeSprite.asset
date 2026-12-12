@@ -9,14 +9,14 @@ Sprite:
   m_Name: calf edgeSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 18.189746856689453
+    y: 639.4346923828125
+    width: 94.04798889160156
+    height: 260.95306396484375
+  m_Offset: {x: 7.203132629394531, y: 130.973388671875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5765900015830994, y: 1.001904010772705}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

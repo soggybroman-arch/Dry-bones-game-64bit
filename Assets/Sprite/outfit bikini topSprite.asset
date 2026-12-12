@@ -9,14 +9,14 @@ Sprite:
   m_Name: outfit bikini topSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 280.6004943847656
+    y: 241.92636108398438
+    width: 166.17449951171875
+    height: 120.41061401367188
+  m_Offset: {x: 1.957672119140625, y: -21.67388916015625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.511780858039856, y: 0.3199999928474426}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

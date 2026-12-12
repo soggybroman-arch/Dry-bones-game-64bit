@@ -9,14 +9,14 @@ Sprite:
   m_Name: fringe mid 4Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 504.31195068359375
+    y: 198.74261474609375
+    width: 162.3817138671875
+    height: 155.77508544921875
+  m_Offset: {x: -5.79931640625, y: 40.205535888671875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4642859101295471, y: 0.7580999732017517}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

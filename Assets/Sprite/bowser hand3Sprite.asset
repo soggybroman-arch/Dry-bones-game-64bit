@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser hand3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 30.2499942779541
+    y: 126.42937469482422
+    width: 435.0999755859375
+    height: 249.55413818359375
+  m_Offset: {x: -86.70234680175781, y: 103.38388061523438}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.30073004961013794, y: 0.9142743945121765}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

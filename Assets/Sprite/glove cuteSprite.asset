@@ -9,14 +9,14 @@ Sprite:
   m_Name: glove cuteSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 244.60072326660156
+    y: 391.3006591796875
+    width: 140.19898986816406
+    height: 97.3515625
+  m_Offset: {x: 63.709136962890625, y: -8.41473388671875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9544193744659424, y: 0.4135632812976837}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

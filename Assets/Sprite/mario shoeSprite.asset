@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario shoeSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 2100.937255859375
+    y: 2946.147705078125
+    width: 493.08251953125
+    height: 320.92578125
+  m_Offset: {x: -153.244140625, y: 69.365966796875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.18921194970607758, y: 0.7161432504653931}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

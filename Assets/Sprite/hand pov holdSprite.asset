@@ -9,14 +9,14 @@ Sprite:
   m_Name: hand pov holdSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 336.0999450683594
+    y: 591.538330078125
+    width: 106.7000732421875
+    height: 98.2615966796875
+  m_Offset: {x: -40.50726318359375, y: -23.951416015625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.12036324292421341, y: 0.25624850392341614}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: goomba glans 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 453.4052429199219
+    y: 115.3263168334961
+    width: 36.025787353515625
+    height: 34.976661682128906
+  m_Offset: {x: 0.0, y: -10.493003845214844}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5, y: 0.20000000298023224}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

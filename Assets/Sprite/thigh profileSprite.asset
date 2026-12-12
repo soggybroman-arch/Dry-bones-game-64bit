@@ -9,14 +9,14 @@ Sprite:
   m_Name: thigh profileSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 506.3885192871094
+    y: 656.1354370117188
+    width: 125.84146118164062
+    height: 254.4842529296875
+  m_Offset: {x: 2.28460693359375, y: 89.3831787109375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5181547999382019, y: 0.8512327671051025}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

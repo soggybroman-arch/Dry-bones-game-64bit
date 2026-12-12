@@ -9,14 +9,14 @@ Sprite:
   m_Name: earringSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 745.7158813476562
+    y: 619.2868041992188
+    width: 49.16021728515625
+    height: 49.16021728515625
+  m_Offset: {x: -0.080810546875, y: 24.40234375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49835634231567383, y: 0.9963839650154114}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

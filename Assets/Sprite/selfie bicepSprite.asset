@@ -9,14 +9,14 @@ Sprite:
   m_Name: selfie bicepSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 366.8752746582031
+    y: 1219.2451171875
+    width: 174.50326538085938
+    height: 114.0262451171875
+  m_Offset: {x: -68.08041381835938, y: 10.1407470703125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.10986154526472092, y: 0.5889340043067932}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bang mid 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 17.1545352935791
+    y: 14.109236717224121
+    width: 60.402259826660156
+    height: 176.3722381591797
+  m_Offset: {x: -10.79119873046875, y: 73.45214080810547}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.3213444650173187, y: 0.9164609313011169}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

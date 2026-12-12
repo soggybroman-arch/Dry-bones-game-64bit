@@ -9,14 +9,14 @@ Sprite:
   m_Name: barefoot 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 65.70729064941406
+    y: 27.09560775756836
+    width: 67.45277404785156
+    height: 137.126220703125
+  m_Offset: {x: 2.3290481567382812, y: 63.44575500488281}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5345284938812256, y: 0.9626814723014832}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

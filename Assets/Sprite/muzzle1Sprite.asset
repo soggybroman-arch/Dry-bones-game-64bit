@@ -9,14 +9,14 @@ Sprite:
   m_Name: muzzle1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 285.84552001953125
+    y: 915.5025634765625
+    width: 438.51409912109375
+    height: 186.847412109375
+  m_Offset: {x: 83.52645874023438, y: 23.982177734375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.69047611951828, y: 0.628351628780365}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

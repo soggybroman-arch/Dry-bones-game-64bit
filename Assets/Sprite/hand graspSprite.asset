@@ -9,14 +9,14 @@ Sprite:
   m_Name: hand graspSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 64.39999389648438
+    y: 81.44998931884766
+    width: 121.0
+    height: 84.56795501708984
+  m_Offset: {x: -51.545997619628906, y: -12.000190734863281}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.07400000095367432, y: 0.3580999970436096}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

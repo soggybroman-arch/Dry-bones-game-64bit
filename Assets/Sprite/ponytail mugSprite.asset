@@ -9,14 +9,14 @@ Sprite:
   m_Name: ponytail mugSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 238.72459411621094
+    y: 137.1237030029297
+    width: 162.49952697753906
+    height: 367.95709228515625
+  m_Offset: {x: -1.246673583984375, y: 173.9749755859375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4923282265663147, y: 0.9728132486343384}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: ponytail bun2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -41.1452522277832
+    y: -380.0268859863281
+    width: 234.0322265625
+    height: 266.1964416503906
+  m_Offset: {x: 46.498291015625, y: 67.7122802734375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.6986832618713379, y: 0.7543696165084839}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

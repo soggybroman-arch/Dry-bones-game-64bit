@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser middle finger 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 63.34999465942383
+    y: 0.005022555589675903
+    width: 216.3000030517578
+    height: 338.9949645996094
+  m_Offset: {x: -9.986679077148438, y: 157.64535522460938}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4538295269012451, y: 0.9650374054908752}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

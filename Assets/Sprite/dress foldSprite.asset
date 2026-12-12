@@ -9,14 +9,14 @@ Sprite:
   m_Name: dress foldSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 1742.5924072265625
+    y: 2425.593505859375
+    width: 459.4012451171875
+    height: 759.44970703125
+  m_Offset: {x: -55.52294921875, y: 281.277587890625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.3791405260562897, y: 0.8703703284263611}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

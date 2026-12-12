@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario leg topSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 43.381290435791016
+    y: 271.1203308105469
+    width: 314.1007995605469
+    height: 315.5062561035156
+  m_Offset: {x: 3.2995758056640625, y: -114.90255737304688}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5105048418045044, y: 0.1358153522014618}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

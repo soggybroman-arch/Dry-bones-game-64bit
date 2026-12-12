@@ -9,14 +9,14 @@ Sprite:
   m_Name: crown topSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 267.8441162109375
+    y: 350.6429443359375
+    width: 150.96212768554688
+    height: 151.9876708984375
+  m_Offset: {x: 0.85211181640625, y: -39.91363525390625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5056446194648743, y: 0.23738901317119598}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

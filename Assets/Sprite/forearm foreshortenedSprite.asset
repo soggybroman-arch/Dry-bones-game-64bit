@@ -9,14 +9,14 @@ Sprite:
   m_Name: forearm foreshortenedSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 36.25
+    y: 13.750000953674316
+    width: 62.87993621826172
+    height: 90.34883880615234
+  m_Offset: {x: 0.0417633056640625, y: 34.30936050415039}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5006641745567322, y: 0.879743218421936}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

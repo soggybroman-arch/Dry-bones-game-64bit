@@ -9,14 +9,14 @@ Sprite:
   m_Name: boob dress 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -41.99361801147461
+    y: -39.899749755859375
+    width: 81.99362182617188
+    height: 83.999755859375
+  m_Offset: {x: 0.0, y: 0.0}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5, y: 0.5}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

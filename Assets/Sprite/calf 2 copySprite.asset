@@ -9,14 +9,14 @@ Sprite:
   m_Name: calf 2 copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 300.6138916015625
+    y: -2.4620730876922607
+    width: 120.76092529296875
+    height: 324.2392272949219
+  m_Offset: {x: -14.352325439453125, y: 147.46400451660156}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.38115090131759644, y: 0.954800009727478}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

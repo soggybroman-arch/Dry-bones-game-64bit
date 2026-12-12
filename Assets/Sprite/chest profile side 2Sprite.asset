@@ -9,14 +9,14 @@ Sprite:
   m_Name: chest profile side 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 176.42315673828125
+    y: 58.79999923706055
+    width: 139.97674560546875
+    height: 146.5500030517578
+  m_Offset: {x: 5.7040252685546875, y: -64.9823226928711}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5407497882843018, y: 0.05658598989248276}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

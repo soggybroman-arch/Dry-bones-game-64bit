@@ -9,14 +9,14 @@ Sprite:
   m_Name: pussy 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 387.84014892578125
+    y: 627.5054931640625
+    width: 77.81118774414062
+    height: 107.20452880859375
+  m_Offset: {x: 3.00408935546875, y: 44.89483642578125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5386072993278503, y: 0.9187775254249573}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: head scalp shortSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 269.0500183105469
+    y: 465.6999816894531
+    width: 276.5000305175781
+    height: 153.64999389648438
+  m_Offset: {x: 0.0, y: -61.404632568359375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5, y: 0.10036018490791321}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

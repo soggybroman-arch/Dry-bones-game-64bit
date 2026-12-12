@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoulder mid 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 180.90765380859375
+    y: 422.6106262207031
+    width: 66.82293701171875
+    height: 47.08172607421875
+  m_Offset: {x: 44.862457275390625, y: 22.529296875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 1.1713628768920898, y: 0.9785149693489075}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

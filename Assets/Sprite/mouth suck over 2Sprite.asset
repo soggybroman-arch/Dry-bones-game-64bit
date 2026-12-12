@@ -9,14 +9,14 @@ Sprite:
   m_Name: mouth suck over 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 523.0576171875
+    y: 506.09619140625
+    width: 124.3392333984375
+    height: 50.44384765625
+  m_Offset: {x: -4.05340576171875, y: 20.1937255859375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.46740034222602844, y: 0.900321364402771}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

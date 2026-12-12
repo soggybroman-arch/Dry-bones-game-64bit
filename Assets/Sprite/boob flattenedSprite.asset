@@ -9,14 +9,14 @@ Sprite:
   m_Name: boob flattenedSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 952.1378173828125
+    y: 190.19998168945312
+    width: 86.5621337890625
+    height: 91.77633666992188
+  m_Offset: {x: 7.20440673828125, y: 7.1679229736328125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5832282900810242, y: 0.5781020522117615}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser bicepSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 534.6975708007812
+    y: 762.4006958007812
+    width: 230.843994140625
+    height: 368.48809814453125
+  m_Offset: {x: 5.11297607421875, y: 116.5533447265625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5221490859985352, y: 0.816301703453064}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

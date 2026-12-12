@@ -9,14 +9,14 @@ Sprite:
   m_Name: mouth sideSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -363.4165954589844
+    y: 336.1826171875
+    width: 409.0415954589844
+    height: 186.91741943359375
+  m_Offset: {x: 115.03480529785156, y: -11.571380615234375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.781230092048645, y: 0.43809354305267334}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

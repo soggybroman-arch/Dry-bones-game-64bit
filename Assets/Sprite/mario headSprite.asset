@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario headSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 2126.44482421875
+    y: 1941.8765869140625
+    width: 697.9638671875
+    height: 906.5872802734375
+  m_Offset: {x: -2.0419921875, y: -363.328857421875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49707433581352234, y: 0.09923442453145981}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

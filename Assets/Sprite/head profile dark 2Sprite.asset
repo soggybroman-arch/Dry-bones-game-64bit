@@ -9,14 +9,14 @@ Sprite:
   m_Name: head profile dark 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 934.158203125
+    y: 294.9430236816406
+    width: 233.6417236328125
+    height: 286.3166198730469
+  m_Offset: {x: -5.6868896484375, y: -125.09896850585938}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.47565957903862, y: 0.06307470053434372}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

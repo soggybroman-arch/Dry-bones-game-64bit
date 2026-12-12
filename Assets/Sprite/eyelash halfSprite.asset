@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyelash halfSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 154.85061645507812
+    y: 197.84999084472656
+    width: 46.86528015136719
+    height: 20.2415771484375
+  m_Offset: {x: -22.748916625976562, y: -10.12078857421875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: -Infinity}
+  m_Pivot: {x: 0.014589169062674046, y: -3.137017756671412e-08}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

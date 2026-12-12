@@ -9,14 +9,14 @@ Sprite:
   m_Name: selfie arm dress 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 366.8984069824219
+    y: 1194.6876220703125
+    width: 507.4522399902344
+    height: 181.853271484375
+  m_Offset: {x: -234.42892456054688, y: 21.74169921875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.03802759572863579, y: 0.619556188583374}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: dress folded 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 361.57061767578125
+    y: 337.8444519042969
+    width: 404.4793701171875
+    height: 316.1040954589844
+  m_Offset: {x: 54.45367431640625, y: 133.38189697265625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.634626567363739, y: 0.9219555854797363}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: middle finger gloveSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 119.55028533935547
+    y: 187.57742309570312
+    width: 62.249717712402344
+    height: 132.42657470703125
+  m_Offset: {x: -1.8289794921875, y: -60.084930419921875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.47061866521835327, y: 0.04627741128206253}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

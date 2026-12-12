@@ -9,14 +9,14 @@ Sprite:
   m_Name: shirt sleeveSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -193.01622009277344
+    y: 63.20446014404297
+    width: 105.81621551513672
+    height: 134.53717041015625
+  m_Offset: {x: 47.08368682861328, y: 44.860137939453125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9449572563171387, y: 0.8334406018257141}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

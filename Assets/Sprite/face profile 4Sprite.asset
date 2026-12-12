@@ -9,14 +9,14 @@ Sprite:
   m_Name: face profile 4Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 34.422000885009766
+    y: 18.800148010253906
+    width: 200.83367919921875
+    height: 260.137939453125
+  m_Offset: {x: -2.008331298828125, y: -20.81103515625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49000000953674316, y: 0.41999998688697815}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

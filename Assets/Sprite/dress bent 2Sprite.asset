@@ -9,14 +9,14 @@ Sprite:
   m_Name: dress bent 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 342.3815612792969
+    y: 366.8500671386719
+    width: 382.4684143066406
+    height: 354.0635681152344
+  m_Offset: {x: 87.29901123046875, y: 147.2843017578125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.7282516956329346, y: 0.9159825444221497}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

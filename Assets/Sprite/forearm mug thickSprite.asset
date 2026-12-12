@@ -9,14 +9,14 @@ Sprite:
   m_Name: forearm mug thickSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 200.98440551757812
+    y: 515.7505493164062
+    width: 51.624542236328125
+    height: 121.9451904296875
+  m_Offset: {x: -3.73162841796875, y: 56.030029296875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.42771589756011963, y: 0.959469199180603}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

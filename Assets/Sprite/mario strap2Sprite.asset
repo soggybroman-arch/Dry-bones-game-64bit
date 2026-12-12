@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario strap2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 1002.0859985351562
+    y: 1394.5418701171875
+    width: 135.61798095703125
+    height: 332.373046875
+  m_Offset: {x: 0.3726806640625, y: -101.3994140625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5027480721473694, y: 0.1949227750301361}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: boob edge pink 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 706.1920166015625
+    y: 451.7808837890625
+    width: 69.89361572265625
+    height: 90.5159912109375
+  m_Offset: {x: -21.86199951171875, y: 14.72894287109375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.1872100979089737, y: 0.6627218723297119}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

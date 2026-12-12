@@ -9,14 +9,14 @@ Sprite:
   m_Name: hand a copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -273.89984130859375
+    y: 207.78402709960938
+    width: 150.8671875
+    height: 93.43020629882812
+  m_Offset: {x: -70.609619140625, y: -0.5741424560546875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.03197501227259636, y: 0.4938547611236572}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

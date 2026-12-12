@@ -9,14 +9,14 @@ Sprite:
   m_Name: mouth suck overSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 339.90374755859375
+    y: 472.7087097167969
+    width: 116.08932495117188
+    height: 47.533477783203125
+  m_Offset: {x: -1.219451904296875, y: 21.3843994140625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.48949578404426575, y: 0.9498812556266785}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

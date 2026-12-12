@@ -9,14 +9,14 @@ Sprite:
   m_Name: shirt 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 196.19737243652344
+    y: 387.9848327636719
+    width: 193.24000549316406
+    height: 152.01516723632812
+  m_Offset: {x: -0.267730712890625, y: 71.4010009765625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4986145496368408, y: 0.969696581363678}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser grab fistSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 717.1531372070312
+    y: 307.2572937011719
+    width: 272.746337890625
+    height: 241.96212768554688
+  m_Offset: {x: 99.34478759765625, y: -6.8096923828125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.8642386198043823, y: 0.47185635566711426}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

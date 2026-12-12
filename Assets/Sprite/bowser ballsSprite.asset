@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser ballsSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 546.0320434570312
+    y: 962.2999877929688
+    width: 162.41668701171875
+    height: 170.69146728515625
+  m_Offset: {x: 6.103515625e-05, y: 76.7330322265625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5000001192092896, y: 0.9495424628257751}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

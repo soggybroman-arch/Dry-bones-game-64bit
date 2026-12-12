@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyelash mugSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 241.35000610351562
+    y: 233.75
+    width: 71.57232666015625
+    height: 52.600006103515625
+  m_Offset: {x: 34.399871826171875, y: -24.633102416992188}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9806309938430786, y: 0.03168970346450806}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

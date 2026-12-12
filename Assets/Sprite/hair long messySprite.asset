@@ -9,14 +9,14 @@ Sprite:
   m_Name: hair long messySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -82.97723388671875
+    y: -159.59999084472656
+    width: 359.6634826660156
+    height: 516.303955078125
+  m_Offset: {x: -1.8313446044921875, y: 167.22377014160156}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4949081540107727, y: 0.8238862752914429}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

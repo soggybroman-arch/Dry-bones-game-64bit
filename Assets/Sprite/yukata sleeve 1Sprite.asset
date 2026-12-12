@@ -9,14 +9,14 @@ Sprite:
   m_Name: yukata sleeve 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 317.3824157714844
+    y: 475.0
+    width: 165.65878295898438
+    height: 229.357177734375
+  m_Offset: {x: -41.988372802734375, y: 87.71099853515625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.2465369701385498, y: 0.8824209570884705}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

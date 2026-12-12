@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario torso shortSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 14.245372772216797
+    y: 66.48039245605469
+    width: 306.8788757324219
+    height: 228.08168029785156
+  m_Offset: {x: 18.50262451171875, y: 74.62846374511719}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5602928996086121, y: 0.8272006511688232}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

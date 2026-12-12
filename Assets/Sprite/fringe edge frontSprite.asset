@@ -9,14 +9,14 @@ Sprite:
   m_Name: fringe edge frontSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 139.6543731689453
+    y: 83.05909729003906
+    width: 175.2000274658203
+    height: 177.4299774169922
+  m_Offset: {x: 56.96435546875, y: 59.720733642578125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.825139045715332, y: 0.8365876078605652}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

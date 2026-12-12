@@ -9,14 +9,14 @@ Sprite:
   m_Name: hair triangleSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 519.8713989257812
+    y: 115.66654968261719
+    width: 66.88775634765625
+    height: 233.8307342529297
+  m_Offset: {x: -0.28369140625, y: 97.677978515625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.495758980512619, y: 0.9177293181419373}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

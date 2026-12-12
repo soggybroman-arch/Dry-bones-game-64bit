@@ -9,14 +9,14 @@ Sprite:
   m_Name: thigh 34 2 BSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 538.5999755859375
+    y: 414.3743591308594
+    width: 108.7071533203125
+    height: 264.0801086425781
+  m_Offset: {x: -3.95111083984375, y: 112.90179443359375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4636538028717041, y: 0.9275286793708801}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

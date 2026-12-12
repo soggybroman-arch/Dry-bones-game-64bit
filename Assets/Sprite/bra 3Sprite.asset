@@ -9,14 +9,14 @@ Sprite:
   m_Name: bra 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 61.3952522277832
+    y: 51.121849060058594
+    width: 78.43513488769531
+    height: 89.45037078857422
+  m_Offset: {x: -24.533721923828125, y: 14.490966796875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.1872100979089737, y: 0.6620000004768372}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

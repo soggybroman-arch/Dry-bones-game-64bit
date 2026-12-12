@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyelash mug thichkSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 161.0
+    y: 19.949996948242188
+    width: 72.16769409179688
+    height: 53.199798583984375
+  m_Offset: {x: 34.68601989746094, y: -24.918785095214844}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9806309938430786, y: 0.031599998474121094}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

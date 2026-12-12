@@ -9,14 +9,14 @@ Sprite:
   m_Name: haircut bun frontSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 188.46826171875
+    y: 313.60040283203125
+    width: 267.67706298828125
+    height: 279.10040283203125
+  m_Offset: {x: 0.0, y: 97.68515014648438}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5, y: 0.8500000238418579}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

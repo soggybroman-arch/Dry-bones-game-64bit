@@ -9,14 +9,14 @@ Sprite:
   m_Name: nose daisySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 376.0895690917969
+    y: 147.37615966796875
+    width: 21.167327880859375
+    height: 18.212356567382812
+  m_Offset: {x: 0.25103759765625, y: -5.3354949951171875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5118594169616699, y: 0.20703965425491333}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

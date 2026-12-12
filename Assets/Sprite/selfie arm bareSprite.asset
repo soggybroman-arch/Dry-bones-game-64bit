@@ -9,14 +9,14 @@ Sprite:
   m_Name: selfie arm bareSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 629.59619140625
+    y: 637.4799194335938
+    width: 531.8065185546875
+    height: 185.75775146484375
+  m_Offset: {x: -226.44122314453125, y: 24.3677978515625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.07420369237661362, y: 0.6311802864074707}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser hornSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 435.646240234375
+    y: 930.9116821289062
+    width: 148.71978759765625
+    height: 164.35113525390625
+  m_Offset: {x: 42.293182373046875, y: -27.80126953125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.7843815088272095, y: 0.3308422565460205}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

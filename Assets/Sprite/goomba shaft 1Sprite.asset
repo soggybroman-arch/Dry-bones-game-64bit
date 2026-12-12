@@ -9,14 +9,14 @@ Sprite:
   m_Name: goomba shaft 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 416.6499938964844
+    y: 101.55034637451172
+    width: 40.974884033203125
+    height: 98.39916229248047
+  m_Offset: {x: -1.773101806640625, y: -39.96977996826172}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4567278027534485, y: 0.09379955381155014}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

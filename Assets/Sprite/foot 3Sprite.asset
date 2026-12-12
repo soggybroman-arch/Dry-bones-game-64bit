@@ -9,14 +9,14 @@ Sprite:
   m_Name: foot 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 390.85784912109375
+    y: 1135.2012939453125
+    width: 132.119140625
+    height: 157.2451171875
+  m_Offset: {x: 14.60107421875, y: 71.60595703125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.6105145812034607, y: 0.9553777575492859}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

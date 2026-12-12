@@ -9,14 +9,14 @@ Sprite:
   m_Name: glove 8Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -118.25363159179688
+    y: 127.63387298583984
+    width: 162.94300842285156
+    height: 181.16888427734375
+  m_Offset: {x: -67.71283721923828, y: -45.18353271484375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.0844385176897049, y: 0.25060001015663147}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

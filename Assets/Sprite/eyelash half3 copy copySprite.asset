@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyelash half3 copy copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -187.50001525878906
+    y: 316.59991455078125
+    width: 72.79999542236328
+    height: 41.10009765625
+  m_Offset: {x: 36.36309814453125, y: -20.368682861328125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9994931221008301, y: 0.004412794951349497}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bottom jaw 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 115.79753112792969
+    y: 95.57532501220703
+    width: 133.91671752929688
+    height: 53.92412567138672
+  m_Offset: {x: -41.79911804199219, y: -6.687431335449219}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.18787230551242828, y: 0.3759843111038208}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

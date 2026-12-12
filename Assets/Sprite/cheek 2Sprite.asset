@@ -9,14 +9,14 @@ Sprite:
   m_Name: cheek 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 320.3500061035156
+    y: 142.382080078125
+    width: 60.748931884765625
+    height: 103.43583679199219
+  m_Offset: {x: 9.476715087890625, y: -42.81158447265625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.655998170375824, y: 0.08610499650239944}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

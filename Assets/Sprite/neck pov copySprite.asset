@@ -9,14 +9,14 @@ Sprite:
   m_Name: neck pov copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -121.69999694824219
+    y: 372.2000427246094
+    width: 68.29998016357422
+    height: 54.8447265625
+  m_Offset: {x: 0.4944610595703125, y: -19.8402099609375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5072396397590637, y: 0.13824737071990967}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

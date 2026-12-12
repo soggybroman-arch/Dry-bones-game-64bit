@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario shaft 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 34.08054733276367
+    y: 15.182303428649902
+    width: 91.21553039550781
+    height: 201.0807342529297
+  m_Offset: {x: -2.686309814453125, y: -83.1133804321289}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4705498516559601, y: 0.08666662126779556}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

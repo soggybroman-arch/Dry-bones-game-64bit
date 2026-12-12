@@ -9,14 +9,14 @@ Sprite:
   m_Name: hand 6Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -158.9499969482422
+    y: 325.6171569824219
+    width: 112.80320739746094
+    height: 169.3731689453125
+  m_Offset: {x: -22.93964385986328, y: -50.399871826171875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.29664015769958496, y: 0.2024330049753189}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

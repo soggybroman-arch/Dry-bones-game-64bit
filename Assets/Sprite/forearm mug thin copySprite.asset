@@ -9,14 +9,14 @@ Sprite:
   m_Name: forearm mug thin copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 309.9486389160156
+    y: 28.75054931640625
+    width: 49.694061279296875
+    height: 120.06741333007812
+  m_Offset: {x: -0.539764404296875, y: 55.02070617675781}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4891378879547119, y: 0.9582484364509583}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: ponytail 2 sideSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -197.81295776367188
+    y: 195.37095642089844
+    width: 215.27316284179688
+    height: 390.947509765625
+  m_Offset: {x: 88.84211730957031, y: 121.82440185546875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9126948118209839, y: 0.8116132020950317}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

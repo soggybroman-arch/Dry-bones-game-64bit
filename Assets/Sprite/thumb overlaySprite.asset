@@ -9,14 +9,14 @@ Sprite:
   m_Name: thumb overlaySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 842.2000122070312
+    y: 138.29998779296875
+    width: 55.71533203125
+    height: 120.70004272460938
+  m_Offset: {x: -4.8514404296875, y: -45.16697692871094}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.41292476654052734, y: 0.1257915496826172}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

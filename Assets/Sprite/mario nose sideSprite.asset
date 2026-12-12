@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario nose sideSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 487.50115966796875
+    y: 385.1026916503906
+    width: 197.0269775390625
+    height: 175.43789672851562
+  m_Offset: {x: -85.43841552734375, y: -0.274169921875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.06636189669370651, y: 0.4984373450279236}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

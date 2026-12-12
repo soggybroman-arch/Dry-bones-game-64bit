@@ -9,14 +9,14 @@ Sprite:
   m_Name: forearm gloveSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 22.300220489501953
+    y: 478.05438232421875
+    width: 46.04976272583008
+    height: 127.4940185546875
+  m_Offset: {x: -2.9333457946777344, y: 57.902587890625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4363005757331848, y: 0.9541592001914978}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

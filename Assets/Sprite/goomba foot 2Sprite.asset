@@ -9,14 +9,14 @@ Sprite:
   m_Name: goomba foot 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 280.4000244140625
+    y: 240.60000610351562
+    width: 100.49996948242188
+    height: 76.70001220703125
+  m_Offset: {x: -26.938140869140625, y: 0.0093994140625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.23195898532867432, y: 0.5001223683357239}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

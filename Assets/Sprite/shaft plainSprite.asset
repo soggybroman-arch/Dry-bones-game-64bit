@@ -9,14 +9,14 @@ Sprite:
   m_Name: shaft plainSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 251.5938720703125
+    y: 286.9053039550781
+    width: 230.20724487304688
+    height: 717.4947509765625
+  m_Offset: {x: 7.27099609375, y: -337.6256103515625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5315846800804138, y: 0.029438259080052376}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

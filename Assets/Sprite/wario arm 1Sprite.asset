@@ -9,14 +9,14 @@ Sprite:
   m_Name: wario arm 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 122.30000305175781
+    y: 112.4000015258789
+    width: 172.59999084472656
+    height: 239.74984741210938
+  m_Offset: {x: 0.5271759033203125, y: -76.40249633789062}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5030543804168701, y: 0.18132413923740387}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

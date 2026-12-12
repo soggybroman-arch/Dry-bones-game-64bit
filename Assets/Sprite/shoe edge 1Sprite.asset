@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoe edge 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 490.76519775390625
+    y: 1313.6046142578125
+    width: 158.693115234375
+    height: 133.2369384765625
+  m_Offset: {x: -42.3277587890625, y: 61.0997314453125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.233272984623909, y: 0.958579957485199}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

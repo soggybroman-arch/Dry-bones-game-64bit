@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser tongue 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 545.0995483398438
+    y: 541.5526123046875
+    width: 169.14923095703125
+    height: 279.71038818359375
+  m_Offset: {x: 16.7608642578125, y: 102.109375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.599089503288269, y: 0.8650540709495544}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

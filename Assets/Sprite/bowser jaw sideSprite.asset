@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser jaw sideSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -158.9744110107422
+    y: 432.75
+    width: 196.04025268554688
+    height: 209.096923828125
+  m_Offset: {x: 56.86866760253906, y: 89.4810791015625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.7900866866111755, y: 0.927940845489502}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

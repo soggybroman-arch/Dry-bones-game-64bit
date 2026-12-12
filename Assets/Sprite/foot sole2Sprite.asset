@@ -9,14 +9,14 @@ Sprite:
   m_Name: foot sole2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 40.53080749511719
+    y: 308.2686462402344
+    width: 88.99636840820312
+    height: 171.419921875
+  m_Offset: {x: -31.878021240234375, y: 47.291229248046875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.14180535078048706, y: 0.775879442691803}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

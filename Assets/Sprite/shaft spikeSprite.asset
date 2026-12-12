@@ -9,14 +9,14 @@ Sprite:
   m_Name: shaft spikeSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 456.2157287597656
+    y: 705.365966796875
+    width: 40.26947021484375
+    height: 44.03759765625
+  m_Offset: {x: -19.44793701171875, y: 0.09912109375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.01705504208803177, y: 0.5022515058517456}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

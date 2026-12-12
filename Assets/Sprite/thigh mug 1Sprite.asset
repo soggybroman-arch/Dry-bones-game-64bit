@@ -9,14 +9,14 @@ Sprite:
   m_Name: thigh mug 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 221.7512664794922
+    y: 617.9955444335938
+    width: 121.32368469238281
+    height: 298.30352783203125
+  m_Offset: {x: 19.67535400390625, y: 128.231201171875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.6621724963188171, y: 0.9298681616783142}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

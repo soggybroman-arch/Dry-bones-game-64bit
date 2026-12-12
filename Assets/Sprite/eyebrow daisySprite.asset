@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyebrow daisySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 47.31779098510742
+    y: 213.6107635498047
+    width: 47.92587661743164
+    height: 12.464584350585938
+  m_Offset: {x: -8.784412384033203, y: 5.3033599853515625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.31670841574668884, y: 0.925473690032959}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

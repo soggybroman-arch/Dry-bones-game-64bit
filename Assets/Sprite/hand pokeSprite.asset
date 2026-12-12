@@ -9,14 +9,14 @@ Sprite:
   m_Name: hand pokeSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -171.17660522460938
+    y: 123.21697235107422
+    width: 150.61642456054688
+    height: 82.37712860107422
+  m_Offset: {x: 62.479766845703125, y: -0.837158203125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9148270487785339, y: 0.4898373782634735}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser foot 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 403.5602722167969
+    y: 1330.826171875
+    width: 294.5652160644531
+    height: 371.28515625
+  m_Offset: {x: 9.87188720703125, y: -83.4542236328125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5335134267807007, y: 0.2752288281917572}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

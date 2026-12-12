@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser calf 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 471.200439453125
+    y: 852.8682250976562
+    width: 312.09765625
+    height: 386.94793701171875
+  m_Offset: {x: 21.0806884765625, y: 138.9803466796875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5675450563430786, y: 0.8591704964637756}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser palmSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -35.5
+    y: 0.0
+    width: 330.29998779296875
+    height: 324.8500061035156
+  m_Offset: {x: 51.386749267578125, y: 150.48960876464844}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.6555759906768799, y: 0.9632587432861328}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

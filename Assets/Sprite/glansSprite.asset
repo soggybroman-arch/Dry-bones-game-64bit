@@ -9,14 +9,14 @@ Sprite:
   m_Name: glansSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 619.3759765625
+    y: 360.70550537109375
+    width: 148.52392578125
+    height: 128.844482421875
+  m_Offset: {x: -1.0133056640625, y: -25.238037109375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.493177592754364, y: 0.3041202425956726}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: 14Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 220.08851623535156
+    y: 389.7063293457031
+    width: 159.4697723388672
+    height: 51.54327392578125
+  m_Offset: {x: 66.09808349609375, y: 8.707550048828125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9144865274429321, y: 0.6689364910125732}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

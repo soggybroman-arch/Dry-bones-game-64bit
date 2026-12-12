@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser stomach pov4Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 1059.8856201171875
+    y: 585.4500122070312
+    width: 523.51318359375
+    height: 522.3804321289062
+  m_Offset: {x: 81.60595703125, y: -209.35211181640625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.655881404876709, y: 0.099234439432621}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

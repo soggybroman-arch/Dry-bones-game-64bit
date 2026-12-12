@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoe mid 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 77.25756072998047
+    y: 1331.8004150390625
+    width: 113.4111099243164
+    height: 143.2347412109375
+  m_Offset: {x: 19.3436279296875, y: 65.9200439453125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.6705620288848877, y: 0.9602234363555908}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

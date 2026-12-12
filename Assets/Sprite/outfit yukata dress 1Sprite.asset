@@ -9,14 +9,14 @@ Sprite:
   m_Name: outfit yukata dress 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 305.33013916015625
+    y: 560.02392578125
+    width: 179.22024536132812
+    height: 223.275146484375
+  m_Offset: {x: -42.78466796875, y: 86.62603759765625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.26127320528030396, y: 0.8879789113998413}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

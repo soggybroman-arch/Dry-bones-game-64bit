@@ -9,14 +9,14 @@ Sprite:
   m_Name: head mid 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 266.778564453125
+    y: -143.6339874267578
+    width: 226.37399291992188
+    height: 286.96588134765625
+  m_Offset: {x: -19.01544189453125, y: -124.05003356933594}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.41600000858306885, y: 0.06771854311227798}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

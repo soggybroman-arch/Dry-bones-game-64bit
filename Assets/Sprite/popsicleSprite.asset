@@ -9,14 +9,14 @@ Sprite:
   m_Name: popsicleSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 438.40240478515625
+    y: 204.8270721435547
+    width: 86.4173583984375
+    height: 375.222900390625
+  m_Offset: {x: 1.37274169921875, y: -153.09640502929688}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5158849954605103, y: 0.09198550134897232}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario sideburn 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 1597.9705810546875
+    y: 1031.2662353515625
+    width: 64.95947265625
+    height: 338.603759765625
+  m_Offset: {x: 1.1441650390625, y: 142.943115234375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5176136493682861, y: 0.9221546053886414}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

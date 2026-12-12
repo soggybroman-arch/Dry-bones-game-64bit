@@ -9,14 +9,14 @@ Sprite:
   m_Name: bang curlSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 60.79999542236328
+    y: 7.9250288009643555
+    width: 36.595733642578125
+    height: 150.87496948242188
+  m_Offset: {x: -1.829437255859375, y: 64.7481918334961}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.45000961422920227, y: 0.9291512370109558}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

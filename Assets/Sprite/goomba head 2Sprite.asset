@@ -9,14 +9,14 @@ Sprite:
   m_Name: goomba head 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 284.71148681640625
+    y: -2.799602746963501
+    width: 205.717529296875
+    height: 182.8639678955078
+  m_Offset: {x: -0.82708740234375, y: -49.657569885253906}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.4959794282913208, y: 0.22844527661800385}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

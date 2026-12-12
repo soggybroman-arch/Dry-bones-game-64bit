@@ -9,14 +9,14 @@ Sprite:
   m_Name: dress collarSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 641.2399291992188
+    y: 449.0711364746094
+    width: 77.8148193359375
+    height: 32.628814697265625
+  m_Offset: {x: 4.11431884765625, y: -0.907501220703125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5528731942176819, y: 0.47218725085258484}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

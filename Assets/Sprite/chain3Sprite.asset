@@ -9,14 +9,14 @@ Sprite:
   m_Name: chain3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 230.1999969482422
+    y: 77.1001968383789
+    width: 25.449996948242188
+    height: 52.74980926513672
+  m_Offset: {x: -0.3789215087890625, y: -22.384056091308594}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.48511070013046265, y: 0.07565611600875854}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

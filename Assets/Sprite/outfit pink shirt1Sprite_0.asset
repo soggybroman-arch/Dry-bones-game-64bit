@@ -9,14 +9,14 @@ Sprite:
   m_Name: outfit pink shirt1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 950.640380859375
+    y: -43.949607849121094
+    width: 173.8153076171875
+    height: 151.04962158203125
+  m_Offset: {x: -0.3328857421875, y: -5.569915771484375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49808502197265625, y: 0.4631252586841583}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

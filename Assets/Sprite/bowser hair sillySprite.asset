@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser hair sillySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 362.3500671386719
+    y: 204.70004272460938
+    width: 360.9632263183594
+    height: 236.89990234375
+  m_Offset: {x: 99.5174560546875, y: -85.5435791015625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.7756996750831604, y: 0.1389041543006897}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

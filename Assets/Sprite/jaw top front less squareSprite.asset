@@ -9,14 +9,14 @@ Sprite:
   m_Name: jaw top front less squareSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 218.0583038330078
+    y: 525.5031127929688
+    width: 222.0885467529297
+    height: 125.99688720703125
+  m_Offset: {x: -0.970611572265625, y: 47.91571044921875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49562960863113403, y: 0.8802930116653442}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

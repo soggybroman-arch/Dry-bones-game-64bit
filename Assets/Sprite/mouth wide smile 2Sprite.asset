@@ -9,14 +9,14 @@ Sprite:
   m_Name: mouth wide smile 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 53.800743103027344
+    y: 50.262977600097656
+    width: 39.249229431152344
+    height: 36.905418395996094
+  m_Offset: {x: 0.33124542236328125, y: 3.499420166015625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5084394812583923, y: 0.5948212742805481}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

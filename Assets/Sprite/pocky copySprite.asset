@@ -9,14 +9,14 @@ Sprite:
   m_Name: pocky copySprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 330.70001220703125
+    y: 317.1000061035156
+    width: 34.100006103515625
+    height: 307.6000061035156
+  m_Offset: {x: 0.3751220703125, y: -135.96408081054688}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.511000394821167, y: 0.05798422917723656}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

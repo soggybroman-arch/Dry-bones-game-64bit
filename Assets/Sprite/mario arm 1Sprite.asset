@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario arm 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 56.777034759521484
+    y: 1362.5828857421875
+    width: 190.92041015625
+    height: 548.5345458984375
+  m_Offset: {x: 3.088897705078125, y: 242.064208984375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5161790251731873, y: 0.9412922859191895}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

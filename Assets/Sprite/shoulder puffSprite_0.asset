@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoulder puffSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 41.22966003417969
+    y: 190.5396728515625
+    width: 106.12176513671875
+    height: 112.41659545898438
+  m_Offset: {x: 0.190643310546875, y: 38.03956604003906}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5017964839935303, y: 0.8383802771568298}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: boob edge3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 94.42500305175781
+    y: 22.206798553466797
+    width: 73.79496765136719
+    height: 96.59040832519531
+  m_Offset: {x: -23.082313537597656, y: 15.647651672363281}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.1872100979089737, y: 0.6620000004768372}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: glove palm2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 62.35015869140625
+    y: 50.45000076293945
+    width: 146.19984436035156
+    height: 125.28840637207031
+  m_Offset: {x: -64.81898498535156, y: -23.413131713867188}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.05664115399122238, y: 0.3131261169910431}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

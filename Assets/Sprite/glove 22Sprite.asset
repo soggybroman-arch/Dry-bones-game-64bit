@@ -9,14 +9,14 @@ Sprite:
   m_Name: glove 22Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 298.5
+    y: 667.3507690429688
+    width: 122.0506591796875
+    height: 107.32415771484375
+  m_Offset: {x: 38.1470947265625, y: 43.81298828125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.8125513792037964, y: 0.9082304239273071}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

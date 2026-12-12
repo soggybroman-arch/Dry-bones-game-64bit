@@ -9,14 +9,14 @@ Sprite:
   m_Name: wingSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 435.08636474609375
+    y: 108.91132354736328
+    width: 144.912841796875
+    height: 70.93245697021484
+  m_Offset: {x: 64.52410888671875, y: -4.395904541015625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.9452614784240723, y: 0.4380268454551697}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

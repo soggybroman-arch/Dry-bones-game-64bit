@@ -9,14 +9,14 @@ Sprite:
   m_Name: jaw top pov pointedSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 161.52816772460938
+    y: 526.9281005859375
+    width: 222.6436767578125
+    height: 134.7469482421875
+  m_Offset: {x: -0.973052978515625, y: 51.23480224609375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49562960863113403, y: 0.8802300095558167}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

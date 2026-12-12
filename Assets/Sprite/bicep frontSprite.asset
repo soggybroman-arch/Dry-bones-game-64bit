@@ -9,14 +9,14 @@ Sprite:
   m_Name: bicep frontSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 103.79425811767578
+    y: 150.8419647216797
+    width: 53.440284729003906
+    height: 80.03646850585938
+  m_Offset: {x: 0.53033447265625, y: 32.36187744140625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5099239945411682, y: 0.9043391942977905}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

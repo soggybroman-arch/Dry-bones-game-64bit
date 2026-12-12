@@ -9,14 +9,14 @@ Sprite:
   m_Name: neck 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 670.9556884765625
+    y: 413.14080810546875
+    width: 66.582763671875
+    height: 68.59161376953125
+  m_Offset: {x: -0.22576904296875, y: -32.29168701171875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49660953879356384, y: 0.029218079522252083}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

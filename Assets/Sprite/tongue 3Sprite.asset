@@ -9,14 +9,14 @@ Sprite:
   m_Name: tongue 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 496.24920654296875
+    y: -146.9071044921875
+    width: 43.44921875
+    height: 94.10337829589844
+  m_Offset: {x: -0.413818359375, y: 35.887451171875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49047619104385376, y: 0.8813620209693909}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

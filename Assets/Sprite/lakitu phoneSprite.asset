@@ -9,14 +9,14 @@ Sprite:
   m_Name: lakitu phoneSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 13.449999809265137
+    y: 13.149993896484375
+    width: 43.04999923706055
+    height: 179.70001220703125
+  m_Offset: {x: 0.2028656005859375, y: 87.59440612792969}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5047122836112976, y: 0.98744797706604}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

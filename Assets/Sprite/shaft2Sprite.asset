@@ -9,14 +9,14 @@ Sprite:
   m_Name: shaft2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 251.5938720703125
+    y: 286.8553161621094
+    width: 230.217529296875
+    height: 717.49462890625
+  m_Offset: {x: 7.2713623046875, y: -337.62554931640625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5315846800804138, y: 0.029438260942697525}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

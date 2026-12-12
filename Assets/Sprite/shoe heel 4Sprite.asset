@@ -9,14 +9,14 @@ Sprite:
   m_Name: shoe heel 4Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 17.29684829711914
+    y: 23.931930541992188
+    width: 108.34465026855469
+    height: 186.57080078125
+  m_Offset: {x: -38.04060363769531, y: 75.54487609863281}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.14889268577098846, y: 0.9049126505851746}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

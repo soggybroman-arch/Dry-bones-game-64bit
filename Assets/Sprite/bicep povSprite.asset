@@ -9,14 +9,14 @@ Sprite:
   m_Name: bicep povSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 63.101810455322266
+    y: 51.7780876159668
+    width: 57.19539260864258
+    height: 98.72190856933594
+  m_Offset: {x: 0.4482574462890625, y: 39.05000305175781}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5078374147415161, y: 0.8955555558204651}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

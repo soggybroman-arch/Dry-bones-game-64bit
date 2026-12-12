@@ -9,14 +9,14 @@ Sprite:
   m_Name: mouth smileSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 558.6063232421875
+    y: 303.9242858886719
+    width: 38.97222900390625
+    height: 43.0496826171875
+  m_Offset: {x: 1.693115234375, y: -1.683868408203125}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5434428453445435, y: 0.46088525652885437}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

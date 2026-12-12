@@ -9,14 +9,14 @@ Sprite:
   m_Name: chest mugSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 16.20445442199707
+    y: 9.600000381469727
+    width: 168.89222717285156
+    height: 178.77565002441406
+  m_Offset: {x: -0.141510009765625, y: -67.93474578857422}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49916210770606995, y: 0.11999999731779099}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

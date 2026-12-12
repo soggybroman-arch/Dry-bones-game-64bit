@@ -9,14 +9,14 @@ Sprite:
   m_Name: hand fist frontSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 488.46405029296875
+    y: 254.3195343017578
+    width: 91.4920654296875
+    height: 82.22721862792969
+  m_Offset: {x: 6.4967041015625, y: 4.8134765625}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.571008563041687, y: 0.5585387349128723}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: bowser chest 2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 501.30157470703125
+    y: 1456.434326171875
+    width: 526.2346801757812
+    height: 292.183837890625
+  m_Offset: {x: -0.986572265625, y: -46.37841796875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.49812519550323486, y: 0.341269850730896}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: outfit towel2Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 401.56072998046875
+    y: 467.0576477050781
+    width: 68.2957763671875
+    height: 239.97225952148438
+  m_Offset: {x: -16.77874755859375, y: 111.88623046875}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.2543225586414337, y: 0.966246485710144}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

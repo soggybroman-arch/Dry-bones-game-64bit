@@ -9,14 +9,14 @@ Sprite:
   m_Name: bang mugSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 223.55699157714844
+    y: 191.2610626220703
+    width: 37.15815734863281
+    height: 161.75645446777344
+  m_Offset: {x: 0.8546905517578125, y: 60.9720458984375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5230017304420471, y: 0.876937210559845}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

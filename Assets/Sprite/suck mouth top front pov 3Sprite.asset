@@ -9,14 +9,14 @@ Sprite:
   m_Name: suck mouth top front pov 3Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 208.79998779296875
+    y: 274.01397705078125
+    width: 144.24996948242188
+    height: 69.73602294921875
+  m_Offset: {x: 0.1683349609375, y: -10.966888427734375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.5011670589447021, y: 0.3427370488643646}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario earSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 1288.3516845703125
+    y: 1546.4947509765625
+    width: 131.08984375
+    height: 272.2886962890625
+  m_Offset: {x: 32.17333984375, y: -57.6273193359375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.7454296946525574, y: 0.28835970163345337}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

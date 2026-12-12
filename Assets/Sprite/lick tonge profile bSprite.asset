@@ -9,14 +9,14 @@ Sprite:
   m_Name: lick tonge profile bSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 703.3902587890625
+    y: 237.20867919921875
+    width: 152.130615234375
+    height: 61.090240478515625
+  m_Offset: {x: -63.26678466796875, y: 1.05511474609375}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 0.08412866294384003, y: 0.5172711610794067}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

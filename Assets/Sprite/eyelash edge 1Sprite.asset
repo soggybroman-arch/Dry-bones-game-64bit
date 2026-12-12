@@ -9,14 +9,14 @@ Sprite:
   m_Name: eyelash edge 1Sprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 400.0550231933594
+    y: 73.28477478027344
+    width: 59.4429931640625
+    height: 53.11207580566406
+  m_Offset: {x: -29.72149658203125, y: -26.55603790283203}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: NaN, y: NaN}
+  m_Pivot: {x: 0.0, y: 0.0}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario hairSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: 0.19999980926513672
+    y: -34.5
+    width: 378.0999755859375
+    height: 260.5
+  m_Offset: {x: 189.1254119873047, y: -30.351882934570312}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: Infinity}
+  m_Pivot: {x: 1.0001994371414185, y: 0.3834860622882843}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:

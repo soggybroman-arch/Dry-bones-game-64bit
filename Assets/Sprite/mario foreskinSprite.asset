@@ -9,14 +9,14 @@ Sprite:
   m_Name: mario foreskinSprite
   m_Rect:
     serializedVersion: 2
-    x: 0
-    y: 0
-    width: 0
-    height: 0
-  m_Offset: {x: NaN, y: NaN}
+    x: -61.0966682434082
+    y: -30.412010192871094
+    width: 125.85586547851562
+    height: 30.112009048461914
+  m_Offset: {x: -1.8312644958496094, y: -15.356003761291504}
   m_Border: {x: 0, y: 0, z: 0, w: 0}
   m_PixelsToUnits: 100
-  m_Pivot: {x: Infinity, y: -Infinity}
+  m_Pivot: {x: 0.48544952273368835, y: -0.009962797164916992}
   m_Extrude: 0
   m_IsPolygon: 0
   m_AtlasName:
